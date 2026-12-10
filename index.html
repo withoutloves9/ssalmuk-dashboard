@@ -230,7 +230,7 @@
     return (DATA.targets||[]).filter(function(t){
       var s = t.status || "후보";
       var d = daysUntil(t.deadline);
-      return s === "후보" && (d === null || d >= 0);
+      return s === "후보" && !t.dup_of && (d === null || d >= 0);
     });
   }
   function matches(text){
@@ -252,7 +252,7 @@
     var won = count(function(e){ return e.status === "당첨"; });
     var html = "";
     html += '<div class="stat"><div class="label">총 건수</div><div class="value mono">'+es.length+'<i>건</i></div>'
-          + '<div class="foot">후보 '+ts.length+'건 별도</div></div>';
+          + '<div class="foot">원장 등록 후보 '+ts.length+'건 · 응모 가능 '+open.length+'건</div></div>';
     html += '<div class="stat done"><div class="label">제출완료</div><div class="value mono">'+submitted+'<i>건</i></div>'
           + '<div class="foot">당첨 '+won+' · 발표대기 '+(submitted-won)+'</div></div>';
     html += '<div class="stat prep"><div class="label">준비중</div><div class="value mono">'+prep+'<i>건</i></div>'
@@ -374,7 +374,8 @@
       var list = sortTargets(openTargets().filter(function(t){
         return matches([t.id,t.title,t.host,t.prize,t.note,t.auth_type].join(" "));
       }));
-      html += '<div class="sec">응모 가능 후보 '+list.length+'건 · 기대값은 경품 규모·인원·인증 난이도로 계산</div>';
+      var dupN = (DATA.summary && DATA.summary.dup_targets) || 0;
+      html += '<div class="sec">응모 가능 후보 '+list.length+'건'+(dupN ? ' · 이미 응모한 '+dupN+'건은 제외' : '')+' · 기대값은 경품 규모·인원·인증 난이도로 계산</div>';
       html += list.length ? list.map(targetCard).join("") : '<div class="empty">조건에 맞는 후보가 없습니다.</div>';
     } else {
       var rows = es.filter(function(e){
