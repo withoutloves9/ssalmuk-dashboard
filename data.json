@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:46:57+09:00",
+ "generated_at": "2026-12-11T19:45:08+09:00",
  "today": "2026-12-11",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,8 +9,8 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 107,
-  "submitted": 101,
+  "total_entries": 108,
+  "submitted": 102,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -1628,6 +1628,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 5
+  },
+  {
+   "id": "E109",
+   "title": "한국장애인개발원 2026년 인지도 설문조사 이벤트",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "한국장애인개발원",
+   "status": "제출완료",
+   "deadline": "2026-12-14",
+   "announce_date": "2026-12-22",
+   "prize": "배달의민족 상품권 1만원 × 50명",
+   "url": "https://form.naver.com/response/32V4aoW4jX8",
+   "summary": "",
+   "updated_at": "",
+   "dday": 3
   }
  ],
  "targets": [
