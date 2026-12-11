@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:42:10+09:00",
+ "generated_at": "2026-12-11T13:46:43+09:00",
  "today": "2026-12-11",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 103,
-  "submitted": 97,
+  "total_entries": 104,
+  "submitted": 98,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
   "announce_soon": 19,
   "total_targets": 87,
-  "open_targets": 1,
+  "open_targets": 0,
   "dup_targets": 15,
   "targets_due_3d": 0,
-  "submitted_targets": 31,
+  "submitted_targets": 32,
   "excluded_targets": 30
  },
  "entries": [
@@ -1568,6 +1568,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 30
+  },
+  {
+   "id": "E105",
+   "title": "2026 여성정책 숏폼 공모전 「반차 대신, 돌봄 2시간」",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-31",
+   "announce_date": "",
+   "prize": "",
+   "url": "https://youtube.com/shorts/zprZnqpAS_I",
+   "summary": "",
+   "updated_at": "",
+   "dday": 20
   }
  ],
  "targets": [
@@ -1581,7 +1596,7 @@
    "prize": "총 2,300만원 / 16점 (대상 300 · 최우수 200×5 · 우수 100×10)",
    "ev_score": 80,
    "auth_type": "이메일",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://www.2026여성정책숏폼공모전.com",
    "note": "45초 세로·한글 자막, 유튜브 일부공개 URL만 제출. 이메일 인증만 하면 신청 가능(회원가입 없음). 1인 2건까지 — AI 애니메이션 편 + 실사 편으로 두 번 노릴 수 있음. 발표 2027-01-13.",
    "dup_of": null,
