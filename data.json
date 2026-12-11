@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:56:56+09:00",
+ "generated_at": "2026-12-11T16:02:10+09:00",
  "today": "2026-12-11",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 104,
-  "submitted": 98,
+  "total_entries": 105,
+  "submitted": 99,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
-  "announce_soon": 19,
+  "announce_soon": 20,
   "total_targets": 96,
-  "open_targets": 7,
+  "open_targets": 6,
   "dup_targets": 15,
-  "targets_due_3d": 1,
-  "submitted_targets": 32,
+  "targets_due_3d": 0,
+  "submitted_targets": 33,
   "excluded_targets": 31
  },
  "entries": [
@@ -1583,6 +1583,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 20
+  },
+  {
+   "id": "E106",
+   "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전 「우리라는 이름」",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-13",
+   "announce_date": "2026-12-16",
+   "prize": "",
+   "url": "https://drive.google.com/file/d/1toULEky_Gh0qOGr8okkb-wKNITFf_G9w/view?usp=drivesdk",
+   "summary": "",
+   "updated_at": "",
+   "dday": 2
   }
  ],
  "targets": [
@@ -3068,7 +3083,7 @@
    "prize": "총 750만원 표기 (내역 합계 850만: 대상 150만 · 최우수 100만×2 · 우수 50만×4 · 장려 50만×5 · 참가 5만×10, 온누리상품권)",
    "ev_score": 79,
    "auth_type": "이메일",
-   "status": "후보",
+   "status": "제출완료",
    "url": "http://www.gbse.or.kr/",
    "note": "'함께 만드는 가치, 사회연대경제를 노래하다' 주제 2분 내외·16:9·FHD AI 영상(AI 사용 자율). 대한민국 국민 누구나(개인 또는 4인 이하 팀). 이메일 [이메일]으로 영상 원본 + 신청서·서약서·개인정보 동의서 제출, 제목 '사회연대경제공모전_작품명_출품자명'. 발표 12/16. **12/13 마감(D-2)**.",
    "dup_of": null,
