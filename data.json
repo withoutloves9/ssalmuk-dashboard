@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:50:28+09:00",
+ "generated_at": "2026-12-11T15:50:51+09:00",
  "today": "2026-12-11",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -17,7 +17,7 @@
   "lost": 0,
   "announce_soon": 19,
   "total_targets": 96,
-  "open_targets": 7,
+  "open_targets": 8,
   "dup_targets": 15,
   "targets_due_3d": 2,
   "submitted_targets": 32,
@@ -2988,7 +2988,7 @@
    "prize": "총 2,100만원 / 32명 (일반부문 대상 1,000만·금상 300만·은상 100만·동상 30만×3·장려 10만×10 / 학생부문 대상 200만~)",
    "ev_score": 80,
    "auth_type": "이메일",
-   "status": "중복",
+   "status": "후보",
    "url": "https://nexmuse.kr/",
    "note": "AI 음원(WAV 2~4분) + AI 뮤직비디오(MP4 1080p)를 본인 유튜브에 올리고 링크·서식 PDF를 [이메일]으로 제출. NEXMUSE 24개 아이돌 캐릭터 중 1명을 주인공으로. 일반부문 성인 누구나(전 세계). 대상·금상은 실제/AI 아이돌 앨범 정식 데뷔 특전. 지정 해시태그 13종 필수. 12/28 마감, 발표 2027-01-18.",
    "dup_of": null,
