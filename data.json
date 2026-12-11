@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:50:51+09:00",
+ "generated_at": "2026-12-11T15:56:56+09:00",
  "today": "2026-12-11",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -17,11 +17,11 @@
   "lost": 0,
   "announce_soon": 19,
   "total_targets": 96,
-  "open_targets": 8,
+  "open_targets": 7,
   "dup_targets": 15,
-  "targets_due_3d": 2,
+  "targets_due_3d": 1,
   "submitted_targets": 32,
-  "excluded_targets": 30
+  "excluded_targets": 31
  },
  "entries": [
   {
@@ -3052,7 +3052,7 @@
    "prize": "총 2,000만원 (1등 500만 · 2등 200만×3 · 인기상 50만×18)",
    "ev_score": 78,
    "auth_type": "회원가입",
-   "status": "후보",
+   "status": "제외",
    "url": "https://vo.la/b0TPU9z",
    "note": "리트와 메트·패트와 매트·럭키짱·위리이야기·더 나이트·이카루스 6개 IP 중 하나로 30~120초·16:9·720p 이상 AI 영상 제작. AI 영상 관심 있는 누구나, 비비드 가입 후 공모전 페이지 제출. 심사 원작 이해도30·연출 창의성30·완성도25·과제 충실도15. 발표 12/23. **12/13 23:59 마감(D-2)** — IP별 미션·가이드 확인 후 제작 필요.",
    "dup_of": null,
