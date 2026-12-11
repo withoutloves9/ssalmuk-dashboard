@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:41:15+09:00",
+ "generated_at": "2026-12-11T13:42:10+09:00",
  "today": "2026-12-11",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -21,7 +21,7 @@
   "dup_targets": 15,
   "targets_due_3d": 0,
   "submitted_targets": 31,
-  "excluded_targets": 29
+  "excluded_targets": 30
  },
  "entries": [
   {
@@ -1789,7 +1789,7 @@
    "prize": "AI 영상 부문 총 6,000만원/24점 중 대상 400 · 최우수 300 · 우수 200 · 장려 100",
    "ev_score": 78,
    "auth_type": "구글",
-   "status": "보류",
+   "status": "제외",
    "url": "https://forms.gle/GpRaZ4nxpKMbaZ5q9",
    "note": "상금은 가장 크지만 소재 기업의 동의 확인서(또는 재직증명서)가 필수 — 회사를 소재로 쓰는 건 사용자 판단. 선착순 100명 커피 쿠폰. 1~2분 세로 영상.",
    "dup_of": null,
