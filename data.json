@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:20:31+09:00",
+ "generated_at": "2026-12-11T13:41:15+09:00",
  "today": "2026-12-11",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 102,
-  "submitted": 96,
+  "total_entries": 103,
+  "submitted": 97,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
   "announce_soon": 19,
   "total_targets": 87,
-  "open_targets": 2,
+  "open_targets": 1,
   "dup_targets": 15,
   "targets_due_3d": 0,
-  "submitted_targets": 30,
+  "submitted_targets": 31,
   "excluded_targets": 29
  },
  "entries": [
@@ -1553,6 +1553,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 3
+  },
+  {
+   "id": "E104",
+   "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2027-01-10",
+   "announce_date": "",
+   "prize": "",
+   "url": "https://blog.naver.com/withoutloves/224512367005",
+   "summary": "",
+   "updated_at": "",
+   "dday": 30
   }
  ],
  "targets": [
@@ -2286,7 +2301,7 @@
    "prize": "총 100만원 — 대상 50만 · 최우수 20만 · 우수 10만 · SNS 추첨 20명 각 1만",
    "ev_score": 64,
    "auth_type": "SNS",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://event.45000.co.kr/",
    "note": "SNS 계정 있는 국민 누구나. Suno·Udio 등 AI 음악으로 20~60초 CM송 + 숏폼을 SNS 전체공개 업로드 후 URL 제출. 가사에 브랜드·38,000원·1688-8934 필수, 다채널 업로드 점수 20점. AI 툴 상업적 이용 권한(유료 플랜) 필요하…",
    "dup_of": null,
