@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T18:35:41+09:00",
- "today": "2026-12-12",
+ "generated_at": "2026-12-13T03:20:21+09:00",
+ "today": "2026-12-13",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
   "notion_entries_table": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 112,
-  "submitted": 106,
+  "total_entries": 117,
+  "submitted": 111,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
   "announce_soon": 21,
-  "total_targets": 143,
-  "open_targets": 27,
-  "dup_targets": 15,
-  "targets_due_3d": 4,
-  "submitted_targets": 45,
+  "total_targets": 151,
+  "open_targets": 30,
+  "dup_targets": 14,
+  "targets_due_3d": 8,
+  "submitted_targets": 49,
   "excluded_targets": 33
  },
  "entries": [
@@ -37,7 +37,7 @@
    "url": "https://smartcity-ai.kr/apply/idea/form",
    "summary": "「안심통행」 — 공사구역 보행자 위험을 30분 전에 예측 (분야 2-1, 세종·부산)",
    "updated_at": "2026-12-09T01:17:00+09:00",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E02",
@@ -52,7 +52,7 @@
    "url": "https://form.naver.com/response/49xMUzk9HxQ",
    "summary": "「예순 해, 영월이 피운 봄」",
    "updated_at": "2026-12-09T01:10:00+09:00",
-   "dday": 5
+   "dday": 4
   },
   {
    "id": "E03",
@@ -67,7 +67,7 @@
    "url": "https://form.naver.com/response/8KdmBcTRjYg",
    "summary": "「국민의 눈이 찾은 인재, 공직의 내일이 됩니다」",
    "updated_at": "2026-12-09T01:12:00+09:00",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E04",
@@ -82,7 +82,7 @@
    "url": "https://forms.gle/phSB2qqh2i6g8uyh9",
    "summary": "「조용한 집」 — 저소득 임차가구 방음·방충 미니 시공 바우처 (사업내용 904자)",
    "updated_at": "2026-12-09T05:33:00+09:00",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E05",
@@ -97,7 +97,7 @@
    "url": "https://forms.gle/PGU8wjnJG8icdeMu5",
    "summary": "「종이비행기」 60초 세로 영상 (주제① 모태펀드) + 신청서 4쪽",
    "updated_at": "2026-12-09T06:19:00+09:00",
-   "dday": 17
+   "dday": 16
   },
   {
    "id": "E06",
@@ -112,7 +112,7 @@
    "url": "https://forms.gle/F5Xa7qPPmCUCKC8z9",
    "summary": "「든보」 두 겹으로 싸서 — A4 300dpi 시트 + 필수·선택 동의 ☑",
    "updated_at": "2026-12-09T06:25:00+09:00",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E07",
@@ -127,7 +127,7 @@
    "url": "",
    "summary": "「한 장의 미래」 책→화살 로고 2종 + 서류 4쪽 (제목: 이오북스 로고 공모전_성명)",
    "updated_at": "2026-12-09T06:58:00+09:00",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E08",
@@ -142,7 +142,7 @@
    "url": "https://form.naver.com/response/G89dlASCbDl",
    "summary": "영남루·달빛·뱃놀이 4:5 2000×2500, 문구 0 — 네이버 로그인만 넘으면 제출 (마감 임박)",
    "updated_at": "2026-12-10T22:00:00+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E09",
@@ -157,7 +157,7 @@
    "url": "https://blog.naver.com/schaeffler_korea/224506837197",
    "summary": "정답 01 베어링 / FREE / 08 모니터링 — 댓글이 사용자 계정으로 공개 게시라 폰에서 직접",
    "updated_at": "2026-12-09T01:20:00+09:00",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "E10",
@@ -172,7 +172,7 @@
    "url": "https://www.sjcu.ac.kr/aispark/main/index.asp",
    "summary": "웹툰·이미지 10컷 「불씨 배달부」 + 표지 + 작품설명 210자 — 구글폼 접수 완료 (미발표작·1/23까지 외부 공개 금지). 폼에 별도 필수 문항 '사용한 프롬프트'가 있어 실제 제작 프롬프트 원문으로 기재",
    "updated_at": "2026-12-09T10:33:00+09:00",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "E11",
@@ -187,7 +187,7 @@
    "url": "https://www.sjcu.ac.kr/aispark/main/index.asp",
    "summary": "Before(수기·탭 20개) → AI 활용(4단계 파이프라인) → After(3시간→40분) 2:51 영상. 화면은 전부 가상 데이터 UI 모형이라 ② 문항에 그 사실과 어려움(개인정보·지연·네이버 로그인 차단)을 기재해 제출",
    "updated_at": "2026-12-09T10:33:00+09:00",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "E12",
@@ -202,7 +202,7 @@
    "url": "https://www.sjcu.ac.kr/aispark/quiz/quiz.asp",
    "summary": "Q1 바이브 코딩 / Q2 24시간 언제든 / Q3 AI실무활용학과 — 인증번호 재발송 1회면 끝",
    "updated_at": "2026-12-09T09:45:00+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E13",
@@ -217,7 +217,7 @@
    "url": "https://www.chest-contest.co.kr",
    "summary": "「숨 고르기 2박 3일」 가족돌봄청년 단기돌봄 — A4 2매 PDF(붙임3 서식 재현, 날짜·자필 서명 합성)",
    "updated_at": "2026-12-09T09:45:00+09:00",
-   "dday": 34
+   "dday": 33
   },
   {
    "id": "E14",
@@ -232,7 +232,7 @@
    "url": "https://www.ips.go.kr",
    "summary": "ips.go.kr 신규가입 → 국민비서 알림 신청 → 발표 12/18",
    "updated_at": "2026-12-09T07:00:00+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E15",
@@ -247,7 +247,7 @@
    "url": "https://[forms.gle/qBqAYrDdLrEm7ANK9](http://forms.gle/qBqAYrDdLrEm7ANK9)",
    "summary": "2026년도 대표 누리집 이용 만족도 조사 13문항(이용패턴·디자인·메뉴·속도·만족도·개선점) 응답 + 성명·[연락처]·개인정보 동의",
    "updated_at": "2026-12-09T09:24:00+09:00",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "E17",
@@ -262,7 +262,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeN08m4KT2LfEyfVl1Kzh1ZXO_IB5xIb0NqlRDASOB8A2W3bw/viewform",
    "summary": "제안 명칭 '제주가온중학교' (가온=가운데 순우리말, 60년 '중앙'의 뜻을 이어받고 성별 표기를 지움)",
    "updated_at": "2026-12-09T09:45:00+09:00",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E18",
@@ -277,7 +277,7 @@
    "url": "",
    "summary": "슬로건 「기프트하다, 마음을 주문하다」 + 3줄 설명 · 수신 [이메일] · 제목 [슬로건 공모] 성명",
    "updated_at": "2026-12-09T09:49:00+09:00",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E19",
@@ -292,7 +292,7 @@
    "url": "",
    "summary": "「빛의 사계 — 일상이 예술이 되다」 4K 3840×2160·16:9·53.5초·사운드 포함 MP4 + 참가신청서·작품설명서·서약서·개인정보 동의서 서명본 PDF",
    "updated_at": "2026-12-09T09:49:47+09:00",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E20",
@@ -307,7 +307,7 @@
    "url": "https://forms.gle/1GY2c93x1FhA7T7d6",
    "summary": "5페이지 약 3분 설문(개인정보 동의·기본정보·이용현황·5점척도 5문·의견 2문). 로그인 없이 구글폼, 이메일만 기록. AI 대리응답 금지 문구 없음.",
    "updated_at": "2026-12-09T11:18:00+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E21",
@@ -322,7 +322,7 @@
    "url": "https://www.drought.go.kr/menu/surv/satisfactionSurv.do",
    "summary": "1페이지 15문 설문(만족도 8문·직업군·이용목적·유용서비스·이용기간·방문빈도·개선의견 2문). 경품 응모용 휴대폰번호+개인정보 동의. AI 대리응답 금지 문구 없음.",
    "updated_at": "2026-12-09T11:18:00+09:00",
-   "dday": -3
+   "dday": -4
   },
   {
    "id": "E22",
@@ -337,7 +337,7 @@
    "url": "https://form.naver.com/response/A9ez79gXKd2",
    "summary": "3페이지 주관식 3문(궁금한 건강정보·이유·구체적 내용). 아이 해열제 교차복용 기준과 30대 후반 혈압·혈당 관리 기준으로 작성. 이메일만 필요, AI 대리응답 금지 문구 없음.",
    "updated_at": "2026-12-09T11:18:00+09:00",
-   "dday": -3
+   "dday": -4
   },
   {
    "id": "E23",
@@ -352,7 +352,7 @@
    "url": "https://form.naver.com/response/K03kpNT3INE",
    "summary": "4페이지 설문(성별·연령·직업·채널 접점·선호 콘텐츠·만족도 6점 척도 2문·의견). 개인정보 동의+성함·연락처. AI 대리응답 금지 문구 없음.",
    "updated_at": "2026-12-09T11:26:00+09:00",
-   "dday": -3
+   "dday": -4
   },
   {
    "id": "E24",
@@ -367,7 +367,7 @@
    "url": "https://form.naver.com/response/EP3khT2pyL2",
    "summary": "한 페이지 26문(성별·연령·거주지·동반인·지출·페스티벌 경험·선호 장르·좌석·참여 방식·만족도·개선 의견). 개인정보 동의+성함·연락처. AI 대리응답 금지 문구 없음.",
    "updated_at": "2026-12-09T11:26:00+09:00",
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "E25",
@@ -382,7 +382,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform",
    "summary": "8페이지 설문(성함·연락처·주소, 연령·소속·이용빈도·목적·경로·기기, 만족도 13문, 개선 의견). 경품 배송 주소 입력 필요. AI 대리응답 금지 문구 없음.",
    "updated_at": "2026-12-09T11:26:00+09:00",
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "E26",
@@ -397,7 +397,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
    "summary": "5페이지 설문(착한가격업소 이용실태·만족도 13문, 홈페이지 만족도 13문, 개인정보 동의, 성함·휴대전화). AI 대리응답 금지 문구 없음.",
    "updated_at": "2026-12-09T11:26:00+09:00",
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "E27",
@@ -412,7 +412,7 @@
    "url": "https://form.naver.com/response/9V12TYkBCm7",
    "summary": "한 페이지 18문(뮤클리 접점·전반 만족·기사 선호도·관심 주제·카카오톡 채널/블로그 만족·개선 의견 2문·성별·연령·직업·경품 수령 이름·휴대전화·개인정보 동의). 로그인 불필요, AI 대리응답 금지 문구 없음.",
    "updated_at": "2026-12-09T12:25:00+09:00",
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "E28",
@@ -427,7 +427,7 @@
    "url": "https://form.naver.com/response/4eB7DF26rdL",
    "summary": "네이버폼 71문항(참가자격 대한민국 국민 누구나, 설문기간 11/18~12/9). 30대·경기·남성·[연락처], 개인정보 수집 및 제3자 제공(GS엠비즈) 동의. 사회공헌 사업 경험 '없음' 선택으로 경험평가(31~53번) 미노출, 인지도 '잘 모른다', 전략 부합 '그렇다/어느 정도', 강화 취약계층 '장애인', 제안…",
    "updated_at": "2026-12-09T12:19:00+09:00",
-   "dday": -3
+   "dday": -4
   },
   {
    "id": "E29",
@@ -442,7 +442,7 @@
    "url": "https://forms.gle/y8seVd2prmHmaRTo9",
    "summary": "구글폼 4페이지 16문항. 남성·30대·수도권·직장인, 최우선 정책분야 '교통·인프라', 지방시대위원회 인지 '아니오', 우선 추진 '교통 및 대중교통 인프라 개선', 추진방향 '찬성하는 편', 핵심 주체 '중앙정부', 정주·청년유입 '교통·교육·의료망 접근성 향상', 살고 싶은 권역 '출퇴근·통학 1시간 이내 거점생활…",
    "updated_at": "2026-12-09T12:31:00+09:00",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "E30",
@@ -457,7 +457,7 @@
    "url": "https://chmbc.co.kr",
    "summary": "작품 '강원, 계절을 걷다' 40.5초 / MP4 1920×1080 FHD 16:9 30fps H.264+AAC 48kHz 스테레오 / 상단 'AI영상' 배지 0~6.5초 / 구성 봄 춘천 의암호→여름 동해→가을 설악→겨울 대관령→피날레 일출+엔드카드. 생성형 AI 이미지 5컷 → 이미지-투-비디오 8초 클립 5편 →…",
    "updated_at": "2026-12-09T12:57:30+09:00",
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "E31",
@@ -472,7 +472,7 @@
    "url": "https://www.chungnam.go.kr/contest/competition/contest/forInsert.do?menuNo=2600005&pssrpDspyCd=10016",
    "summary": "작품 '3초의 멈춤' 46.0초 / 1080×1920 9:16 30fps H.264+AAC / 어린이 보호구역 우회전 일시정지·시속 30km 메시지. 생성형 AI 영상 5컷(각 6초)·AI 이미지 5장·AI 음악, 편집·자막·합성 ffmpeg, 엔딩 카드에 AI 활용 크레딧 표기. 서식1~3 자필서명 PDF + 서식4…",
    "updated_at": "2026-12-09T13:00:07+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E32",
@@ -487,7 +487,7 @@
    "url": "https://[www.epeople.go.kr/idea/mohw/1AE-2611-0001329/detail.npaid](http://www.epeople.go.kr/idea/mohw/1AE-2611-0001329/detail.npaid)",
    "summary": "국민생각함 본인인증 로그인 후 21문항 응답. 남/30대/거주지 기타=경기도/일반 시민/인지도 '기관명만 알고 있다'/인지경로 언론매체/이미지 7문항(전문성·공공성 '그렇다', 나머지 '보통')/충청권 필수기관·지역사회 기여 '그렇다'/아는 서비스 '모르겠음'/중요 서비스 3(외래·입원 치료, 지역사회 정신건강증진사업,…",
    "updated_at": "2026-12-09T13:07:00+09:00",
-   "dday": -3
+   "dday": -4
   },
   {
    "id": "E33",
@@ -502,7 +502,7 @@
    "url": "https://www.epeople.go.kr/idea/mohw/1AE-2611-0001377/detail.npaid",
    "summary": "11문항 응답. 인지도 '잘 모르겠음'/중요도 '매우 중요함'/호감도 '약간 호감이 있음'/기여도 '약간 기여하고 있음'/접촉경로 '기타 온라인 매체(인터넷뉴스·커뮤니티)'/희망 프로그램 3(개인 정신건강·비대면 상담, 정신건강 교육, 온라인 정보 제공)/선호 채널 '유튜브'/자유의견 작성(자가점검·온라인 상담 창구,…",
    "updated_at": "2026-12-09T13:07:00+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E34",
@@ -517,7 +517,7 @@
    "url": "https://form.naver.com/response/EvI2yz9ZKV7",
    "summary": "명칭 「다시, 가게」 · 이유는 96자 축약본(네이버폼 '주관식 단답형' 100자 제한 때문에 295자 원안이 100자에서 잘려, 사용자 승인 후 축약본으로 제출): 닫았던 가게가 다시 문을 여는 장면을 이름에 담았습니다. '다시'는 채무조정이 끝이 아닌 시작, '가게'는 사장님의 일상입니다. 짧아 현수막·SNS에 붙고…",
    "updated_at": "2026-12-09T14:33:00+09:00",
-   "dday": 17
+   "dday": 16
   },
   {
    "id": "E35",
@@ -532,7 +532,7 @@
    "url": "https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05",
    "summary": "캐릭터 시트 v2 기반 21컷 숏드라마 「17시 30분」(9:16·2분38초)을 뉴테이크 AI 영상 공모전 AI 숏드라마 부문에 제출 완료(2026-12-10 05:24, 총 출품 276개 중 최신 1번). 출품작 공개 URL 확보.",
    "updated_at": "2026-12-10T05:24:00+09:00",
-   "dday": 24
+   "dday": 23
   },
   {
    "id": "E36",
@@ -547,7 +547,7 @@
    "url": "https://[www.instagram.com/bomnaln_official/p/DgpDqkCkxh_/](http://www.instagram.com/bomnaln_official/p/DgpDqkCkxh_/)",
    "summary": "「벚꽃솜 약과」 드라이브 공유 및 구글폼 접수 완료 (2026-12-10 06:28). ※ [계정] 공개 계정 전환 필요.",
    "updated_at": "2026-12-10T06:28:46+09:00",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E37",
@@ -562,7 +562,7 @@
    "url": "https://form.naver.com/response/AOMyFsxvyFC",
    "summary": "10페이지 59문항 무로그인 제출 완료 (2026-12-10 05:18).",
    "updated_at": "2026-12-10T05:28:43+09:00",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E38",
@@ -577,7 +577,7 @@
    "url": "https://10news.kofst.or.kr",
    "summary": "일반 국민 트랙 성과 7 + 이슈 3 선택 제출 완료 (2026-12-10 05:20).",
    "updated_at": "2026-12-10T05:28:43+09:00",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E39",
@@ -592,7 +592,7 @@
    "url": "https://form.naver.com/response/75y8lf0jjrb",
    "summary": "보류(네이버 로그인 필요). 10문항 정답표 전달됨, 폰에서 직접 응모 가능.",
    "updated_at": "2026-12-10T05:28:43+09:00",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E40",
@@ -607,7 +607,7 @@
    "url": "https://campaign.daum-kg.net/edu4all/",
    "summary": "EVENT01·02·03 3건 모두 무로그인 참여 완료 (2026-12-10 05:25).",
    "updated_at": "2026-12-10T05:28:43+09:00",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E41",
@@ -622,7 +622,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
    "summary": "구글 로그인 2FA 없이 통과, 익명 제출 및 경품 응모 완료 (2026-12-10 05:27).",
    "updated_at": "2026-12-10T05:28:43+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E42",
@@ -637,7 +637,7 @@
    "url": "https://form.naver.com/response/2nksVwSEKBu",
    "summary": "무로그인 네이버폼 최종안 제출 완료 (2026-12-10 05:25).",
    "updated_at": "2026-12-10T05:32:20+09:00",
-   "dday": 0
+   "dday": -1
   },
   {
    "id": "E43",
@@ -652,7 +652,7 @@
    "url": "https://www.jntp.or.kr/base/board/read?boardManagementNo=16&boardNo=5266&menuLevel=2&menuNo=60",
    "summary": "이메일 접수 완료 (2026-12-10 06:10:59 KST). [이메일], 첨부 2부(호남루멘밸리·실리콘남도 PDF). messageId 1a25ca530b0bd489.",
    "updated_at": "2026-12-10T06:11:00+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E44",
@@ -667,7 +667,7 @@
    "url": "https://www.shinan.go.kr/home/www/openinfo/participation_07/participation_07_04/show/40385",
    "summary": "「섬빛정원」 공식 제안서 PDF(1쪽, 서명 포함) [이메일] 발송 완료 (messageId 1a25ca16a64fd3e8, 2026-12-10 06:06).",
    "updated_at": "2026-12-10T06:07:06+09:00",
-   "dday": 11
+   "dday": 10
   },
   {
    "id": "E45",
@@ -682,7 +682,7 @@
    "url": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/register",
    "summary": "「불이 닿기 전에, 먼저 지킵니다」 포스터 접수 완료 (접수번호 PD12100166, 2026-12-10 05:55).",
    "updated_at": "2026-12-10T05:56:03+09:00",
-   "dday": 16
+   "dday": 15
   },
   {
    "id": "E46",
@@ -697,7 +697,7 @@
    "url": "https://docs.google.com/forms/d/1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE/viewform",
    "summary": "구글폼 12문항 + 개인정보 동의 + 휴대폰 번호 제출 완료(2026-12-10 11:07). '응답이 기록되었습니다' 확인.",
    "updated_at": "2026-12-10T11:20:00+09:00",
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "E47",
@@ -712,7 +712,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeIkD3V5T-uprDkvXF4M7tv5VPWASAT0B4fRRKrvSNQu6Vg5A/viewform",
    "summary": "구글폼 4단계 응답 완료(2026-12-10 11:10). 아카이브 5종 모두 '이용해본 적 없음'으로 응답, 이름·휴대폰·이메일 제출. 마지막에 '응답이 기록되었습니다' 확인.",
    "updated_at": "2026-12-10T11:20:00+09:00",
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "E48",
@@ -727,7 +727,7 @@
    "url": "https://finance.opentest.kr/",
    "summary": "정책과제 5개·지원과제 2개 선택 후 성함·연락처·개인정보 동의 제출(2026-12-10 11:15). '참여해주셔서 감사합니다!' 확인.",
    "updated_at": "2026-12-10T11:20:00+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E49",
@@ -742,7 +742,7 @@
    "url": "https://form.naver.com/response/JW5aCRYrKp9",
    "summary": "네이버폼 8페이지 23문항 응답 제출 완료(2026-12-10 11:40). 회사원·30대, 휴대전화 [연락처], 만족도 '보통' 위주, 추천 6점. '답변이 제출되었습니다' 확인. 원문 공고: ggc.go.kr 통합소통게시판 19630 (설문 링크 naver.me/xNpwhC4H).",
    "updated_at": "2026-12-10T11:42:00+09:00",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E50",
@@ -757,7 +757,7 @@
    "url": "https://forms.gle/ZkTbqL7L7SCu8EcE9",
    "summary": "A안「지킬 것은 인권, 세울 것은 신뢰」 이미지 제출 완료 (2026-12-10 11:25).",
    "updated_at": "2026-12-10T11:25:36+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E51",
@@ -772,7 +772,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
    "summary": "구글 로그인 설문 제출 완료 (2026-12-10 11:27). 발표 12/17, 지급 12/23.",
    "updated_at": "2026-12-10T11:27:43+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E52",
@@ -787,7 +787,7 @@
    "url": "https://campaign.daum-kg.net/2026sse/",
    "summary": "능력고사(100/100)·타입테스트·퍼즐 3회 모두 응모 완료 (2026-12-10 11:38).",
    "updated_at": "2026-12-10T11:42:00+09:00",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "E53",
@@ -802,7 +802,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
    "summary": "100/100점 제출 완료 (2026-12-10 11:25).",
    "updated_at": "2026-12-10T11:42:00+09:00",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E54",
@@ -817,7 +817,7 @@
    "url": "https://form.naver.com/response/HrPu3fyxJx1",
    "summary": "네이버폼 제출 완료 (정답 ①, 2026-12-10 11:26).",
    "updated_at": "2026-12-10T11:42:00+09:00",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E55",
@@ -832,7 +832,7 @@
    "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html?q_seq=145",
    "summary": "2문항(특정직/51.7, O) 제출 완료 (2026-12-10 11:27).",
    "updated_at": "2026-12-10T11:42:00+09:00",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E56",
@@ -847,7 +847,7 @@
    "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
    "summary": "구글폼 제출 완료 (2026-12-10 11:41).",
    "updated_at": "2026-12-10T11:42:00+09:00",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E57",
@@ -862,7 +862,7 @@
    "url": "https://www.contestkorea.com/sub/view.php?Txt_bcode=030110001&int_gbn=1&str_no=202611110016",
    "summary": "시영화 2편·시노래 2편 HWP 1개 이메일([이메일]) 발송 완료 (2026-12-10 12:31).",
    "updated_at": "2026-12-10T12:31:48+09:00",
-   "dday": 3
+   "dday": 2
   },
   {
    "id": "E58",
@@ -877,7 +877,7 @@
    "url": "https://www.fipa.or.kr",
    "summary": "수필 한 뼘의 자 DOCX + 붙임1-4 서명 PDF 이메일([이메일]) 발송 완료 (2026-12-10 12:32).",
    "updated_at": "2026-12-10T12:32:09+09:00",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E59",
@@ -892,7 +892,7 @@
    "url": "https://[forms.gle/YPBN8isWXUhTk3kEA](http://forms.gle/YPBN8isWXUhTk3kEA)",
    "summary": "공식몰 가입([계정], 저장) 후 30초 9:16 숏폼 구글폼 제출 완료 (2026-12-10 12:37).",
    "updated_at": "2026-12-10T12:37:00+09:00",
-   "dday": 3
+   "dday": 2
   },
   {
    "id": "E60",
@@ -907,7 +907,7 @@
    "url": "https://bit.ly/4A2mJ2J",
    "summary": "2026-12-10 21:42 구글폼 4/4 제출완료([이메일]). 구글 드라이브 원본 40MB(43초 1920x1080) 첨부.",
    "updated_at": "2026-12-10T21:44:00+09:00",
-   "dday": 11
+   "dday": 10
   },
   {
    "id": "E61",
@@ -922,7 +922,7 @@
    "url": "https://form.naver.com/response/JeNoRB6NWod",
    "summary": "2026-12-10 21:48 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-10T22:04:00+09:00",
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "E62",
@@ -937,7 +937,7 @@
    "url": "https://form.naver.com/response/9fhzYxV8Bel",
    "summary": "2026-12-10 21:50 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-10T22:04:00+09:00",
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "E63",
@@ -952,7 +952,7 @@
    "url": "https://form.naver.com/response/JNGZ0eABOxH",
    "summary": "2026-12-10 21:51 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-10T22:04:00+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E64",
@@ -967,7 +967,7 @@
    "url": "https://d1xj9jnsghsoar.cloudfront.net/?addr=1",
    "summary": "2026-12-10 21:52 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-10T22:04:00+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E65",
@@ -982,7 +982,7 @@
    "url": "https://form.naver.com/response/E81AltezcIg",
    "summary": "2026-12-10 21:53 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-10T22:04:00+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E66",
@@ -997,7 +997,7 @@
    "url": "https://form.naver.com/response/8dZF4fC3RY0",
    "summary": "2026-12-10 21:56 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-10T22:04:00+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E67",
@@ -1012,7 +1012,7 @@
    "url": "https://form.naver.com/response/1zoq55zrvGV",
    "summary": "2026-12-10 21:59 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-10T22:04:00+09:00",
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "E68",
@@ -1027,7 +1027,7 @@
    "url": "https://form.naver.com/response/Ab8mFY6c0tH",
    "summary": "2026-12-10 22:00 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-10T22:04:00+09:00",
-   "dday": 5
+   "dday": 4
   },
   {
    "id": "E69",
@@ -1042,7 +1042,7 @@
    "url": "https://form.naver.com/response/8K10AYdT4q",
    "summary": "2026-12-10 22:01 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-10T22:04:00+09:00",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E70",
@@ -1057,7 +1057,7 @@
    "url": "https://form.naver.com/response/AXwqcHBrOdW",
    "summary": "2026-12-10 22:02 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-10T22:04:00+09:00",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E71",
@@ -1072,7 +1072,7 @@
    "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
    "summary": "2026-12-11 05:18 KST 구글폼 제출완료.",
    "updated_at": "2026-12-11T05:19:00+09:00",
-   "dday": 5
+   "dday": 4
   },
   {
    "id": "E72",
@@ -1087,7 +1087,7 @@
    "url": "https://www.nifs.go.kr",
    "summary": "2026-12-11 05:18 KST 무로그인 설문 제출완료.",
    "updated_at": "2026-12-11T05:24:00+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E73",
@@ -1102,7 +1102,7 @@
    "url": "https://form.naver.com/response/KW7mvLRJEp2",
    "summary": "2026-12-11 05:19 KST 무로그인 네이버폼 제출완료.",
    "updated_at": "2026-12-11T05:24:00+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E74",
@@ -1117,7 +1117,7 @@
    "url": "https://form.naver.com/response/C12N5pv94qW",
    "summary": "2026-12-11 05:20 KST 무로그인 네이버폼 제출완료.",
    "updated_at": "2026-12-11T05:24:00+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E75",
@@ -1132,7 +1132,7 @@
    "url": "https://form.naver.com/response/1gnns4hoQ4I",
    "summary": "2026-12-11 05:21 KST 무로그인 네이버폼 제출완료.",
    "updated_at": "2026-12-11T05:24:00+09:00",
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "E76",
@@ -1147,7 +1147,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg/viewform",
    "summary": "2026-12-11 05:22 KST 무로그인 구글폼 제출완료.",
    "updated_at": "2026-12-11T05:24:00+09:00",
-   "dday": 11
+   "dday": 10
   },
   {
    "id": "E77",
@@ -1162,7 +1162,7 @@
    "url": "https://www.komir.or.kr",
    "summary": "2026-12-11 05:25 KST 구글폼 제출완료.",
    "updated_at": "2026-12-11T05:31:00+09:00",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E78",
@@ -1177,7 +1177,7 @@
    "url": "https://www.komir.or.kr",
    "summary": "2026-12-11 05:26 KST 구글폼 제출완료.",
    "updated_at": "2026-12-11T05:31:00+09:00",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E79",
@@ -1192,7 +1192,7 @@
    "url": "https://www.mediastat.or.kr",
    "summary": "2026-12-11 05:27 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-11T05:31:00+09:00",
-   "dday": 9
+   "dday": 8
   },
   {
    "id": "E80",
@@ -1207,7 +1207,7 @@
    "url": "https://www.tp.or.kr",
    "summary": "2026-12-11 05:28 KST 무로그인 구글폼 제출완료.",
    "updated_at": "2026-12-11T05:31:00+09:00",
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "E81",
@@ -1222,7 +1222,7 @@
    "url": "https://tongsangnews.kr",
    "summary": "2026-12-11 05:29 KST 무로그인 구글폼 제출완료.",
    "updated_at": "2026-12-11T05:31:00+09:00",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E82",
@@ -1237,7 +1237,7 @@
    "url": "https://www.kotsa.or.kr",
    "summary": "2026-12-11 05:29 KST 무로그인 구글폼 제출완료.",
    "updated_at": "2026-12-11T05:31:00+09:00",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E83",
@@ -1252,7 +1252,7 @@
    "url": "https://campaign.daum-kg.net",
    "summary": "2026-12-11 05:30 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-11T05:31:00+09:00",
-   "dday": 15
+   "dday": 14
   },
   {
    "id": "E84",
@@ -1267,7 +1267,7 @@
    "url": "https://campaign.daum-kg.net",
    "summary": "2026-12-11 05:30 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-11T05:31:00+09:00",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E85",
@@ -1282,7 +1282,7 @@
    "url": "https://onlinepage.co.kr/2026_gknu_medical/",
    "summary": "2026-12-11 05:26 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-11T05:34:00+09:00",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E86",
@@ -1297,7 +1297,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
    "summary": "2026-12-11 05:28 KST 무로그인 구글폼 제출완료.",
    "updated_at": "2026-12-11T05:34:00+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E87",
@@ -1312,7 +1312,7 @@
    "url": "https://bukgu.gwangju.kr",
    "summary": "2026-12-11 05:29 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-11T05:34:00+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E88",
@@ -1327,7 +1327,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSccD3pQpPl3l1LI9dmz2PqVYJAx2V4KRJvZaRqbdhv3u4c85A/viewform",
    "summary": "2026-12-11 05:30 KST 구글폼 제출완료.",
    "updated_at": "2026-12-11T05:34:00+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E89",
@@ -1342,7 +1342,7 @@
    "url": "https://form.naver.com/response/AzVRgpv7cus",
    "summary": "2026-12-11 05:32 KST 무로그인 네이버폼 제출완료.",
    "updated_at": "2026-12-11T05:34:00+09:00",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E90",
@@ -1357,7 +1357,7 @@
    "url": "https://naver.me/2mstw",
    "summary": "2026-12-11 05:35 KST 무로그인 구글폼 제출완료.",
    "updated_at": "2026-12-11T05:45:00+09:00",
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "E91",
@@ -1372,7 +1372,7 @@
    "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
    "summary": "2026-12-11 05:37 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-11T05:45:00+09:00",
-   "dday": 18
+   "dday": 17
   },
   {
    "id": "E92",
@@ -1387,7 +1387,7 @@
    "url": "https://form.naver.com/response/85YnVNpouhk",
    "summary": "2026-12-11 05:38 KST 무로그인 네이버폼 제출완료.",
    "updated_at": "2026-12-11T05:45:00+09:00",
-   "dday": 7
+   "dday": 6
   },
   {
    "id": "E93",
@@ -1402,7 +1402,7 @@
    "url": "https://form.naver.com/response/GPydxAZDVPH",
    "summary": "2026-12-11 05:40 KST 무로그인 네이버폼 제출완료.",
    "updated_at": "2026-12-11T05:45:00+09:00",
-   "dday": 13
+   "dday": 12
   },
   {
    "id": "E94",
@@ -1417,7 +1417,7 @@
    "url": "https://form.naver.com/response/J6X1JvxcA6",
    "summary": "2026-12-11 05:41 KST 무로그인 네이버폼 제출완료.",
    "updated_at": "2026-12-11T05:45:00+09:00",
-   "dday": 3
+   "dday": 2
   },
   {
    "id": "E95",
@@ -1432,7 +1432,7 @@
    "url": "https://campaign.daum-kg.net/seoul24open",
    "summary": "2026-12-11 05:42 KST 무로그인 웹폼 제출완료.",
    "updated_at": "2026-12-11T05:45:00+09:00",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E96",
@@ -1447,7 +1447,7 @@
    "url": "https://form.naver.com/response/4xuXAnzHhCB",
    "summary": "네이버 로그인 필요로 보류.",
    "updated_at": "2026-12-11T05:45:00+09:00",
-   "dday": 11
+   "dday": 10
   },
   {
    "id": "E97",
@@ -1462,7 +1462,7 @@
    "url": "https://naver.me/GgUaxiw4",
    "summary": "네이버 로그인 필요로 보류.",
    "updated_at": "2026-12-11T05:45:00+09:00",
-   "dday": 10
+   "dday": 9
   },
   {
    "id": "E98",
@@ -1477,7 +1477,7 @@
    "url": "https://kofice.or.kr",
    "summary": "뉴스레터 구독자 한정으로 보류.",
    "updated_at": "2026-12-11T05:45:00+09:00",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E99",
@@ -1492,7 +1492,7 @@
    "url": "https://www.jongno.go.kr/",
    "summary": "이메일 접수 완료([이메일], 서류 PDF+기본형·응용1~5 6종)",
    "updated_at": "2026-12-11T07:05:00+09:00",
-   "dday": 17
+   "dday": 16
   },
   {
    "id": "E100",
@@ -1507,7 +1507,7 @@
    "url": "https://form.naver.com/response/ILvbAn4zlZu",
    "summary": "2026-12-11 무로그인 네이버폼 제출완료.",
    "updated_at": "2026-12-11T11:20:00+09:00",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "E101",
@@ -1522,7 +1522,7 @@
    "url": "https://moapick24.com/e/ev603/",
    "summary": "",
    "updated_at": "",
-   "dday": 13
+   "dday": 12
   },
   {
    "id": "E102",
@@ -1537,7 +1537,7 @@
    "url": "https://moapick24.com/e/ev543/",
    "summary": "",
    "updated_at": "",
-   "dday": 11
+   "dday": 10
   },
   {
    "id": "E103",
@@ -1552,7 +1552,7 @@
    "url": "",
    "summary": "",
    "updated_at": "",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E104",
@@ -1567,7 +1567,7 @@
    "url": "https://blog.naver.com/withoutloves/224512367005",
    "summary": "",
    "updated_at": "",
-   "dday": 29
+   "dday": 28
   },
   {
    "id": "E105",
@@ -1582,7 +1582,7 @@
    "url": "https://youtube.com/shorts/zprZnqpAS_I",
    "summary": "",
    "updated_at": "",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "E106",
@@ -1597,7 +1597,7 @@
    "url": "https://drive.google.com/file/d/1toULEky_Gh0qOGr8okkb-wKNITFf_G9w/view?usp=drivesdk",
    "summary": "",
    "updated_at": "",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E107",
@@ -1612,7 +1612,7 @@
    "url": "https://forms.gle/ERBUH37ThyA2m7hAA",
    "summary": "",
    "updated_at": "",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "E108",
@@ -1627,7 +1627,7 @@
    "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
    "summary": "",
    "updated_at": "",
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "E109",
@@ -1642,7 +1642,7 @@
    "url": "https://form.naver.com/response/32V4aoW4jX8",
    "summary": "",
    "updated_at": "",
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "E110",
@@ -1657,7 +1657,7 @@
    "url": "",
    "summary": "",
    "updated_at": "",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "E111",
@@ -1672,7 +1672,7 @@
    "url": "",
    "summary": "",
    "updated_at": "",
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "E112",
@@ -1687,7 +1687,7 @@
    "url": "",
    "summary": "",
    "updated_at": "",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "E113",
@@ -1702,7 +1702,82 @@
    "url": "https://form.naver.com/response/Cdtyap5QwEM",
    "summary": "무로그인 네이버폼 퀴즈 5문항 제출 완료 (2026-12-12 11:10). 정답 ②③⑥⑧⑩ (348호 9·11·16·43·49쪽 도서).",
    "updated_at": "",
-   "dday": 2
+   "dday": 1
+  },
+  {
+   "id": "E114",
+   "title": "참 괜찮은 강소기업 플랫폼 의견조사(개인)",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "중소벤처기업부·중소기업유통센터",
+   "status": "제출완료",
+   "deadline": "2026-12-14",
+   "announce_date": "",
+   "prize": "커피 상품권 × 100명",
+   "url": "",
+   "summary": "무로그인 구글폼 의견조사 제출 완료 (2026-12-13 03:08).",
+   "updated_at": "",
+   "dday": 1
+  },
+  {
+   "id": "E115",
+   "title": "2026년 군인공제회 온라인채널 만족도 조사 이벤트",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "군인공제회",
+   "status": "제출완료",
+   "deadline": "2026-12-20",
+   "announce_date": "",
+   "prize": "모바일 기프티콘 (추첨)",
+   "url": "",
+   "summary": "무로그인 네이버폼 만족도 조사 제출 완료 (2026-12-13 03:11).",
+   "updated_at": "",
+   "dday": 7
+  },
+  {
+   "id": "E116",
+   "title": "2026 정부 디지털 소통 활동 온라인 평가",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "문화체육관광부 국민소통실",
+   "status": "제출완료",
+   "deadline": "2026-12-13",
+   "announce_date": "",
+   "prize": "디지털 온누리상품권 3만원 × 50명 · 커피 교환권 × 450명",
+   "url": "",
+   "summary": "무로그인 구글폼 온라인 평가 제출 완료 (2026-12-13 03:13).",
+   "updated_at": "",
+   "dday": 0
+  },
+  {
+   "id": "E117",
+   "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "성평등가족부",
+   "status": "제출완료",
+   "deadline": "2026-12-20",
+   "announce_date": "",
+   "prize": "커피·제과 상품권 1만원 상당 × 300명",
+   "url": "",
+   "summary": "무로그인 구글폼 누리집 만족도 조사 제출 완료 (2026-12-13 03:22).",
+   "updated_at": "",
+   "dday": 7
+  },
+  {
+   "id": "E118",
+   "title": "2차 국가어항 인식도 설문조사",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "한국어촌어항공단",
+   "status": "제출완료",
+   "deadline": "2026-12-20",
+   "announce_date": "",
+   "prize": "모바일 커피쿠폰 × 30~35명",
+   "url": "",
+   "summary": "무로그인 네이버폼 인식도 설문조사 제출 완료 (2026-12-13 03:29).",
+   "updated_at": "",
+   "dday": 7
   }
  ],
  "targets": [
@@ -1720,7 +1795,7 @@
    "url": "https://www.2026여성정책숏폼공모전.com",
    "note": "45초 세로·한글 자막, 유튜브 일부공개 URL만 제출. 이메일 인증만 하면 신청 가능(회원가입 없음). 1인 2건까지 — AI 애니메이션 편 + 실사 편으로 두 번 노릴 수 있음. 발표 2027-01-13.",
    "dup_of": null,
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "R02",
@@ -1736,7 +1811,7 @@
    "url": "https://www.donggu.gwangju.kr",
    "note": "이메일 접수([이메일]), 회원가입·로그인 없음. '생성형(AI) 기반 영상' 명시 허용·음향 필수. 공고문에 규격 표기가 없어 [연락처]로 길이·해상도 확인 후 제작. | 2026-12-12 확인: 동일 공고를 E19로 이미 제출완료(12/09)해 중복 처리.",
    "dup_of": null,
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "R03",
@@ -1752,7 +1827,7 @@
    "url": "https://www.yju.ac.kr",
    "note": "15~60초 9:16, 인스타 릴스·쇼츠·틱톡에 #영진사이버대학교 #YCU숏폼공모전 붙여 전체공개 업로드 후 이메일([이메일]) 원본 제출. AI 사용 시 영상 안에 문구 표기 필수. 게시물이 내 이름으로 남고 발표(2027-01-11)까지 유지.",
    "dup_of": null,
-   "dday": 13
+   "dday": 12
   },
   {
    "id": "R04",
@@ -1768,7 +1843,7 @@
    "url": "https://form.naver.com/response/G89dlASCbDl",
    "note": "포스터 시안 이미 완성(miryang_poster_v1.png 권장) — 네이버 로그인만 넘으면 제출. 세로 4:5·긴 변 2,000px 이상, 축제명 문구는 넣지 않음. 마감이 이틀 남음.",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R05",
@@ -1784,7 +1859,7 @@
    "url": "https://blog.naver.com/schaeffler_korea/224506837197",
    "note": "정답은 01 베어링 / FREE / 08 모니터링. 이벤트 게시글 댓글이 내 네이버 계정으로 공개 게시되므로 대행하지 않고 폰에서 직접 — 댓글 후 폼(forms.gle/u7Le5Zz7tU8RKVYL6)에 닉네임·성함·[연락처] 입력.",
    "dup_of": "E09",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R06",
@@ -1800,7 +1875,7 @@
    "url": "https://www.sjcu.ac.kr/aispark/main/index.asp",
    "note": "「불씨 배달부」 10컷 기획·프롬프트 완성, 샘플 2컷만 검증됨 — 8컷 생성 후 구글폼 접수. AI 활용이 심사 대상이라 감점 없음. 1/23까지 외부 공개 금지.",
    "dup_of": "E10",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R07",
@@ -1816,7 +1891,7 @@
    "url": "https://www.sjcu.ac.kr/aispark/main/index.asp",
    "note": "「17시 30분의 퇴근」 3분 대본·샷리스트 완성 — 화면 녹화만 남음(블로그 자동화 Before→After). 트랙 간 중복 응모 허용이라 T1과 함께 내면 대상 400만까지.",
    "dup_of": "E11",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R08",
@@ -1832,7 +1907,7 @@
    "url": "https://www.sjcu.ac.kr/aispark/quiz/quiz.asp",
    "note": "1분짜리인데 경품 규모가 공개되지 않아 기대값 점수는 0으로 계산됨(정보 없음). 3주차 정답 3/3 확인·이름·번호 입력까지 했고 문자 인증만 남음 — 다음 문제는 12/14 공개.",
    "dup_of": "E12",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R09",
@@ -1848,7 +1923,7 @@
    "url": "https://www.chest-contest.co.kr",
    "note": "초안 A4 2매 완성(10_chest_draft.md). 로그인 없이 온라인 접수하지만 접수 화면 서명칸에 성명을 넣어야 함. 마감이 가장 여유로워 1월에 몰아서 처리 가능.",
    "dup_of": "E13",
-   "dday": 34
+   "dday": 33
   },
   {
    "id": "R10",
@@ -1864,7 +1939,7 @@
    "url": "https://www.ips.go.kr",
    "note": "기대값 1위(전원 지급·1,000명)지만 신규 회원가입 + 간편인증(주민번호·인증앱 승인)이 필요해 사용자만 할 수 있음. ips.go.kr 공지 2065, 발표 12/18.",
    "dup_of": "E14",
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R11",
@@ -1880,7 +1955,7 @@
    "url": "https://form.naver.com/response/1jjHVs0bdKp",
    "note": "도리당 매장·포장·배달 이용 고객만(구매 이력 전제). 영상·이미지·AI영상 자유, SNS 공개 게시 후 카카오 채널로 접수. 참가상 200명은 선착순이라 빨리 낼수록 유리.",
    "dup_of": null,
-   "dday": 50
+   "dday": 49
   },
   {
    "id": "R12",
@@ -1896,7 +1971,7 @@
    "url": "https://www.taein.co.kr",
    "note": "제외(사용자 요청: 휴대폰 문자 인증 가입 및 수상 시 신분증·통장사본 동의 조건)",
    "dup_of": null,
-   "dday": 33
+   "dday": 32
   },
   {
    "id": "R13",
@@ -1912,7 +1987,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeN08m4KT2LfEyfVl1Kzh1ZXO_IB5xIb0NqlRDASOB8A2W3bw/viewform",
    "note": "구글폼 4칸(성명·연락처·제안 명칭·설명)이 전부, 로그인 없이 제출. 가장 손이 적게 드는 공모전. 결과 2027-01-11 이후 개별 통지.",
    "dup_of": "E17",
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "R14",
@@ -1928,7 +2003,7 @@
    "url": "https://forms.gle/GpRaZ4nxpKMbaZ5q9",
    "note": "상금은 가장 크지만 소재 기업의 동의 확인서(또는 재직증명서)가 필수 — 회사를 소재로 쓰는 건 사용자 판단. 선착순 100명 커피 쿠폰. 1~2분 세로 영상.",
    "dup_of": null,
-   "dday": 12
+   "dday": 11
   },
   {
    "id": "R15",
@@ -1944,7 +2019,7 @@
    "url": "",
    "note": "슬로건 20자 + 설명 3줄, 이메일([이메일]) 접수. 20분이면 끝나지만 5만원 1명이라 기대값은 낮음 — 다른 메일 건과 묶어 처리.",
    "dup_of": "E18",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "R16",
@@ -1960,7 +2035,7 @@
    "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=277247824&bcIdx=0&bsIdx=570&isCharge=false&isManager=false&menuId=1590&page=1",
    "note": "제외(대행 불가) — 경기도 공고 원문(2026-11-23, AI프런티어사업과) 확인: '만족도 조사 참여를 위하여 게시물에 첨부된 QR(qr_google.png/qr_ios.png)를 이용하여 경기똑D로 이동' — 설문이 경기똑D 앱 안에서만 열리고 누리집 웹 설문…",
    "dup_of": null,
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "R17",
@@ -1976,7 +2051,7 @@
    "url": "https://isurvey.panel.co.kr/?alias=6994026332",
    "note": "제외 — 원문 설문 링크(isurvey.panel.co.kr/?Alias=6994026332 계열 패널 설문) 첫 화면에 'AI 도구나 프로그램으로 답변을 생성하거나 대신 응답하지 마세요' 안내가 있어 브리프 기준(대리응답 금지)에 따라 응모하지 않음. 사용자가 직접…",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R18",
@@ -1992,7 +2067,7 @@
    "url": "https://www.gccity.go.kr",
    "note": "제외(SNS 팔로우가 참여 조건) — 과천시 이벤트 원문 안내: ①과천시 SNS(블로그·인스타·페이스북·카톡채널·유튜브 중 1개 이상) 구독·팔로우 ②이벤트 폼에서 22개 후보 중 3개 선택 ③이름·휴대전화·거주 동 + 개인정보 동의. 폼은 네이버폼이지만 SNS 팔로…",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R19",
@@ -2008,7 +2083,7 @@
    "url": "https://www.koreapost.go.kr",
    "note": "제외 — 원문 응모 창구가 인스타그램(우정사업본부 계정)이고 참여 조건이 ① 우정사업본부 팔로우 ② 게시물 스토리·피드 공유(공개) ③ '참여완료' 댓글 ④ 발표일(12/17)까지 게시물 유지. 공개 SNS 게시·팔로우가 필수라 브리프 기준 제외. 또 인스타그램 계정…",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R20",
@@ -2020,11 +2095,11 @@
    "prize": "커피·제과 1만원 300명",
    "ev_score": 67,
    "auth_type": "구글폼",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
    "note": "제출완료 2026-12-09 09:24 — 구글폼(로그인·본인인증 없음, 13문항). 원장 E15 등록, 증빙 browser/submit_R20_done-2026-12-09-092414.png. 공고: mogef.go.kr cp_ocp_s001d(evtKey=evt9…",
-   "dup_of": "E15",
-   "dday": 8
+   "dup_of": null,
+   "dday": 7
   },
   {
    "id": "R21",
@@ -2040,7 +2115,7 @@
    "url": "https://www.jungoje.or.kr",
    "note": "제외(SNS 팔로우·공개 댓글 필요) — 충남문화관광재단 이벤트 원문: ①재단 인스타그램 팔로우 ②게시물 좋아요 ③퀴즈 정답을 게시물 댓글로 작성 ④화면 캡처를 구글폼으로 제출. 댓글이 사용자 계정 이름으로 공개 게시되고 팔로우가 조건이라 대행 제외(셰플러와 같은 경…",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R22",
@@ -2056,7 +2131,7 @@
    "url": "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383",
    "note": "제외 — 실제 이용자 대상 설문. 인적사항(1989년생·경기·민간기업 임직원·IT/정보통신·300인 이상) 입력 후 '3개 사이트 이용 경험' 문항에서 '통합 전·후 모두 이용해 본 적 없다'를 선택하자 100%에서 조사 종료 안내(\"이번 조사는 현재 운영 중인 한국…",
    "dup_of": null,
-   "dday": -3
+   "dday": -4
   },
   {
    "id": "R23",
@@ -2072,7 +2147,7 @@
    "url": "https://form.naver.com/response/4eB7DF26rdL",
    "note": "2026-12-09 12:19 네이버폼 제출 완료 → entries E28",
    "dup_of": null,
-   "dday": -3
+   "dday": -4
   },
   {
    "id": "R24",
@@ -2088,7 +2163,7 @@
    "url": "https://data.incheon.go.kr/communicate/pollDetail?menuId=MF040201&pstId=5936",
    "note": "이벤트 페이지(832명 참여)는 확인했으나 설문 상세가 브라우저에서 빈 화면(스크립트 미로딩)으로 떠 진행 불가. 사용자 기기에서 직접 열면 가능성 있음.",
    "dup_of": null,
-   "dday": -3
+   "dday": -4
   },
   {
    "id": "R25",
@@ -2104,7 +2179,7 @@
    "url": "https://moapick24.com/e/ev209/",
    "note": "제외 — 시흥시청 유튜브 커뮤니티 게시글 원문(https://www.youtube.com/post/Ugkx9fDHdYGmpaj7upe0eqyzZ2jbxvUnWZZJ) 참여 방법에 '시흥시청 유튜브 채널을 구독하고 \\'구독 중\\' 화면을 캡처해 구글폼에 첨부', '유튜…",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R26",
@@ -2120,7 +2195,7 @@
    "url": "https://moapick24.com/e/ev530/",
    "note": "제외 — 서울시 엠보팅 정책투표(https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=99953). 정책 선택 후 '성별·연령' 선택 → 약관 동의(14세 이상·이용약관·개인…",
    "dup_of": null,
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "R27",
@@ -2136,7 +2211,7 @@
    "url": "https://moapick24.com/e/ev166/",
    "note": "2026-12-09 11:22 구글폼 제출 완료 → entries E25",
    "dup_of": null,
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "R28",
@@ -2152,7 +2227,7 @@
    "url": "https://moapick24.com/e/ev043/",
    "note": "2026-12-09 12:18 네이버폼 제출 완료 → entries E27",
    "dup_of": null,
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "R29",
@@ -2168,7 +2243,7 @@
    "url": "https://moapick24.com/e/ev055/",
    "note": "2026-12-09 11:24 구글폼 제출 완료 → entries E26",
    "dup_of": null,
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "R30",
@@ -2184,7 +2259,7 @@
    "url": "https://moapick24.com/e/ev059/",
    "note": "제외 — 중구광장 구민 만족도 조사 네이버폼(https://form.naver.com/response/LAkb7Ymy3v9) 원문 상단에 '당첨자 발표는 2027년 1월호 모바일 중구광장 및 개별 안내해 드립니다. (AI에 의한 자동응모를 금지합니다)'라고 명시되어…",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R31",
@@ -2200,7 +2275,7 @@
    "url": "https://moapick24.com/e/ev189/",
    "note": "제외 — 세종학당재단 만족도 조사 모아폼(https://answer.moaform.com/answers/MV0K3O/start?st=WWKopr) 첫 화면에 'AI가 사용자를 대신해 답변하는 것은 이 설문의 보안 정책 위반입니다. AI는 사용자가 요청하거나 허락하더라…",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R32",
@@ -2216,7 +2291,7 @@
    "url": "https://kna.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?nttId=3226501&bbsId=BBSMSTR_1031&pageIndex=1&pageUnit=10&searchtitle=title&mn=NKFS_04_01_01",
    "note": "참여 방법이 공지 첨부 이미지 안내(QR/현장 캠페인형)로 웹 폼 링크가 없어 미진행. 당일 18:00 마감.",
    "dup_of": null,
-   "dday": -3
+   "dday": -4
   },
   {
    "id": "R33",
@@ -2232,7 +2307,7 @@
    "url": "https://www.epeople.go.kr/idea/mohw/1AE-2611-0001329/detail.npaid",
    "note": "조건부(대행 가능 — 로그인만 필요) — 원문 국민생각함 보건복지부 기관홈 안건(1AE-2611-0001329) 직접 확인: 2026-11-25~12-09 24시 종료, 참여 8,353명. '참여하기'를 누르면 '로그인 후 참여하실 수 있습니다. 로그인 페이지로 이동…",
    "dup_of": null,
-   "dday": -3
+   "dday": -4
   },
   {
    "id": "R34",
@@ -2248,7 +2323,7 @@
    "url": "https://www.epeople.go.kr/idea/mohw/1AE-2611-0001377/detail.npaid",
    "note": "조건부(대행 가능 — 로그인만 필요) — 원문 국민생각함 보건복지부 기관홈 안건(1AE-2611-0001377) 직접 확인: 2026-11-30~12-11, 참여 7,040명. R33과 같은 국민생각함 안건이라 '참여하기'에 로그인 필수. 경품 55명(배민 5만×2·…",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R35",
@@ -2264,7 +2339,7 @@
    "url": "https://forms.gle/y8seVd2prmHmaRTo9",
    "note": "조건부(폼 제출은 대행 가능, 팔로우만 진국 님 몫) — 구글폼을 끝까지 열어 확인: 1)성별 2)연령대 3)거주지 4)직업 5)최우선 정책분야 6)5극3특 인지경로 7)우선 추진 분야 8)추진 방향 찬성도 9)핵심 주체 10)정주·청년유입 정책 11)살고 싶은 권역…",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R36",
@@ -2280,7 +2355,7 @@
    "url": "https://campaign2.naver.com/npay/facesign_10/",
    "note": "제외(대행 불가, 오프라인 필수) — 공식 이벤트 페이지 확인: 2026-12-01~2027-01-03 5주, 회차 12/1~12/6·12/7~12/13·12/14~12/20·12/21~12/27·12/28~1/3, 지급은 다음 주 목요일. 신청 없이 Npay 커넥트…",
    "dup_of": null,
-   "dday": 22
+   "dday": 21
   },
   {
    "id": "R37",
@@ -2296,7 +2371,7 @@
    "url": "https://chmbc.co.kr/board/cn5vT4b5XTN3UmfP2vYB/single/uptCseab2R",
    "note": "대행 가능 — 춘천MBC 행사 게시판(2026-10-20 게시, 12-02 수정) 첨부 안내문 PDF 직접 확인. 마감 2026-12-10(목) 18:00. 영상: MP4·FHD 1920×1080 이상·16:9·30~50초(무비디오 60초까지), 영상 상단에 시작과…",
    "dup_of": null,
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "R38",
@@ -2312,7 +2387,7 @@
    "url": "https://www.moonhakgoul.com/bbs_shop/read.htm?me_popup=0&auto_frame=&cate_sub_idx=0&list_mode=board&board_code=rwdboard&search_key=&key=&page=&idx=2080785",
    "note": "제외 권고(대행 부적합) — 원문 문학고을 제91회 2차 공모(2026-11-26) 확인. 마감 2026-12-10(목) 시각 미기재, 발표 12-11 19시. 접수 [이메일] 또는 카톡 narin2115, 복사 가능한 한글 파일만, 실명·성별·생년월일·거주지·휴대폰…",
    "dup_of": null,
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "R39",
@@ -2328,7 +2403,7 @@
    "url": "https://www.chungnam.go.kr/contest/competition/contest/forInsert.do?menuNo=2600005&pssrpDspyCd=10016",
    "note": "대행 가능 — 충청남도 공모전 접수 페이지와 공고문(제2026-1988호)·서식 4종 hwpx 직접 확인: 로그인·본인인증 없이 성명·생년월일·성별·주소·이메일·휴대폰·비밀번호(자체, 8~16자 영문+숫자+특수)·접수유형(사진/영상)·작품명·작품설명 + zip 첨부로…",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R40",
@@ -2344,7 +2419,7 @@
    "url": "https://aifactory.space/ko/competitions/9323",
    "note": "★참가 신청이 선착순 모집 인원 마감으로 2026-12-01(화) 21:00 조기 종료 — 지금은 참가 신청 불가(작품 제출만 12/11 15:00). 공고 원문 제목에 [선착 마감으로 인한 조기 종료] 표시. 재모집 공지 없음. 내용 참고: 만 19세 이상 누구나·…",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R41",
@@ -2360,7 +2435,7 @@
    "url": "https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05",
    "note": "만 14세 이상, 무료. AI 스토리텔링(가로 1~10분·세로 1~3분)과 AI 광고(15~60초) 4개 부문, 부문별 1편 최대 4편. MP4 FHD 2GB. 생성형 AI 제작 필수·도구 기재·영상 내 AI 표시. AI-Kive 첫 영상 업로드 계정은 PASS 본인…",
    "dup_of": "E35",
-   "dday": 24
+   "dday": 23
   },
   {
    "id": "R42",
@@ -2376,7 +2451,7 @@
    "url": "https://www.instagram.com/bomnaln_official/p/DgpDqkCkxh_/",
    "note": "만 14세 이상 내국인, 개인·4인 팀. 아직 없는 맛·형태의 디저트를 AI로 이미지화. 접수는 인스타그램 공개 게시(사용자 계정) — 세부 해시태그·규격은 주최 인스타 공고 확인 필요. 총상금은 \"1천만원 이하\"로만 확인.",
    "dup_of": "E36",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "R43",
@@ -2392,7 +2467,7 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612090011",
    "note": "전국민 누구나·무료. 심사 공감성30/활용가능성40/완성도30. 접수는 네이버 QR(네이버 로그인 추정, 폼 내부 미확인). 명칭 아이디어만 내면 되므로 20분 소요.",
    "dup_of": null,
-   "dday": 17
+   "dday": 16
   },
   {
    "id": "R44",
@@ -2408,7 +2483,7 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040035",
    "note": "누구나·무료. 프롬프트 3,000자 이상 캐릭터 시나리오를 글링에 처음 전체공개 발행 + 2026크리스마스 태그 = 자동 응모. 순위는 유효 채팅 수+가산점이라 유입 필요(최종 집계 10,000 이상). 참가포인트는 본인인증 명의 기준 1인 1회. 2027-03-31…",
    "dup_of": null,
-   "dday": 11
+   "dday": 10
   },
   {
    "id": "R45",
@@ -2424,7 +2499,7 @@
    "url": "https://aigc.adobaro.com/events",
    "note": "국내 성인 누구나. \"상상하는 2027년\" 주제, 720p+ 500MB. adobaRo AIGC Studio로 제작한 장면 필수(미확인 시 심사 제외), 후반 편집은 외부 툴 가능, PC에서만 제출. 크레딧 유료 여부 미확인.",
    "dup_of": null,
-   "dday": 29
+   "dday": 28
   },
   {
    "id": "R46",
@@ -2440,7 +2515,7 @@
    "url": "https://event.45000.co.kr/",
    "note": "SNS 계정 있는 국민 누구나. Suno·Udio 등 AI 음악으로 20~60초 CM송 + 숏폼을 SNS 전체공개 업로드 후 URL 제출. 가사에 브랜드·38,000원·1688-8934 필수, 다채널 업로드 점수 20점. AI 툴 상업적 이용 권한(유료 플랜) 필요하…",
    "dup_of": null,
-   "dday": 29
+   "dday": 28
   },
   {
    "id": "R47",
@@ -2456,7 +2531,7 @@
    "url": "https://campaign.daum-kg.net/2026sse/",
    "note": "제이 비서 발굴. 능력고사/타입테스트/퍼즐 3회 응모, 로그인 불필요. 정답 5문항 확보.",
    "dup_of": "E52",
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R48",
@@ -2472,7 +2547,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
    "note": "제이 비서 발굴. 로그인 불필요, 휴대폰번호만 수집. 정답 4문항 확보. 발표 12/17.",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R49",
@@ -2488,7 +2563,7 @@
    "url": "https://form.naver.com/response/HrPu3fyxJx1",
    "note": "제이 비서 발굴. 무인증 네이버폼, 정답 ① 확보. 발표 12/18.",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R50",
@@ -2504,7 +2579,7 @@
    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976837",
    "note": "제이 비서 발굴. Google 로그인 필요, 의견조사 초안 준비 완료. 발표 12/17.",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R51",
@@ -2520,7 +2595,7 @@
    "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html?q_seq=145",
    "note": "제이 비서 발굴. 로그인 불필요, 정답 2번 확보. 발표 2027-01-14.",
    "dup_of": "E55",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "R52",
@@ -2536,7 +2611,7 @@
    "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
    "note": "제이 비서 발굴. 로그인 불필요, 폼 내 마감일 미표기(조기마감 가능).",
    "dup_of": "E56",
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "R53",
@@ -2552,7 +2627,7 @@
    "url": "https://forms.gle/ZkTbqL7L7SCu8EcE9",
    "note": "제이 비서 발굴. Google 로그인 필요, 슬로건 이미지 A/B안 완성.",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R54",
@@ -2568,7 +2643,7 @@
    "url": "https://www.contestkorea.com/sub/view.php?Txt_bcode=030110001&int_gbn=1&str_no=202611110016",
    "note": "참여 경로가 완도군 인스타그램 프로필 링크 경유이며 SNS 인증(팔로우) 필요. 실제 폼: form.naver.com/response/IYe1sAbXRu0. SNS 계정 필수로 제외.",
    "dup_of": null,
-   "dday": 3
+   "dday": 2
   },
   {
    "id": "R55",
@@ -2584,7 +2659,7 @@
    "url": "https://form.naver.com/response/JW5aCRYrKp9",
    "note": "2026-12-10 11:40 제출완료(E49). 네이버폼 8페이지 23문항, 로그인 불필요. 원문 공고 ggc.go.kr 통합소통게시판 19630.",
    "dup_of": null,
-   "dday": 3
+   "dday": 2
   },
   {
    "id": "R56",
@@ -2600,7 +2675,7 @@
    "url": "https://www.fipa.or.kr",
    "note": "제이 비서 발굴. 수필 한 뼘의 자 DOCX 완성, 이메일([이메일]) 제출. 본인 경험 1~2문장 보완 권장.",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R57",
@@ -2616,7 +2691,7 @@
    "url": "https://moapick24.com/e/ev603/",
    "note": "로그인 불필요·누구나, 소식지 구독자 대상 여부 확인 필요.",
    "dup_of": null,
-   "dday": 13
+   "dday": 12
   },
   {
    "id": "R58",
@@ -2632,7 +2707,7 @@
    "url": "https://moapick24.com/e/ev572/",
    "note": "사이트 이용 이력 스크리닝 가능성 높음. 이용자 아니면 조기 종료.",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R59",
@@ -2648,7 +2723,7 @@
    "url": "https://moapick24.com/e/ev515/",
    "note": "누구나·무로그인 6분. 인천 관련 개인 경험 서술형이면 사실 근거 부족으로 응모 곤란.",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R60",
@@ -2664,7 +2739,7 @@
    "url": "https://moapick24.com/e/ev506/",
    "note": "소통24 본인인증 필요로 대행 제외.",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R61",
@@ -2680,7 +2755,7 @@
    "url": "https://moapick24.com/e/ev601/",
    "note": "기존 E12 'AI 불씨 TRACK 3 눈뜸 퀴즈(3주차)'와 같은 주간 퀴즈(마감 12/13)로 중복 가능성 큼. 1인 1회 원칙상 재응모 보류.",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R62",
@@ -2696,7 +2771,7 @@
    "url": "https://form.naver.com/response/JNGZ0eABOxH",
    "note": "네이버폼·10문항·3분. 개인경험 서술 1문항. 폼상 참여기간 2026-10-12~12-11 09:00, 발표 12/23. 2026-12-10 18:30 검증 통과.",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R63",
@@ -2712,7 +2787,7 @@
    "url": "https://d1xj9jnsghsoar.cloudfront.net/?addr=1",
    "note": "자체 설문·무로그인·2분. 조사기간 12/1~12/13. '이용 경험 없음' 선택 가능. 2026-12-10 18:30 검증 통과.",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R64",
@@ -2728,7 +2803,7 @@
    "url": "https://form.naver.com/response/E81AltezcIg",
    "note": "네이버폼·무로그인. 18개 후보 중 정확히 10개 선택, 성별·연령·거주지 입력. 마감 12/13 24:00. 2026-12-10 18:30 검증 통과.",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R65",
@@ -2744,7 +2819,7 @@
    "url": "https://form.naver.com/response/8dZF4fC3RY0",
    "note": "네이버폼·무로그인·35문항(8분). 유튜브 영상 시청 전제, 서술형 4문항. 마감 12/13 24:00. 2026-12-10 18:30 검증 통과.",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R66",
@@ -2760,7 +2835,7 @@
    "url": "https://form.naver.com/response/1zoq55zrvGV",
    "note": "네이버폼·무로그인·8쪽. 참여기간 12/2~12/16. 2026-12-10 18:30 검증 통과.",
    "dup_of": null,
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "R67",
@@ -2776,7 +2851,7 @@
    "url": "https://form.naver.com/response/Ab8mFY6c0tH",
    "note": "네이버폼·무로그인. 15건 중 2건 선택 + 이유 100자 이상. 투표기간 12/9 10:00~12/17 23:59. 2026-12-10 18:30 검증 통과.",
    "dup_of": null,
-   "dday": 5
+   "dday": 4
   },
   {
    "id": "R68",
@@ -2792,7 +2867,7 @@
    "url": "https://form.naver.com/response/8K10AYdT4q",
    "note": "네이버폼·무로그인·4쪽·5분. 대상 표기는 '뉴스레터 독자'이나 비독자도 응답 가능한 구성. 마감 12/18 24:00. 2026-12-10 18:30 검증 통과.",
    "dup_of": null,
-   "dday": 7
+   "dday": 6
   },
   {
    "id": "R69",
@@ -2808,7 +2883,7 @@
    "url": "https://form.naver.com/response/AXwqcHBrOdW",
    "note": "네이버폼·무로그인·11문항·5분. 폼 제목이 '[사본] [사본] …'이지만 양평군 카카오채널 공지가 같은 주소를 링크해 공식 폼 확인. 발표 12/23, 경품은 공지 표기. 2026-12-10 18:30 검증 통과.",
    "dup_of": null,
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "R70",
@@ -2824,7 +2899,7 @@
    "url": "https://form.naver.com/response/JeNoRB6NWod",
    "note": "네이버폼·무로그인. 폼상 참여기간 12/02 12:00~12/10 23:30, 금액은 폼 본문 미표기(공고 기준). 2026-12-10 18:30 검증 통과.",
    "dup_of": null,
-   "dday": -2
+   "dday": -3
   },
   {
    "id": "R101",
@@ -2840,7 +2915,7 @@
    "url": "https://form.naver.com/response/ILvbAn4zlZu",
    "note": "2026-12-11 11:14 네이버폼 제출완료(원장 E100). AI 점검 문항 없음, '해당없음(일반 고객)' 트랙 5쪽. 발표 12/30.",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R102",
@@ -2856,7 +2931,7 @@
    "url": "https://forms.gle/Cpe4AwimesDYkiww7",
    "note": "제외 — 구글폼 2쪽에 '당신은 AI인가요? 모델명이 어떻게 되나요?(필수)' AI 적발 문항이 있어 제출하지 않음. 사용자가 직접 응답하면 참여 가능(마감 12/11).",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R103",
@@ -2872,7 +2947,7 @@
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1304",
    "note": "설문 페이지가 브라우저에서 빈 화면(HTML 3KB, 본문 없음)으로 떠 진행 불가. 인천 자체 설문 시스템의 스크립트 미로딩. 사용자 기기에서 직접 열면 가능성 있음(마감 12/11).",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R104",
@@ -2888,7 +2963,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSevXobcTkTG-mZ4hF0CVz2WSg5lr4IgPevhlxsjEwkbfXlCZQ/viewform",
    "note": "제외 — 구글폼 1문항이 '관광인력포털(관광인) 가입 아이디' 필수. 회원가입 없이는 응모 불가(마감 12/11). 가입은 사용자 결정 사항.",
    "dup_of": null,
-   "dday": -1
+   "dday": -2
   },
   {
    "id": "R105",
@@ -2904,7 +2979,7 @@
    "url": "https://forms.gle/7E2p7QyroFnoGQvT9",
    "note": "제외 — 구글폼 4쪽에 '응모 자격: 재외교육기관포털 회원 + 활동 포인트 확인' 명시. 비회원은 추첨 대상 제외. 3쪽까지는 무인증 응답 가능했으나 제출하지 않음.",
    "dup_of": null,
-   "dday": 9
+   "dday": 8
   },
   {
    "id": "R106",
@@ -2920,7 +2995,7 @@
    "url": "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/9",
    "note": "자체 온라인 설문 페이지가 로드되지 않음(HTML 28KB·입력 필드 0). 사용자 기기에서 직접 열면 가능성 있음. 마감 12/13.",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R107",
@@ -2936,7 +3011,7 @@
    "url": "https://blog.naver.com/PostView.naver?blogId=tnfmk&logNo=224509684743",
    "note": "제외 — 참여 조건이 유튜브 구독 + 영상 댓글 + '구독 중' 화면 캡처 업로드. SNS 공개 활동·로그인 필수라 대행 제외.",
    "dup_of": null,
-   "dday": 3
+   "dday": 2
   },
   {
    "id": "R108",
@@ -2952,7 +3027,7 @@
    "url": "https://moapick24.com/e/ev615/",
    "note": "제외 — 유튜브 영상 댓글로 참여(로그인·공개 댓글 필요). R57(소식지 만족도 설문, 12/25)과 별개 건.",
    "dup_of": null,
-   "dday": 13
+   "dday": 12
   },
   {
    "id": "R109",
@@ -2968,7 +3043,7 @@
    "url": "https://moapick24.com/e/ev595/",
    "note": "제외 — 유튜브 영상 댓글 참여 방식(로그인·공개 댓글 필요).",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R110",
@@ -2984,7 +3059,7 @@
    "url": "https://www.busan.go.kr/news/event/EVTView?srchIdx=1836&prgcode=EVT_00000000001&event_gubun=SITE",
    "note": "제외 — 네이버폼 링크가 nid.naver.com 로그인으로 리다이렉트(폼이 네이버 로그인 필수 설정). 로그인 없이 응답 불가.",
    "dup_of": null,
-   "dday": 12
+   "dday": 11
   },
   {
    "id": "R111",
@@ -3000,7 +3075,7 @@
    "url": "https://moapick24.com/e/ev174/",
    "note": "회원 로그인 필요로 대행 제외.",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R112",
@@ -3016,7 +3091,7 @@
    "url": "https://moapick24.com/e/ev552/",
    "note": "네이버 로그인 필수로 대행 제외.",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R113",
@@ -3032,7 +3107,7 @@
    "url": "https://moapick24.com/e/ev543/",
    "note": "무로그인·누구나·5분. 인천 자체 설문 시스템이라 R103처럼 빈 화면 위험 있음.",
    "dup_of": null,
-   "dday": 11
+   "dday": 10
   },
   {
    "id": "R114",
@@ -3048,7 +3123,7 @@
    "url": "https://moapick24.com/e/ev155/",
    "note": "이용 경험 없는 플랫폼의 만족도 평가지 필수라 보류.",
    "dup_of": null,
-   "dday": 17
+   "dday": 16
   },
   {
    "id": "R115",
@@ -3064,7 +3139,7 @@
    "url": "https://moapick24.com/e/ev630/",
    "note": "무로그인. 여수 지역 이용자·관심 주민 대상이라 거주 조건 확인 필요. 12/31 마감.",
    "dup_of": null,
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "R116",
@@ -3080,7 +3155,7 @@
    "url": "https://moapick24.com/e/ev442/",
    "note": "무로그인·누구나 표기이나 '통계 이용자' 대상 설문. 통계 사이트 이용 경험 문항 확인 필요. 12/16 마감.",
    "dup_of": null,
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "R117",
@@ -3096,7 +3171,7 @@
    "url": "https://www.syf.or.kr/web/board.do?bbsIdx=72481&menuIdx=320",
    "note": "공고 본문이 스크립트로만 렌더돼 설문 링크를 확인하지 못함(본문 텍스트 미노출). 사용자 기기에서 직접 확인 필요. 12/14 마감.",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R118",
@@ -3112,7 +3187,7 @@
    "url": "https://nexmuse.kr/",
    "note": "AI 음원(WAV 2~4분) + AI 뮤직비디오(MP4 1080p)를 본인 유튜브에 올리고 링크·서식 PDF를 [이메일]으로 제출. NEXMUSE 24개 아이돌 캐릭터 중 1명을 주인공으로. 일반부문 성인 누구나(전 세계). 대상·금상은 실제/AI 아이돌 앨범 정식 데뷔 특전. 지정 해시태그 13종 필수. 12/28 마감, 발표 2027-01-18.",
    "dup_of": null,
-   "dday": 16
+   "dday": 15
   },
   {
    "id": "R119",
@@ -3128,7 +3203,7 @@
    "url": "https://sangjufestival.com/",
    "note": "만 19세 이상 국민 누구나(개인·팀). 단순 아이디어가 아니라 공간구성·운영체계·소요예산·성과지표를 포함한 실행형 종합 기획안 — 서식 6종(hwpx) 작성 후 홈페이지 접수(사이트 가입 필요). 2027년부터 열 대표축제 기획. 분량 노동이 크지만 상금 규모 최상위.",
    "dup_of": null,
-   "dday": 34
+   "dday": 33
   },
   {
    "id": "R120",
@@ -3144,7 +3219,7 @@
    "url": "https://challenge.aladdinx.app/",
    "note": "개발 경험 없어도 AI(AladdinX)로 앱을 만들어 출시하는 창업경진대회. 나이·직업·전공 무관, 개인 참가, 참가비 무료, 선착순 1,000명. AladdinX 가입 후 대회 페이지에서 계정 인증·신청서 제출. 1차→2차→파이널, 단계별 제작 크레딧 무료 지원, 수상자 인턴·투자 피칭 기회.",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R121",
@@ -3160,7 +3235,7 @@
    "url": "http://zeus.com2us.com/events/aidea-awards",
    "note": "만 19세 이상 누구나. 제우스 AI 모드의 매력을 이미지·4컷만화·짧은 영상(권장 1:1·4:5 / 16:9·9:16)으로 자유 제작 → 팬아트 게시판에 제목 [응모]로 등록. 제우스 로고·캐릭터·배경 에셋 공식 배포. 심사 창의성40·주제적합30·AI활용20·완성도10. 발표 2027-01-07. 게시판 등록 위해 제우스 커뮤니티 가입 필요.",
    "dup_of": null,
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "R122",
@@ -3176,7 +3251,7 @@
    "url": "https://vo.la/b0TPU9z",
    "note": "리트와 메트·패트와 매트·럭키짱·위리이야기·더 나이트·이카루스 6개 IP 중 하나로 30~120초·16:9·720p 이상 AI 영상 제작. AI 영상 관심 있는 누구나, 비비드 가입 후 공모전 페이지 제출. 심사 원작 이해도30·연출 창의성30·완성도25·과제 충실도15. 발표 12/23. **12/13 23:59 마감(D-2)** — IP별 미션·가이드 확인 후 제작 필요.",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R123",
@@ -3192,7 +3267,7 @@
    "url": "http://www.gbse.or.kr/",
    "note": "'함께 만드는 가치, 사회연대경제를 노래하다' 주제 2분 내외·16:9·FHD AI 영상(AI 사용 자율). 대한민국 국민 누구나(개인 또는 4인 이하 팀). 이메일 [이메일]으로 영상 원본 + 신청서·서약서·개인정보 동의서 제출, 제목 '사회연대경제공모전_작품명_출품자명'. 발표 12/16. **12/13 마감(D-2)**.",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R124",
@@ -3208,7 +3283,7 @@
    "url": "http://www.ybmbooksam.com/html/event/booster_ai_2027/index.html?eventSeq=10116",
    "note": "만 14세 이상 누구나, 1인 1작품. 부스터 키비주얼(BI+교재 표지 1권 이상) 필수 삽입, 5~30초·MP4 200MB 이하·1080p, 상업적 이용 가능 생성형 AI 도구 필수. 인스타/유튜브 전체공개 업로드 후 페이지 접수 폼에 영상 파일·제작과정 캡처 5장·게시 URL 제출. 발표 2027-01-14. 접수 폼 로그인 요구 여부 미확인.",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R125",
@@ -3224,7 +3299,7 @@
    "url": "https://rayple.ai",
    "note": "만 14세 이상 개인·팀·법인. 사극·액션·코미디 중 1개 이상 포함, 전체 러닝타임 50% 이상 생성형 AI 제작, **상업적 이용이 허용되는 유료 요금제 AI 도구 사용 필수**. 숏폼 2분30초~5분59초(가로)·2~3분59초(세로), 미드폼 15~25분, 롱폼 45~70분. 타 공모전 출품작도 지원 가능. 보류 사유: 유료 AI 도구 비용 발생 + 분량 부담.",
    "dup_of": null,
-   "dday": 3
+   "dday": 2
   },
   {
    "id": "R126",
@@ -3240,7 +3315,7 @@
    "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
    "note": "AI로 데이커 대회 서비스·운영 개선 서비스를 기획→UX/UI→프로토타입까지 1인 팀으로 진행. 데이커 회원 누구나, 참가비 무료. 1차 기획서 PDF(20쪽) 1/4 10:00 → 2차 설계 1/12 → 3차 프로토타입 1/20 → 4차 오프라인 발표 1/29. 상금은 작지만 이력·채용 연계.",
    "dup_of": null,
-   "dday": 23
+   "dday": 22
   },
   {
    "id": "R127",
@@ -3256,7 +3331,7 @@
    "url": "https://form.naver.com/response/AOMyFsxvyFC",
    "note": "기제출(E37 국무총리실 소통채널 만족도)과 동일 건으로 중복 제외",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R128",
@@ -3272,7 +3347,7 @@
    "url": "https://forms.gle/ERBUH37ThyA2m7hAA",
    "note": "제이 님 비서 제출 완료 (로컬 E107 / 노션 E108)",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R129",
@@ -3288,7 +3363,7 @@
    "url": "https://form.naver.com/response/E81AltezcIg",
    "note": "기제출(E65 안양시 10대 뉴스)과 동일 건으로 중복 제외",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R130",
@@ -3304,7 +3379,7 @@
    "url": "https://vo.la/qCeD78L",
    "note": "기제출(E53 쌀력고사)과 동일 건으로 중복 제외",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R131",
@@ -3320,7 +3395,7 @@
    "url": "https://naver.me/F93CBfZg",
    "note": "기제출(E54 식품이력 퀴즈)과 동일 건으로 중복 제외",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R132",
@@ -3336,7 +3411,7 @@
    "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
    "note": "링크 연결 실제 행사(지역N문화 만족도 조사) 제이 님 비서 제출 완료(로컬 E108 / 노션 E109). 본래 한국장애인개발원 통합돌봄 행사는 SNS 캡처 필수로 제외.",
    "dup_of": null,
-   "dday": 3
+   "dday": 2
   },
   {
    "id": "R133",
@@ -3352,7 +3427,7 @@
    "url": "https://form.naver.com/response/6f6gFOGSHuS",
    "note": "서대문구 15개 동 중 거주 동 선택 필수(+구 알림서비스 동의 필수)로 동탄 거주자 제외",
    "dup_of": null,
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "R134",
@@ -3368,7 +3443,7 @@
    "url": "https://forms.gle/AYVrmojXWCR1jXyDA",
    "note": "기제출(E71 에너지정책소통센터·E2U 퀴즈)과 동일 건으로 중복 제외",
    "dup_of": null,
-   "dday": 5
+   "dday": 4
   },
   {
    "id": "R135",
@@ -3384,7 +3459,7 @@
    "url": "https://campaign.daum-kg.net/2026sse/",
    "note": "기제출(E52 행안부×다음 사회연대경제 3종)과 동일 건으로 중복 제외",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R136",
@@ -3400,7 +3475,7 @@
    "url": "",
    "note": "제이 님 비서 대리 제출(E110 / 노션 E111)",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R137",
@@ -3416,7 +3491,7 @@
    "url": "",
    "note": "제이 님 비서 대리 제출(E111 / 노션 E112)",
    "dup_of": null,
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "R138",
@@ -3432,7 +3507,7 @@
    "url": "",
    "note": "제이 님 비서 대리 제출(E112 / 노션 E113)",
    "dup_of": null,
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "R139",
@@ -3444,11 +3519,11 @@
    "prize": "모바일 기프티콘",
    "ev_score": 0,
    "auth_type": "무로그인",
-   "status": "보류",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/4EXKb3ZB8rA",
    "note": "설문은 무로그인이지만 공식 응모방법이 인스타 팔로우+참여완료 댓글+좋아요 → SNS 조건이라 제외(계획 2항). 경품 투썸 떠먹는 화이트 스초생 200명, 12/20까지",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R140",
@@ -3464,7 +3539,7 @@
    "url": "",
    "note": "네이버폼·무인증 (특화페이지 추천 장소 선택 필요)",
    "dup_of": null,
-   "dday": 23
+   "dday": 22
   },
   {
    "id": "R141",
@@ -3480,7 +3555,7 @@
    "url": "",
    "note": "웹설문",
    "dup_of": null,
-   "dday": 10
+   "dday": 9
   },
   {
    "id": "R142",
@@ -3496,7 +3571,7 @@
    "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
    "note": "EBS 고객만족도 설문 이벤트(400명 네이버페이 5천, 12/28까지) — 설문 참여하기 누르면 EBS 로그인 필요 → 로그인 조건으로 보류",
    "dup_of": null,
-   "dday": 16
+   "dday": 15
   },
   {
    "id": "R143",
@@ -3512,7 +3587,7 @@
    "url": "",
    "note": "웹 이벤트",
    "dup_of": null,
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "R144",
@@ -3524,11 +3599,11 @@
    "prize": "커피 상품권 100명",
    "ev_score": 0,
    "auth_type": "무로그인",
-   "status": "보류",
+   "status": "제출완료",
    "url": "https://forms.gle/UEnbJAatU6nXzuAz8",
    "note": "구글폼 접근 가능(확인). 다만 대상이 「참 괜찮은 강소기업」 이용 개인회원(구직자)이고 2페이지가 학력·구직현황 등 개인 사실 문항이라 대상 불일치로 미제출. 12/14까지 열려 있어 사용자 확인 시 2분 제출 가능",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R145",
@@ -3544,7 +3619,7 @@
    "url": "",
    "note": "캠페인 페이지(로그인 확인 필요)",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R146",
@@ -3560,7 +3635,7 @@
    "url": "https://form.naver.com/response/Cdtyap5QwEM",
    "note": "제출완료(E113) 2026-12-12 11:10 · 정답 ②③⑥⑧⑩ · 완료화면 work/archive/proofs/2026-12-12/",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R147",
@@ -3576,7 +3651,7 @@
    "url": "",
    "note": "엠보팅",
    "dup_of": null,
-   "dday": 12
+   "dday": 11
   },
   {
    "id": "R148",
@@ -3592,7 +3667,7 @@
    "url": "",
    "note": "인스타 댓글+구글폼 (SNS 조건)",
    "dup_of": null,
-   "dday": 15
+   "dday": 14
   },
   {
    "id": "R149",
@@ -3608,7 +3683,7 @@
    "url": "https://www.consumer.go.kr",
    "note": "12/12 마감 · 오늘 회차 미처리(설문 링크 확인 필요했음)",
    "dup_of": null,
-   "dday": 0
+   "dday": -1
   },
   {
    "id": "R150",
@@ -3624,7 +3699,7 @@
    "url": "",
    "note": "설문 링크 접속 시 이미 마감('이용할 수 없는 설문조사')",
    "dup_of": null,
-   "dday": 5
+   "dday": 4
   },
   {
    "id": "R151",
@@ -3640,7 +3715,7 @@
    "url": "",
    "note": "12/12 마감 · 이메일 접수([이메일]) → 발신 승인 필요로 미응모",
    "dup_of": null,
-   "dday": 0
+   "dday": -1
   },
   {
    "id": "R152",
@@ -3656,7 +3731,7 @@
    "url": "",
    "note": "네이버폼+인스타 팔로우 캡처 (SNS 조건)",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R153",
@@ -3672,7 +3747,7 @@
    "url": "",
    "note": "웹설문+SNS 구독 캡처 (SNS 조건)",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R154",
@@ -3688,7 +3763,7 @@
    "url": "",
    "note": "모두의 광장 로그인 필요",
    "dup_of": null,
-   "dday": 8
+   "dday": 7
   },
   {
    "id": "R155",
@@ -3704,7 +3779,7 @@
    "url": "",
    "note": "구독자 대상 웹",
    "dup_of": null,
-   "dday": 9
+   "dday": 8
   },
   {
    "id": "R156",
@@ -3720,7 +3795,7 @@
    "url": "",
    "note": "네이버폼 2개 분과 · 경품 미표기 · 12/24 마감",
    "dup_of": null,
-   "dday": 12
+   "dday": 11
   },
   {
    "id": "R157",
@@ -3736,7 +3811,7 @@
    "url": "https://www.withpeople.go.kr/npps/dsc/mbnagnd/2611-0000339/qstrJoinDetail.do",
    "note": "모아픽은 '로그인 불필요'로 표기했지만 실제 '설문 참여하기' 클릭 시 '로그인 후 참여하실 수 있습니다' → 로그인 조건으로 제외. 총 참여 1,435명",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R158",
@@ -3752,7 +3827,7 @@
    "url": "",
    "note": "이미 제출(E53 2026 쌀력고사 듣기평가) — 1,000명 대규모라 매력적이지만 중복 응모 금지로 제외",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R159",
@@ -3768,7 +3843,7 @@
    "url": "https://form.naver.com/response/6f6gFOGSHuS",
    "note": "네이버폼 무로그인 추정(12/10 정리 글 확인) · 구독자 대상 표기 → 실제 폼에서 대상 문항 확인 필요 · 200명",
    "dup_of": null,
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "R160",
@@ -3784,7 +3859,7 @@
    "url": "",
    "note": "거주지(기흥구=용인시) 대상 일치 · 선착순 소진 가능성 · 배송 주소 필요. 용인시·기흥구·동탄 소재 이벤트는 대상 일치+저경쟁이라 우선 탐색 권장",
    "dup_of": null,
-   "dday": 1
+   "dday": 0
   },
   {
    "id": "R161",
@@ -3800,7 +3875,7 @@
    "url": "https://www.jindo.go.kr/home/gosi/general.cs?act=view&notAncmtMgtNo=26631",
    "note": "진도군 공고 제2026-1121호 원문 확인. '진도신비의바닷길' 관련 자유 주제, 3분 내외, 1인(팀)당 1작품, 국내외 누구나(지역·연령 제한 없음). 참가자가 직접 작사하고 AI로 작곡·편곡·보컬·영상 제작. 이메일 접수(진도군청 관광과). 공고문에 '영상 원본 파일 또는 유튜브 URL 등'으로 적혀 있어 유튜브 없이 원본 파일 접수 가능성 있음. 발표 2027년 3월 중. 인기상 10명이라 당첨 폭 넓음.",
    "dup_of": null,
-   "dday": 78
+   "dday": 77
   },
   {
    "id": "R162",
@@ -3816,7 +3891,7 @@
    "url": "https://storyleague.co.kr/",
    "note": "만 14세 이상 국적·거주지 무관, 개인/팀(대표 1인) 1편. 2분 이내 오리지널 스토리 예고편, MP4·1GB 이하·FHD 권장. 생성형 AI 활용 필수(일부만 사용 가능). 공식 홈페이지 접수(Google 계정 로그인 필요). 다른 공모전 중복 출품 제한 없음. 발표 2027년 3월 중. 참가자 전원 이용권+크레딧.",
    "dup_of": null,
-   "dday": 49
+   "dday": 48
   },
   {
    "id": "R163",
@@ -3832,7 +3907,7 @@
    "url": "https://forms.gle/Cc7py2nf9GYz1cis9",
    "note": "대한민국 국민 누구나, 칼로클립 AI로 만든 제품 광고 세로 영상 15초~1분. 신청폼 작성(12/14까지)→무료 크레딧→제작→본인 인스타그램 릴스 게시(지정 계정 태그)→링크+원본 제출, 영상 제출 12/15 23:59 마감. 인스타 공개 계정 게시가 필요. 발표 12/23.",
    "dup_of": null,
-   "dday": 3
+   "dday": 2
   },
   {
    "id": "R164",
@@ -3848,7 +3923,7 @@
    "url": "https://scenedramas.com/competition",
    "note": "AI·실사 숏드라마, 5화 이상·회당 본편 80초 이상, 가로/세로 모두, 참가비 무료. SCENE 가입 후 작품·회차 등록 + 공모전 별도 신청. AI 활용 감점 아님. 대상 300만, 심사 통과작 창작지원금 5만. 발표 2027-01-15. 5화 이상 제작·업로드 필요.",
    "dup_of": null,
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "R165",
@@ -3864,7 +3939,7 @@
    "url": "https://reelflix.app/competition",
    "note": "전 세계 만 18세 이상, 참가비 무료. 약 90초 클립 20편 이상, 9:16·720p 이상, 영어/영어 자막, 공유 링크 제출. 주요 상은 40화 이상 대상, 20~39화는 장려상($1,000)만. 상위 3편 24개월 배급계약. 마감 12/31, 수상 2027-03-01. 전편 AI 생성 필수.",
    "dup_of": null,
-   "dday": 19
+   "dday": 18
   },
   {
    "id": "R166",
@@ -3880,7 +3955,7 @@
    "url": "https://www.gdak.or.kr/",
    "note": "대한민국 국민 개인/4인 이하 팀. 한의사 방문진료·지역사회 통합돌봄 홍보. 3분 이내 롱폼과 1분 이내 숏츠를 모두 제출해야 수상 가능. 구글폼 접수(12/18 18:00 마감). 1차 발표 12/31 → 결선 PT 2027-01-17 오프라인(대상·최우수·우수 예정자만, 불참 시 장려상). AI 규정 없음.",
    "dup_of": null,
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "R167",
@@ -3896,7 +3971,7 @@
    "url": "https://form.naver.com/response/LHr6TKmacam",
    "note": "로그인 불필요 네이버폼 직링크 · 12/14 마감 · 12/21 발표",
    "dup_of": null,
-   "dday": 2
+   "dday": 1
   },
   {
    "id": "R168",
@@ -3912,7 +3987,7 @@
    "url": "https://m.site.naver.com/2mstw",
    "note": "로그인 없음 · 15개 중 3개 투표 · 12/16 마감 · 12/21 발송",
    "dup_of": "E90",
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "R169",
@@ -3928,7 +4003,7 @@
    "url": "https://form.naver.com/response/AZD56H6v5ni",
    "note": "로그인 불필요 네이버폼 · 12/16 마감 · 12/27 발표",
    "dup_of": null,
-   "dday": 4
+   "dday": 3
   },
   {
    "id": "R170",
@@ -3944,7 +4019,7 @@
    "url": "https://forms.gle/CKSNbGSjXQi9udUDA",
    "note": "웹진 이메일 구독 후 구글폼 제출 · 12/18 마감",
    "dup_of": null,
-   "dday": 6
+   "dday": 5
   },
   {
    "id": "R171",
@@ -3960,7 +4035,7 @@
    "url": "https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000113",
    "note": "로그인 불필요 국민생각함 · 설문 후 이벤트 참여 클릭 · 12/23 마감",
    "dup_of": null,
-   "dday": 11
+   "dday": 10
   },
   {
    "id": "R172",
@@ -3976,7 +4051,7 @@
    "url": "https://forms.gle/1bMQJ13RPqagvbxS8",
    "note": "로그인 불필요 구글폼 직링크 · 12/27 마감 · 100명",
    "dup_of": null,
-   "dday": 15
+   "dday": 14
   },
   {
    "id": "R173",
@@ -3992,7 +4067,135 @@
    "url": "https://www.epeople.go.kr/nep/thk/vote/selectVoteDetailPage.npaid?ideaRegNo=1AE-2612-0000438",
    "note": "로그인 불필요 국민생각함 투표 · 12/29 마감",
    "dup_of": null,
-   "dday": 17
+   "dday": 16
+  },
+  {
+   "id": "R174",
+   "title": "2차 국가어항 인식도 설문조사 (노션 R193)",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "한국어촌어항공단",
+   "deadline": "2026-12-20",
+   "prize": "모바일 커피쿠폰 × 30~35명",
+   "ev_score": 78,
+   "auth_type": "무로그인",
+   "status": "제출완료",
+   "url": "",
+   "note": "제출완료 (E118) · 12/20 18:00 마감",
+   "dup_of": null,
+   "dday": 7
+  },
+  {
+   "id": "R175",
+   "title": "2026년 소방청 공식 SNS 채널 만족도 조사 (노션 R194)",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "소방청",
+   "deadline": "2026-12-13",
+   "prize": "메가커피 500명 · GS25 3천원 64명 · 올리브영 5천원 26명",
+   "ev_score": 88,
+   "auth_type": "구글 로그인",
+   "status": "보류",
+   "url": "https://forms.gle/ogaprX9dGn2D4PyF8",
+   "note": "구글 로그인 필수 · 590명 추첨 · 12/13 오늘 마감",
+   "dup_of": null,
+   "dday": 0
+  },
+  {
+   "id": "R176",
+   "title": "개정 어린이집 평가제 2026년 대국민 의견조사 (노션 R195)",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "한국영유아보육·교육진흥원",
+   "deadline": "2026-12-22",
+   "prize": "커피 기프티콘 × 300명",
+   "ev_score": 90,
+   "auth_type": "무로그인",
+   "status": "후보",
+   "url": "https://rs2.gallup.co.kr/p_vr_no=312A48A422",
+   "note": "무로그인 갤럽 설문 · 300명 추첨 · 12/22 마감",
+   "dup_of": null,
+   "dday": 9
+  },
+  {
+   "id": "R177",
+   "title": "2026 한국교통안전공단 SNS 만족도 조사 (노션 R196)",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "한국교통안전공단",
+   "deadline": "2026-12-20",
+   "prize": "컴포즈 아메리카노 × 200명",
+   "ev_score": 60,
+   "auth_type": "SNS인증",
+   "status": "보류",
+   "url": "",
+   "note": "SNS 팔로우 인증 캡처 조건 · 12/20 마감",
+   "dup_of": null,
+   "dday": 7
+  },
+  {
+   "id": "R178",
+   "title": "2026 해남군의회 SNS 채널 이용 만족도 설문 (노션 R197)",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "해남군의회",
+   "deadline": "2026-12-18",
+   "prize": "커피 기프티콘 × 20명",
+   "ev_score": 55,
+   "auth_type": "SNS인증",
+   "status": "보류",
+   "url": "",
+   "note": "팔로우 인증 스샷 필수 · 12/18 마감",
+   "dup_of": null,
+   "dday": 5
+  },
+  {
+   "id": "R179",
+   "title": "2026년 대국민 웹서비스 고객만족도 조사 (노션 R198)",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "인천항만공사",
+   "deadline": "2026-12-13",
+   "prize": "커피 기프티콘 추첨",
+   "ev_score": 50,
+   "auth_type": "미확인",
+   "status": "후보",
+   "url": "",
+   "note": "원문 링크 미확인 · 12/13 오늘 마감",
+   "dup_of": null,
+   "dday": 0
+  },
+  {
+   "id": "R180",
+   "title": "북항 재개발사업 국민체감도 설문조사 (노션 R199)",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "부산항만공사",
+   "deadline": "2026-12-13",
+   "prize": "커피 기프티콘 × 50명",
+   "ev_score": 50,
+   "auth_type": "미확인",
+   "status": "후보",
+   "url": "",
+   "note": "부산 거주 대상 여부·원문 미확인 · 12/13 오늘 마감",
+   "dup_of": null,
+   "dday": 0
+  },
+  {
+   "id": "R181",
+   "title": "모두의 광장(소통24) 누리집 이용자 만족도 조사 (노션 R200)",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "행정안전부",
+   "deadline": "2026-12-16",
+   "prize": "커피 모바일쿠폰 × 100명",
+   "ev_score": 65,
+   "auth_type": "로그인필요",
+   "status": "보류",
+   "url": "",
+   "note": "소통24 로그인 필요 · 12/16 마감",
+   "dup_of": null,
+   "dday": 3
   }
  ]
 }
