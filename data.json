@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T03:14:57+09:00",
+ "generated_at": "2026-12-12T11:13:00+09:00",
  "today": "2026-12-12",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 111,
-  "submitted": 105,
+  "total_entries": 112,
+  "submitted": 106,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
   "announce_soon": 21,
-  "total_targets": 126,
-  "open_targets": 18,
+  "total_targets": 128,
+  "open_targets": 13,
   "dup_targets": 15,
-  "targets_due_3d": 4,
-  "submitted_targets": 44,
+  "targets_due_3d": 1,
+  "submitted_targets": 45,
   "excluded_targets": 33
  },
  "entries": [
@@ -1688,6 +1688,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 6
+  },
+  {
+   "id": "E113",
+   "title": "국립중앙도서관 「오늘의 도서관」 348호 읽으면 보이는 퀴즈",
+   "cat": "quiz",
+   "cat_ko": "퀴즈",
+   "host": "국립중앙도서관",
+   "status": "제출완료",
+   "deadline": "2026-12-14",
+   "announce_date": "",
+   "prize": "커피 기프티콘 1만원 × 2명",
+   "url": "https://form.naver.com/response/Cdtyap5QwEM",
+   "summary": "무로그인 네이버폼 퀴즈 5문항 제출 완료 (2026-12-12 11:10). 정답 ②③⑥⑧⑩ (348호 9·11·16·43·49쪽 도서).",
+   "updated_at": "",
+   "dday": 2
   }
  ],
  "targets": [
@@ -3429,9 +3444,9 @@
    "prize": "모바일 기프티콘",
    "ev_score": 0,
    "auth_type": "무로그인",
-   "status": "후보",
-   "url": "",
-   "note": "네이버폼 9페이지·무인증 (다음 회차 제출)",
+   "status": "보류",
+   "url": "https://form.naver.com/response/4EXKb3ZB8rA",
+   "note": "설문은 무로그인이지만 공식 응모방법이 인스타 팔로우+참여완료 댓글+좋아요 → SNS 조건이라 제외(계획 2항). 경품 투썸 떠먹는 화이트 스초생 200명, 12/20까지",
    "dup_of": null,
    "dday": 8
   },
@@ -3477,9 +3492,9 @@
    "prize": "네이버페이 5천원 400명",
    "ev_score": 0,
    "auth_type": "확인필요",
-   "status": "후보",
-   "url": "",
-   "note": "웹 이벤트",
+   "status": "보류",
+   "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
+   "note": "EBS 고객만족도 설문 이벤트(400명 네이버페이 5천, 12/28까지) — 설문 참여하기 누르면 EBS 로그인 필요 → 로그인 조건으로 보류",
    "dup_of": null,
    "dday": 16
   },
@@ -3509,9 +3524,9 @@
    "prize": "커피 상품권 100명",
    "ev_score": 0,
    "auth_type": "무로그인",
-   "status": "후보",
-   "url": "",
-   "note": "구글폼·무인증 (바로 제출 가능)",
+   "status": "보류",
+   "url": "https://forms.gle/UEnbJAatU6nXzuAz8",
+   "note": "구글폼 접근 가능(확인). 다만 대상이 「참 괜찮은 강소기업」 이용 개인회원(구직자)이고 2페이지가 학력·구직현황 등 개인 사실 문항이라 대상 불일치로 미제출. 12/14까지 열려 있어 사용자 확인 시 2분 제출 가능",
    "dup_of": null,
    "dday": 2
   },
@@ -3541,9 +3556,9 @@
    "prize": "커피 1만원 2명",
    "ev_score": 0,
    "auth_type": "무로그인",
-   "status": "후보",
-   "url": "",
-   "note": "네이버폼·무인증 (정답 힌트 9·11·16·43·49쪽)",
+   "status": "제출완료",
+   "url": "https://form.naver.com/response/Cdtyap5QwEM",
+   "note": "제출완료(E113) 2026-12-12 11:10 · 정답 ②③⑥⑧⑩ · 완료화면 work/archive/proofs/2026-12-12/",
    "dup_of": null,
    "dday": 2
   },
@@ -3589,9 +3604,9 @@
    "prize": "투썸 커피 100명",
    "ev_score": 0,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "마감",
    "url": "https://www.consumer.go.kr",
-   "note": "12/12(오늘) 마감·공지 5425 설문 링크 확인 필요",
+   "note": "12/12 마감 · 오늘 회차 미처리(설문 링크 확인 필요했음)",
    "dup_of": null,
    "dday": 0
   },
@@ -3621,9 +3636,9 @@
    "prize": "모바일 상품권 10명",
    "ev_score": 0,
    "auth_type": "이메일",
-   "status": "보류",
+   "status": "마감",
    "url": "",
-   "note": "12/12(오늘) 마감·이메일 접수([이메일]), 발송 승인 필요",
+   "note": "12/12 마감 · 이메일 접수([이메일]) → 발신 승인 필요로 미응모",
    "dup_of": null,
    "dday": 0
   },
@@ -3703,9 +3718,41 @@
    "auth_type": "무로그인",
    "status": "후보",
    "url": "",
-   "note": "네이버폼 2개 분과",
+   "note": "네이버폼 2개 분과 · 경품 미표기 · 12/24 마감",
    "dup_of": null,
    "dday": 12
+  },
+  {
+   "id": "R157",
+   "title": "국민권익위 KTX 유아동반칸 표시 개선 설문",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "국민권익위원회·내생각엔",
+   "deadline": "2026-12-13",
+   "prize": "모바일 온누리상품권 1만원 × 20명",
+   "ev_score": 0,
+   "auth_type": "로그인필요",
+   "status": "보류",
+   "url": "https://www.withpeople.go.kr/npps/dsc/mbnagnd/2611-0000339/qstrJoinDetail.do",
+   "note": "모아픽은 '로그인 불필요'로 표기했지만 실제 '설문 참여하기' 클릭 시 '로그인 후 참여하실 수 있습니다' → 로그인 조건으로 제외. 총 참여 1,435명",
+   "dup_of": null,
+   "dday": 1
+  },
+  {
+   "id": "R158",
+   "title": "한국쌀산업연합회 2026 쌀력고사 듣기평가",
+   "cat": "quiz",
+   "cat_ko": "퀴즈",
+   "host": "농림축산식품부·한국쌀산업연합회",
+   "deadline": "2026-12-14",
+   "prize": "네이버페이 5,000원 × 1,000명",
+   "ev_score": 0,
+   "auth_type": "무로그인",
+   "status": "중복",
+   "url": "",
+   "note": "이미 제출(E53 2026 쌀력고사 듣기평가) — 1,000명 대규모라 매력적이지만 중복 응모 금지로 제외",
+   "dup_of": null,
+   "dday": 2
   }
  ]
 }
