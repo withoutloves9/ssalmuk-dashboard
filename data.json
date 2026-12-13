@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T15:26:53+09:00",
+ "generated_at": "2026-12-13T15:35:50+09:00",
  "today": "2026-12-13",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,19 +9,19 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 121,
-  "submitted": 115,
+  "total_entries": 124,
+  "submitted": 118,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
   "announce_soon": 23,
   "total_targets": 170,
-  "open_targets": 33,
-  "dup_targets": 14,
-  "targets_due_3d": 9,
-  "submitted_targets": 53,
-  "excluded_targets": 41
+  "open_targets": 27,
+  "dup_targets": 13,
+  "targets_due_3d": 7,
+  "submitted_targets": 56,
+  "excluded_targets": 44
  },
  "entries": [
   {
@@ -1838,6 +1838,51 @@
    "summary": "개인 응모(롱폼+숏폼) 구글폼 접수 후 이메일 제출 완료 (2026-12-13 15:25).",
    "updated_at": "2026-12-13T15:26:53+09:00",
    "dday": 5
+  },
+  {
+   "id": "E123",
+   "title": "충청북도 괴산군 2026 괴산군 SNS AWARDS",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "충청북도 괴산군",
+   "status": "제출완료",
+   "deadline": "2026-12-14",
+   "announce_date": "2026-12-21",
+   "prize": "모바일 기프티콘 5,000원 × 100명",
+   "url": "https://form.naver.com/response/LHr6TKmacam",
+   "summary": "무로그인 네이버폼 투표 완료 (2026-12-13 15:27).",
+   "updated_at": "2026-12-13T15:35:00+09:00",
+   "dday": 1
+  },
+  {
+   "id": "E124",
+   "title": "가톨릭 POLL 연말 나눔 설문",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "가톨릭신문",
+   "status": "제출완료",
+   "deadline": "2026-12-16",
+   "announce_date": "2026-12-27",
+   "prize": "커피 쿠폰 추첨",
+   "url": "https://form.naver.com/response/AZD56H6v5ni",
+   "summary": "무로그인 네이버폼 설문 완료 (2026-12-13 15:28).",
+   "updated_at": "2026-12-13T15:35:00+09:00",
+   "dday": 3
+  },
+  {
+   "id": "E125",
+   "title": "한국지능정보사회진흥원(NIA) 원-윈도우 홈페이지 만족도 설문조사",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "한국지능정보사회진흥원(NIA)",
+   "status": "제출완료",
+   "deadline": "2026-12-27",
+   "announce_date": "",
+   "prize": "모바일 상품권 5,000원 × 100명",
+   "url": "https://forms.gle/1bMQJ13RPqagvbxS8",
+   "summary": "무로그인 구글폼 설문 완료 (2026-12-13 15:32).",
+   "updated_at": "2026-12-13T15:35:00+09:00",
+   "dday": 14
   }
  ],
  "targets": [
@@ -4027,9 +4072,9 @@
    "prize": "모바일 기프티콘 5,000원 × 100명",
    "ev_score": 82,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/LHr6TKmacam",
-   "note": "로그인 불필요 네이버폼 직링크 · 12/14 마감 · 12/21 발표",
+   "note": "제출완료 · 로그인 불필요 네이버폼 직링크 · 12/14 마감 · 12/21 발표",
    "dup_of": null,
    "dday": 1
   },
@@ -4043,10 +4088,10 @@
    "prize": "커피 기프티콘 × 100명",
    "ev_score": 84,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "중복",
    "url": "https://m.site.naver.com/2mstw",
-   "note": "로그인 없음 · 15개 중 3개 투표 · 12/16 마감 · 12/21 발송",
-   "dup_of": "E90",
+   "note": "중복 · 로그인 없음 · 15개 중 3개 투표 · 12/16 마감 · 12/21 발송",
+   "dup_of": null,
    "dday": 3
   },
   {
@@ -4059,9 +4104,9 @@
    "prize": "커피 쿠폰 추첨",
    "ev_score": 76,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/AZD56H6v5ni",
-   "note": "로그인 불필요 네이버폼 · 12/16 마감 · 12/27 발표",
+   "note": "제출완료 · 로그인 불필요 네이버폼 · 12/16 마감 · 12/27 발표",
    "dup_of": null,
    "dday": 3
   },
@@ -4075,9 +4120,9 @@
    "prize": "네이버페이 5만원(1명)·3만원(2명)·3천원(10명) 총 13명",
    "ev_score": 79,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제외",
    "url": "https://forms.gle/CKSNbGSjXQi9udUDA",
-   "note": "웹진 이메일 구독 후 구글폼 제출 · 12/18 마감",
+   "note": "제외 · 웹진 이메일 구독 후 구글폼 제출 · 12/18 마감",
    "dup_of": null,
    "dday": 5
   },
@@ -4091,9 +4136,9 @@
    "prize": "모바일 편의점 쿠폰 1만원 이내 × 200여명",
    "ev_score": 88,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제외",
    "url": "https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000113",
-   "note": "로그인 불필요 국민생각함 · 설문 후 이벤트 참여 클릭 · 12/23 마감",
+   "note": "제외 · 로그인 불필요 국민생각함 · 설문 후 이벤트 참여 클릭 · 12/23 마감",
    "dup_of": null,
    "dday": 10
   },
@@ -4107,9 +4152,9 @@
    "prize": "모바일 상품권 5,000원 × 100명",
    "ev_score": 85,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://forms.gle/1bMQJ13RPqagvbxS8",
-   "note": "로그인 불필요 구글폼 직링크 · 12/27 마감 · 100명",
+   "note": "제출완료 · 로그인 불필요 구글폼 직링크 · 12/27 마감 · 100명",
    "dup_of": null,
    "dday": 14
   },
@@ -4123,9 +4168,9 @@
    "prize": "모바일 기프티콘 × 10명",
    "ev_score": 75,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제외",
    "url": "https://www.epeople.go.kr/nep/thk/vote/selectVoteDetailPage.npaid?ideaRegNo=1AE-2612-0000438",
-   "note": "로그인 불필요 국민생각함 투표 · 12/29 마감",
+   "note": "제외 · 로그인 불필요 국민생각함 투표 · 12/29 마감",
    "dup_of": null,
    "dday": 16
   },
