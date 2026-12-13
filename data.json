@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T14:11:38+09:00",
+ "generated_at": "2026-12-13T15:26:53+09:00",
  "today": "2026-12-13",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 120,
-  "submitted": 114,
+  "total_entries": 121,
+  "submitted": 115,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
   "announce_soon": 23,
   "total_targets": 170,
-  "open_targets": 34,
+  "open_targets": 33,
   "dup_targets": 14,
   "targets_due_3d": 9,
-  "submitted_targets": 52,
+  "submitted_targets": 53,
   "excluded_targets": 41
  },
  "entries": [
@@ -1823,6 +1823,21 @@
    "summary": "무로그인 구글폼 SNS 만족도 조사 제출 완료 (2026-12-13 11:16).",
    "updated_at": "",
    "dday": 1
+  },
+  {
+   "id": "E122",
+   "title": "2026 경기도한의사회 한의약 컨텐츠 공모전 — 「집이 진료실이 됩니다」",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "경기도한의사회",
+   "status": "제출완료",
+   "deadline": "2026-12-18",
+   "announce_date": "2026-12-31",
+   "prize": "총 750만원 / 16팀 (대상 300만 · 최우수 100만×2 · 우수 50만×3 · 장려 10만×10)",
+   "url": "https://www.gdak.or.kr/",
+   "summary": "개인 응모(롱폼+숏폼) 구글폼 접수 후 이메일 제출 완료 (2026-12-13 15:25).",
+   "updated_at": "2026-12-13T15:26:53+09:00",
+   "dday": 5
   }
  ],
  "targets": [
@@ -3996,9 +4011,9 @@
    "prize": "총 750만원 / 16팀 (대상 300만 · 최우수 100만×2 · 우수 50만×3 · 장려 10만×10)",
    "ev_score": 76,
    "auth_type": "구글폼",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://www.gdak.or.kr/",
-   "note": "대한민국 국민 개인/4인 이하 팀. 한의사 방문진료·지역사회 통합돌봄 홍보. 3분 이내 롱폼과 1분 이내 숏츠를 모두 제출해야 수상 가능. 구글폼 접수(12/18 18:00 마감). 1차 발표 12/31 → 결선 PT 2027-01-17 오프라인(대상·최우수·우수 예정자만, 불참 시 장려상). AI 규정 없음.",
+   "note": "대한민국 국민 개인/4인 이하 팀. 한의사 방문진료·지역사회 통합돌봄 홍보. 3분 이내 롱폼과 1분 이내 숏츠를 모두 제출해야 수상 가능. 구글폼 접수(12/18 18:00 마감). 1차 발표 12/31 → 결선 PT 2027-01-17 오프라인(대상·최우수·우수 예정자만, 불참 시 장려상). AI 규정 없음. | 이메일 제출 완료(2026-12-13).",
    "dup_of": null,
    "dday": 5
   },
