@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:22:49+09:00",
+ "generated_at": "2026-12-14T03:36:23+09:00",
  "today": "2026-12-14",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,19 +9,19 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 135,
-  "submitted": 129,
+  "total_entries": 138,
+  "submitted": 132,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
   "announce_soon": 27,
   "total_targets": 187,
-  "open_targets": 26,
+  "open_targets": 22,
   "dup_targets": 13,
-  "targets_due_3d": 4,
-  "submitted_targets": 64,
-  "excluded_targets": 49
+  "targets_due_3d": 3,
+  "submitted_targets": 67,
+  "excluded_targets": 50
  },
  "entries": [
   {
@@ -2048,6 +2048,51 @@
    "summary": "국민연금 새 단장 초성 퀴즈 제출 완료",
    "updated_at": "2026-12-14T03:22:00+09:00",
    "dday": 3
+  },
+  {
+   "id": "E137",
+   "title": "시흥도시공사 제7회 혁신·ESG 아이디어 공모전 시민 선호도 투표 (노션 E134)",
+   "cat": "설문·경품",
+   "cat_ko": "",
+   "host": "시흥도시공사",
+   "status": "제출완료",
+   "deadline": "2026-12-16",
+   "announce_date": "",
+   "prize": "시흥화폐 시루 5,000원 10명",
+   "url": "https://form.naver.com/response/5EPzKOKYNv9",
+   "summary": "시흥도시공사 ESG 아이디어 투표 제출 완료",
+   "updated_at": "2026-12-14T03:36:00+09:00",
+   "dday": 2
+  },
+  {
+   "id": "E138",
+   "title": "새만금개발공사 2026년 SNS 만족도 조사 (노션 E135)",
+   "cat": "설문·경품",
+   "cat_ko": "",
+   "host": "새만금개발공사",
+   "status": "제출완료",
+   "deadline": "2026-12-20",
+   "announce_date": "",
+   "prize": "BBQ 치킨 5명 · 컴포즈 아메리카노 40명",
+   "url": "https://form.naver.com/response/HZwQYgDCD8g",
+   "summary": "새만금개발공사 SNS 만족도 조사 제출 완료",
+   "updated_at": "2026-12-14T03:36:00+09:00",
+   "dday": 6
+  },
+  {
+   "id": "E139",
+   "title": "새만금개발공사 2026년 홈페이지 만족도 조사 (노션 E136)",
+   "cat": "설문·경품",
+   "cat_ko": "",
+   "host": "새만금개발공사",
+   "status": "제출완료",
+   "deadline": "2026-12-20",
+   "announce_date": "",
+   "prize": "이디야 아메리카노 60명",
+   "url": "https://form.naver.com/response/JwRc40jOXhC",
+   "summary": "새만금개발공사 홈페이지 만족도 조사 제출 완료",
+   "updated_at": "2026-12-14T03:36:00+09:00",
+   "dday": 6
   }
  ],
  "targets": [
@@ -4861,8 +4906,8 @@
    "prize": "시흥화폐 시루 5,000원 10명",
    "ev_score": 0,
    "auth_type": "무인증",
-   "status": "후보",
-   "url": "",
+   "status": "제출완료",
+   "url": "https://form.naver.com/response/5EPzKOKYNv9",
    "note": "제이 측 12/14 신규 발굴",
    "dup_of": null,
    "dday": 2
@@ -4893,8 +4938,8 @@
    "prize": "이디야 100명",
    "ev_score": 0,
    "auth_type": "무인증",
-   "status": "후보",
-   "url": "",
+   "status": "제외",
+   "url": "https://form.naver.com/response/LAkb7Ymy3v9",
    "note": "제이 측 12/14 신규 발굴",
    "dup_of": null,
    "dday": 6
@@ -4909,8 +4954,8 @@
    "prize": "BBQ 5명 · 컴포즈 40명",
    "ev_score": 0,
    "auth_type": "무인증",
-   "status": "후보",
-   "url": "",
+   "status": "제출완료",
+   "url": "https://form.naver.com/response/HZwQYgDCD8g",
    "note": "제이 측 12/14 신규 발굴(팔로우 유지 조건)",
    "dup_of": null,
    "dday": 6
@@ -4925,8 +4970,8 @@
    "prize": "이디야 60명",
    "ev_score": 0,
    "auth_type": "무인증",
-   "status": "후보",
-   "url": "",
+   "status": "제출완료",
+   "url": "https://form.naver.com/response/JwRc40jOXhC",
    "note": "제이 측 12/14 신규 발굴",
    "dup_of": null,
    "dday": 6
