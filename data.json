@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:35:21+09:00",
+ "generated_at": "2026-12-13T19:52:13+09:00",
  "today": "2026-12-13",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,19 +9,19 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 125,
-  "submitted": 119,
+  "total_entries": 128,
+  "submitted": 122,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
-  "announce_soon": 23,
+  "announce_soon": 24,
   "total_targets": 174,
-  "open_targets": 30,
+  "open_targets": 26,
   "dup_targets": 13,
-  "targets_due_3d": 10,
-  "submitted_targets": 57,
-  "excluded_targets": 44
+  "targets_due_3d": 7,
+  "submitted_targets": 60,
+  "excluded_targets": 45
  },
  "entries": [
   {
@@ -1898,6 +1898,51 @@
    "summary": "무로그인 온라인 폼 접수 완료 (2026-12-13 15:54, 접수번호 JEJU2026-0725). 확인 메일 15:54 수신(스팸함 분류).",
    "updated_at": "2026-12-13T15:57:14+09:00",
    "dday": 7
+  },
+  {
+   "id": "E127",
+   "title": "광주교통공사 2026년 홍보 이미지 만족도 조사",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "광주교통공사",
+   "status": "제출완료",
+   "deadline": "2026-12-13",
+   "announce_date": "2026-12-18",
+   "prize": "음료교환권 5,000원 × 100명",
+   "url": "https://www.grtc.co.kr/subway/poll/poll121",
+   "summary": "무로그인 웹 설문 완료 (2026-12-13 19:46).",
+   "updated_at": "2026-12-13T19:53:00+09:00",
+   "dday": 0
+  },
+  {
+   "id": "E128",
+   "title": "창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "창원문화재단",
+   "status": "제출완료",
+   "deadline": "2026-12-15",
+   "announce_date": "",
+   "prize": "커피 쿠폰 × 5명",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
+   "summary": "무로그인 구글폼 퀴즈 완료 (2026-12-13 19:47).",
+   "updated_at": "2026-12-13T19:53:00+09:00",
+   "dday": 2
+  },
+  {
+   "id": "E129",
+   "title": "남원시 2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "남원시",
+   "status": "제출완료",
+   "deadline": "2026-12-21",
+   "announce_date": "2026-12-24",
+   "prize": "다이소 5,000원(55명) + 메가커피(100명) 총 155명",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
+   "summary": "무로그인 구글폼 완료 (2026-12-13 19:49).",
+   "updated_at": "2026-12-13T19:53:00+09:00",
+   "dday": 8
   }
  ],
  "targets": [
@@ -4631,9 +4676,9 @@
    "prize": "음료교환권 5,000원 × 100명",
    "ev_score": 84,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://www.grtc.co.kr/subway/poll/poll121",
-   "note": "무로그인 웹 설문 · 12/13 마감 · 100명 추첨",
+   "note": "제출완료(E127) · 12/13 제이 비서 접수",
    "dup_of": null,
    "dday": 0
   },
@@ -4647,9 +4692,9 @@
    "prize": "커피 쿠폰 × 5명",
    "ev_score": 70,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
-   "note": "무로그인 구글폼 퀴즈 · 12/15 17시 마감 · 5명",
+   "note": "제출완료(E128) · 12/13 제이 비서 접수",
    "dup_of": null,
    "dday": 2
   },
@@ -4663,9 +4708,9 @@
    "prize": "커피 기프티콘 5,000원 × 300명",
    "ev_score": 88,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제외",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeEETpCDknzNIqLCCQGDDLmrvzgU5IkhNDXSszoH5k3avvIxA/viewform",
-   "note": "무로그인 구글폼 설문 · 12/16 마감 · 300명 추첨",
+   "note": "제외 · 대전 5개 구 거주자 한정 문항",
    "dup_of": null,
    "dday": 3
   },
@@ -4679,9 +4724,9 @@
    "prize": "다이소 5,000원(55명) + 메가커피(100명) 총 155명",
    "ev_score": 78,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
-   "note": "무로그인 구글폼 · 12/21 마감 · 155명 추첨",
+   "note": "제출완료(E129) · 12/13 제이 비서 접수",
    "dup_of": null,
    "dday": 8
   }
