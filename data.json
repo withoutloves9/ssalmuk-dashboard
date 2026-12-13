@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T15:35:50+09:00",
+ "generated_at": "2026-12-13T15:55:14+09:00",
  "today": "2026-12-13",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 124,
-  "submitted": 118,
+  "total_entries": 125,
+  "submitted": 119,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
   "announce_soon": 23,
   "total_targets": 170,
-  "open_targets": 27,
+  "open_targets": 26,
   "dup_targets": 13,
   "targets_due_3d": 7,
-  "submitted_targets": 56,
+  "submitted_targets": 57,
   "excluded_targets": 44
  },
  "entries": [
@@ -1883,6 +1883,21 @@
    "summary": "무로그인 구글폼 설문 완료 (2026-12-13 15:32).",
    "updated_at": "2026-12-13T15:35:00+09:00",
    "dday": 14
+  },
+  {
+   "id": "E126",
+   "title": "제1회 제주어 AI 음악 경진대회 — 「할망의 치맛자락」",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "WASMA · 제주문화예술경영 · AI Sound Lab · Muse House",
+   "status": "제출완료",
+   "deadline": "2026-12-20",
+   "announce_date": "2026-12-31",
+   "prize": "총상금 600만원 (1등 300만 등)",
+   "url": "https://aimusicstudio.store/contest.html",
+   "summary": "무로그인 온라인 폼 접수 완료 (2026-12-13 15:54, 접수번호 JEJU2026-0725).",
+   "updated_at": "2026-12-13T15:55:06+09:00",
+   "dday": 7
   }
  ],
  "targets": [
@@ -4520,7 +4535,7 @@
    "prize": "총 600만원 (대상 300만 · 우수 200만 · 장려 100만) + 참가자 전원 인증서·웹 스튜디오 6종·공식 유튜브 플레이리스트",
    "ev_score": 77,
    "auth_type": "무인증",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://aimusicstudio.store/contest.html",
    "note": "제주 신화·설화 소재 제주어 가창 AI 곡 3~5분 1곡. AI 보컬 필수. 대한민국 국민 누구나 개인/팀, 참가비 0원, 서류 없음. 무로그인 폼 또는 이메일 접수. 총 600만원(대상 300만). 12/20 24:00 마감, 발표 12/31.",
    "dup_of": null,
