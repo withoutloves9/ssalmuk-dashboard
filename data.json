@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T06:21:02+09:00",
+ "generated_at": "2026-12-14T06:40:38+09:00",
  "today": "2026-12-14",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,8 +9,8 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 145,
-  "submitted": 139,
+  "total_entries": 146,
+  "submitted": 140,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -20,7 +20,7 @@
   "open_targets": 39,
   "dup_targets": 14,
   "targets_due_3d": 12,
-  "submitted_targets": 75,
+  "submitted_targets": 76,
   "excluded_targets": 52
  },
  "entries": [
@@ -2198,6 +2198,21 @@
    "summary": "2026-12-14 06:15 KST 제이 측 대리 스모어 매칭 테스트 완료 (시작 시 이름·연락처 입력 후 결과 화면 도달).",
    "updated_at": "2026-12-14T06:15:00+09:00",
    "dday": 1
+  },
+  {
+   "id": "E147",
+   "title": "서울문화재단 블로그 「올해의 콘텐츠 투표」",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "서울문화재단",
+   "status": "제출완료",
+   "deadline": "2026-12-18",
+   "announce_date": "",
+   "prize": "배달의민족 1만원 30명 · 이디야커피 5,000원 20명",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgnOHqcOT-veL-1B1tw6vb-XzkLnS4de4duoo5fQ_9BkwTuw/viewform",
+   "summary": "2026-12-14 06:35 KST 제이 측 대리 무로그인 구글폼 제출완료 (블로그 이웃 추가 필요).",
+   "updated_at": "2026-12-14T06:35:00+09:00",
+   "dday": 4
   }
  ],
  "targets": [
@@ -5027,9 +5042,9 @@
    "prize": "배민 1만원 30명 · 이디야 5천원 20명",
    "ev_score": 0,
    "auth_type": "무인증",
-   "status": "보류",
+   "status": "제출완료",
    "url": "",
-   "note": "블로그 닉네임·이웃 조건 확인 대기 (노션 R218)",
+   "note": "제이 측 12/14 06:35 제출완료 (E147 · 이웃 추가 필요)",
    "dup_of": null,
    "dday": 4
   },
