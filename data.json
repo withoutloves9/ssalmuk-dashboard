@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:52:13+09:00",
+ "generated_at": "2026-12-13T22:50:55+09:00",
  "today": "2026-12-13",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,19 +9,19 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 128,
-  "submitted": 122,
+  "total_entries": 130,
+  "submitted": 124,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
   "announce_soon": 24,
   "total_targets": 174,
-  "open_targets": 26,
+  "open_targets": 21,
   "dup_targets": 13,
-  "targets_due_3d": 7,
-  "submitted_targets": 60,
-  "excluded_targets": 45
+  "targets_due_3d": 6,
+  "submitted_targets": 62,
+  "excluded_targets": 48
  },
  "entries": [
   {
@@ -1943,6 +1943,36 @@
    "summary": "무로그인 구글폼 완료 (2026-12-13 19:49).",
    "updated_at": "2026-12-13T19:53:00+09:00",
    "dday": 8
+  },
+  {
+   "id": "E130",
+   "title": "비짓부산 「올 겨울, 나에게 필요한 부산처방은?」",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "부산관광공사",
+   "status": "제출완료",
+   "deadline": "2027-01-04",
+   "announce_date": "",
+   "prize": "부산 온기 꾸러미 150명",
+   "url": "https://form.naver.com/response/1I1Q",
+   "summary": "무로그인 네이버폼 완료 (2026-12-13 22:34).",
+   "updated_at": "2026-12-13T22:51:00+09:00",
+   "dday": 22
+  },
+  {
+   "id": "E131",
+   "title": "2026년도 국민권익위원회 국민참여 정책평가 (1·2분과)",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "국민권익위원회",
+   "status": "제출완료",
+   "deadline": "2026-12-24",
+   "announce_date": "",
+   "prize": "경품 미표기",
+   "url": "https://naver.me/FkaouoFg",
+   "summary": "무로그인 네이버폼 1·2분과 완료 (2026-12-13 22:44).",
+   "updated_at": "2026-12-13T22:51:00+09:00",
+   "dday": 11
   }
  ],
  "targets": [
@@ -3700,9 +3730,9 @@
    "prize": "부산 온기 꾸러미 150명",
    "ev_score": 0,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제출완료",
    "url": "",
-   "note": "네이버폼·무인증 (특화페이지 추천 장소 선택 필요)",
+   "note": "제출완료 · 12/13 제이 비서 접수",
    "dup_of": null,
    "dday": 22
   },
@@ -3716,9 +3746,9 @@
    "prize": "메가커피 200명",
    "ev_score": 0,
    "auth_type": "확인필요",
-   "status": "후보",
+   "status": "제외",
    "url": "",
-   "note": "웹설문",
+   "note": "제외 · 시흥시 거주자 또는 시흥시 직장인 한정",
    "dup_of": null,
    "dday": 9
   },
@@ -3748,9 +3778,9 @@
    "prize": "메가커피 1,000명",
    "ev_score": 0,
    "auth_type": "확인필요",
-   "status": "후보",
+   "status": "제외",
    "url": "",
-   "note": "웹 이벤트",
+   "note": "제외 · 모바일 앱 내 회원 로그인 전용",
    "dup_of": null,
    "dday": 18
   },
@@ -3956,9 +3986,9 @@
    "prize": "경품 미표기",
    "ev_score": 0,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제출완료",
    "url": "",
-   "note": "네이버폼 2개 분과 · 경품 미표기 · 12/24 마감",
+   "note": "제출완료(1·2분과) · 12/13 제이 비서 접수",
    "dup_of": null,
    "dday": 11
   },
@@ -4004,9 +4034,9 @@
    "prize": "모바일 상품권 5,000원 × 200명",
    "ev_score": 0,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제외",
    "url": "https://form.naver.com/response/6f6gFOGSHuS",
-   "note": "네이버폼 무로그인 추정(12/10 정리 글 확인) · 구독자 대상 표기 → 실제 폼에서 대상 문항 확인 필요 · 200명",
+   "note": "제외 · R133 동일 건 (서대문구 거주 조건)",
    "dup_of": null,
    "dday": 3
   },
