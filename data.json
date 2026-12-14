@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:07:20+09:00",
+ "generated_at": "2026-12-14T18:36:52+09:00",
  "today": "2026-12-14",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,10 +16,10 @@
   "won": 0,
   "lost": 0,
   "announce_soon": 28,
-  "total_targets": 223,
-  "open_targets": 16,
+  "total_targets": 225,
+  "open_targets": 18,
   "dup_targets": 14,
-  "targets_due_3d": 2,
+  "targets_due_3d": 3,
   "submitted_targets": 84,
   "excluded_targets": 56
  },
@@ -5903,6 +5903,38 @@
    "note": "",
    "dup_of": null,
    "dday": 11
+  },
+  {
+   "id": "R255",
+   "title": "2026 산업연구원(KIET) 홈페이지 제2차 만족도 조사",
+   "cat": "설문·퀴즈",
+   "cat_ko": "",
+   "host": "산업연구원(KIET)",
+   "deadline": "2026-12-16",
+   "prize": "음료권 모바일쿠폰 (50명)",
+   "ev_score": 78,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ/viewform",
+   "note": "",
+   "dup_of": null,
+   "dday": 2
+  },
+  {
+   "id": "R256",
+   "title": "2026 서울시 10대 뉴스 시민투표",
+   "cat": "투표·이벤트",
+   "cat_ko": "",
+   "host": "서울특별시",
+   "deadline": "2026-12-18",
+   "prize": "치킨 기프티콘 50명 + 커피 기프티콘 300명 (총 350명)",
+   "ev_score": 82,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://campaign.daum-kg.net/2026seoulnews/",
+   "note": "",
+   "dup_of": null,
+   "dday": 4
   }
  ]
 }
