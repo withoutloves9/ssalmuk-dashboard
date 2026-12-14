@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:01:39+09:00",
+ "generated_at": "2026-12-14T14:07:20+09:00",
  "today": "2026-12-14",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,8 +16,8 @@
   "won": 0,
   "lost": 0,
   "announce_soon": 28,
-  "total_targets": 221,
-  "open_targets": 14,
+  "total_targets": 223,
+  "open_targets": 16,
   "dup_targets": 14,
   "targets_due_3d": 2,
   "submitted_targets": 84,
@@ -5871,6 +5871,38 @@
    "note": "제이 측 12/14 2차 발굴 (노션 R262)",
    "dup_of": null,
    "dday": 1
+  },
+  {
+   "id": "R253",
+   "title": "2026 LangChain Personal Agent Hackathon",
+   "cat": "공모전",
+   "cat_ko": "",
+   "host": "LangChain KR / AIFactory",
+   "deadline": "2026-12-21",
+   "prize": "대상·최우수·우수 (시상 및 크레딧)",
+   "ev_score": 79,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://aifactory.space/ko/competitions/9326",
+   "note": "",
+   "dup_of": null,
+   "dday": 7
+  },
+  {
+   "id": "R254",
+   "title": "AiM 크리스마스 캐롤 대놓고 AI 작곡 공모전",
+   "cat": "공모전",
+   "cat_ko": "",
+   "host": "나인뮤직 아카데미",
+   "deadline": "2026-12-25",
+   "prize": "총상금 150만원 상당 (대상 100만 등)",
+   "ev_score": 73,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://teamgrit.co/contests",
+   "note": "",
+   "dup_of": null,
+   "dday": 11
   }
  ]
 }
