@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:20:33+09:00",
+ "generated_at": "2026-12-15T04:05:26+09:00",
  "today": "2026-12-15",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 159,
-  "submitted": 153,
+  "total_entries": 160,
+  "submitted": 154,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
   "announce_soon": 32,
   "total_targets": 225,
-  "open_targets": 17,
+  "open_targets": 16,
   "dup_targets": 14,
-  "targets_due_3d": 3,
-  "submitted_targets": 85,
+  "targets_due_3d": 2,
+  "submitted_targets": 86,
   "excluded_targets": 56
  },
  "entries": [
@@ -2408,6 +2408,21 @@
    "summary": "2026-12-15 03:13 KST 제이 측 대리 무로그인 구글폼 11문항 제출완료 (설문 제출 확인). 당첨 안내 12/22.",
    "updated_at": "2026-12-15T03:20:25+09:00",
    "dday": 6
+  },
+  {
+   "id": "E161",
+   "title": "2026 서울시 10대 뉴스 시민투표",
+   "cat": "vote",
+   "cat_ko": "투표",
+   "host": "서울특별시",
+   "status": "제출완료",
+   "deadline": "2026-12-18",
+   "announce_date": "2026-12-24",
+   "prize": "치킨 기프티콘 50명 + 커피 기프티콘 300명 (총 350명)",
+   "url": "https://campaign.daum-kg.net/2026seoulnews/",
+   "summary": "2026-12-15 04:01 KST 제이 측 대리 무로그인·무인증 시민투표 참여완료(참여 완료 안내 확인). 마감 12/18, 발표 12/24 11:00, 치킨 기프티콘 50명+커피 기프티콘 300명.",
+   "updated_at": "2026-12-15T04:05:30+09:00",
+   "dday": 3
   }
  ],
  "targets": [
@@ -6004,10 +6019,10 @@
    "deadline": "2026-12-18",
    "prize": "치킨 기프티콘 50명 + 커피 기프티콘 300명 (총 350명)",
    "ev_score": 82,
-   "auth_type": "",
-   "status": "후보",
+   "auth_type": "무인증",
+   "status": "제출완료",
    "url": "https://campaign.daum-kg.net/2026seoulnews/",
-   "note": "",
+   "note": "2026-12-15 제이 측 대리 제출완료 (무로그인·무인증 시민투표 참여). 발표 12/24 11:00.",
    "dup_of": null,
    "dday": 3
   }
