@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:54:39+09:00",
+ "generated_at": "2026-12-15T23:22:36+09:00",
  "today": "2026-12-15",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 166,
-  "submitted": 160,
+  "total_entries": 167,
+  "submitted": 161,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 0,
-  "announce_soon": 32,
+  "announce_soon": 33,
   "total_targets": 234,
-  "open_targets": 16,
+  "open_targets": 15,
   "dup_targets": 14,
-  "targets_due_3d": 3,
-  "submitted_targets": 92,
+  "targets_due_3d": 2,
+  "submitted_targets": 93,
   "excluded_targets": 57
  },
  "entries": [
@@ -2513,6 +2513,21 @@
    "summary": "2026-12-15 제이 측 대리 제출완료 (무로그인 구글폼).",
    "updated_at": "2026-12-15T12:46:26+09:00",
    "dday": 16
+  },
+  {
+   "id": "E168",
+   "title": "제1회 AI 영상 공모전 「AI가 상상하는 중국」",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "서울공자아카데미 (중국어대회사무국)",
+   "status": "제출완료",
+   "deadline": "2026-12-16",
+   "announce_date": "2026-12-18",
+   "prize": "총상금 110만 원 상당 (대상 상품권 50만 원 + 주한중국대사관 상장 등)",
+   "url": "https://www.kongzi.co.kr/",
+   "summary": "2026-12-15 이메일 제출완료(서류 4종 첨부, 자필서명본 포함). 「천 년의 문, 2050의 창」 145초 1080p. 마감 12/16 16:00, 발표 12/18.",
+   "updated_at": "2026-12-15T23:22:33+09:00",
+   "dday": 1
   }
  ],
  "targets": [
@@ -6247,16 +6262,16 @@
   {
    "id": "R265",
    "title": "제1회 AI 영상 공모전 「AI가 상상하는 중국」",
-   "cat": "",
-   "cat_ko": "",
+   "cat": "contest",
+   "cat_ko": "공모전",
    "host": "서울공자아카데미",
    "deadline": "2026-12-16",
-   "prize": "",
+   "prize": "총상금 110만 원 상당 (대상 상품권 50만 원+주한중국대사관 상장 등)",
    "ev_score": 62,
-   "auth_type": "",
-   "status": "후보",
+   "auth_type": "이메일 접수(무로그인)",
+   "status": "제출완료",
    "url": "https://www.kongzi.co.kr/",
-   "note": "",
+   "note": "2026-12-15 이메일 제출완료(서류 4종 첨부). 마감 12/16 16:00, 발표 12/18.",
    "dup_of": null,
    "dday": 1
   }
