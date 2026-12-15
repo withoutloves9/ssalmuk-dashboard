@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:26:25+09:00",
+ "generated_at": "2026-12-15T20:54:39+09:00",
  "today": "2026-12-15",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -17,11 +17,11 @@
   "lost": 0,
   "announce_soon": 32,
   "total_targets": 234,
-  "open_targets": 17,
+  "open_targets": 16,
   "dup_targets": 14,
   "targets_due_3d": 3,
   "submitted_targets": 92,
-  "excluded_targets": 56
+  "excluded_targets": 57
  },
  "entries": [
   {
@@ -4014,7 +4014,7 @@
    "prize": "총 500만원 (대상 100만 · 최우수 50만×3 · 우수 30만×5 · 부스터상 10만×10) + 참여 선착순 100명 네이버페이 5천원·교재",
    "ev_score": 75,
    "auth_type": "웹폼",
-   "status": "후보",
+   "status": "제외",
    "url": "http://www.ybmbooksam.com/html/event/booster_ai_2027/index.html?eventSeq=10116",
    "note": "만 14세 이상 누구나, 1인 1작품. 부스터 키비주얼(BI+교재 표지 1권 이상) 필수 삽입, 5~30초·MP4 200MB 이하·1080p, 상업적 이용 가능 생성형 AI 도구 필수. 인스타/유튜브 전체공개 업로드 후 페이지 접수 폼에 영상 파일·제작과정 캡처 5장·게시 URL 제출. 발표 2027-01-14. 접수 폼 로그인 요구 여부 미확인.",
    "dup_of": null,
