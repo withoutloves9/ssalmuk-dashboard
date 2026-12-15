@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:07:44+09:00",
+ "generated_at": "2026-12-15T14:07:13+09:00",
  "today": "2026-12-15",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,10 +16,10 @@
   "won": 0,
   "lost": 0,
   "announce_soon": 32,
-  "total_targets": 231,
-  "open_targets": 16,
+  "total_targets": 234,
+  "open_targets": 19,
   "dup_targets": 14,
-  "targets_due_3d": 2,
+  "targets_due_3d": 3,
   "submitted_targets": 92,
   "excluded_targets": 56
  },
@@ -6211,6 +6211,54 @@
    "note": "2026-12-15 제이 측 대리 응모완료(무로그인 재정퀴즈, 응모 완료 알림 확인). 마감 12/31, 발표일 미공지.",
    "dup_of": null,
    "dday": 16
+  },
+  {
+   "id": "R263",
+   "title": "한국벤처투자(KVIC) 「스타트업에 날개를!」 대국민 AI 숏폼 영상 공모전",
+   "cat": "",
+   "cat_ko": "",
+   "host": "한국벤처투자",
+   "deadline": "2026-12-29",
+   "prize": "",
+   "ev_score": 74,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://www.vcs.go.kr/web/portal/bbs/notice/132008",
+   "note": "",
+   "dup_of": null,
+   "dday": 14
+  },
+  {
+   "id": "R264",
+   "title": "YBM 수능 영어 부스터 AI영상 공모전",
+   "cat": "",
+   "cat_ko": "",
+   "host": "YBM",
+   "deadline": "2026-12-20",
+   "prize": "",
+   "ev_score": 74,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://www.ybmbooksam.com/s/i9l",
+   "note": "",
+   "dup_of": null,
+   "dday": 5
+  },
+  {
+   "id": "R265",
+   "title": "제1회 AI 영상 공모전 「AI가 상상하는 중국」",
+   "cat": "",
+   "cat_ko": "",
+   "host": "서울공자아카데미",
+   "deadline": "2026-12-16",
+   "prize": "",
+   "ev_score": 62,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://www.kongzi.co.kr/",
+   "note": "",
+   "dup_of": null,
+   "dday": 1
   }
  ]
 }
