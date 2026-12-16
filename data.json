@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:38:46+09:00",
+ "generated_at": "2026-12-16T18:46:39+09:00",
  "today": "2026-12-16",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 175,
-  "submitted": 165,
+  "total_entries": 177,
+  "submitted": 167,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 4,
-  "announce_soon": 32,
+  "announce_soon": 33,
   "total_targets": 188,
   "open_targets": 4,
   "dup_targets": 9,
   "targets_due_3d": 0,
-  "submitted_targets": 97,
+  "submitted_targets": 99,
   "excluded_targets": 31
  },
  "entries": [
@@ -2648,6 +2648,36 @@
    "summary": "2026-12-16 무로그인 설문 제출완료('응답이 제출되었습니다' 확인). 통계자료 이용 경험 없음으로 답해 비이용자 경로(미이용 사유+응답자 일반현황)로 제출 — 이 경로는 답례품 동의·휴대폰 입력 단계가 없어 기프티콘 추첨 대상 아님. 마감 12/16 23:59.",
    "updated_at": "2026-12-16T18:12:00+09:00",
    "dday": 0
+  },
+  {
+   "id": "E177",
+   "title": "2026년 충북인터넷방송(CBITV) 만족도 설문조사 참여 이벤트",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "충청북도인터넷방송",
+   "status": "제출완료",
+   "deadline": "2026-12-18",
+   "announce_date": "2026-12-22",
+   "prize": "모바일 상품권 1만 원권 (200명)",
+   "url": "https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32&pageUnit=10&pageIndex=1&searchCnd=all&searchKrwd=",
+   "summary": "2026-12-16 제이 측 대리 무로그인 누리집 설문 제출완료('설문등록이 완료되었습니다.' 알림 확인). 충북인터넷방송(CBITV) 만족도 설문조사, 21문항. 마감 12/18, 발표 12/22, 모바일 상품권 1만 원권 200명 추첨.",
+   "updated_at": "2026-12-16T18:48:00+09:00",
+   "dday": 2
+  },
+  {
+   "id": "E178",
+   "title": "2026년 ICT 통계포털(ITSTAT) 이용자 만족도 조사",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "정보통신정책연구원(KISDI)",
+   "status": "제출완료",
+   "deadline": "2026-12-22",
+   "announce_date": "",
+   "prize": "커피 기프티콘 (120명)",
+   "url": "https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html",
+   "summary": "2026-12-16 제이 측 대리 무로그인 누리집 설문 제출완료('만족도조사가 정상적으로 제출되었습니다.' 알림 확인). 정보통신정책연구원(KISDI) ICT 통계포털(ITSTAT) 이용자 만족도 조사, 3분 이내. 마감 12/22, 커피 기프티콘 120명 추첨, 발표일 미공지.",
+   "updated_at": "2026-12-16T18:48:00+09:00",
+   "dday": 6
   }
  ],
  "targets": [
@@ -5621,9 +5651,9 @@
    "prize": "모바일 상품권 1만 원권 (200명 추첨)",
    "ev_score": 79,
    "auth_type": "무인증 누리집 설문",
-   "status": "제이위임",
+   "status": "제출완료",
    "url": "https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32&pageUnit=10&pageIndex=1&searchCnd=all&searchKrwd=",
-   "note": "무로그인 누리집 설문(21문항). 모바일 상품권 1만 원권 200명, 마감 12/18.",
+   "note": "무로그인 누리집 설문(21문항). 모바일 상품권 1만 원권 200명, 마감 12/18, 발표 12/22. 12/16 제이 측 대리 제출완료.",
    "dup_of": null,
    "dday": 2
   },
@@ -5637,9 +5667,9 @@
    "prize": "메가MGC 아메리카노 (200명 추첨)",
    "ev_score": 76,
    "auth_type": "무인증 네이버폼",
-   "status": "제이위임",
+   "status": "중복",
    "url": "https://www.hanaam.com/1qetf/cs/event",
-   "note": "무로그인 네이버폼 퀴즈. 메가커피 아메리카노 200명, 마감 12/18.",
+   "note": "무로그인 네이버폼 퀴즈. 메가커피 아메리카노 200명, 마감 12/18. 12/16 R257(E162)와 동일 폼(A6zFJ0uUTg3) 중복으로 제외.",
    "dup_of": null,
    "dday": 2
   },
@@ -5653,9 +5683,9 @@
    "prize": "커피 기프티콘 (120명 추첨)",
    "ev_score": 73,
    "auth_type": "무인증 누리집 설문",
-   "status": "제이위임",
+   "status": "제출완료",
    "url": "https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html",
-   "note": "무로그인 누리집 설문(3분 이내). 커피 기프티콘 120명, 마감 12/22.",
+   "note": "무로그인 누리집 설문(3분 이내). 커피 기프티콘 120명, 마감 12/22. 12/16 제이 측 대리 제출완료.",
    "dup_of": null,
    "dday": 6
   }
