@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:04:04+09:00",
+ "generated_at": "2026-12-16T13:37:51+09:00",
  "today": "2026-12-16",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 172,
-  "submitted": 162,
+  "total_entries": 174,
+  "submitted": 164,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 4,
-  "announce_soon": 31,
+  "announce_soon": 32,
   "total_targets": 238,
   "open_targets": 14,
   "dup_targets": 14,
   "targets_due_3d": 1,
-  "submitted_targets": 93,
+  "submitted_targets": 95,
   "excluded_targets": 57
  },
  "entries": [
@@ -2603,6 +2603,36 @@
    "summary": "2026-12-16 제이 측 대리 무로그인 네이버폼 제출완료(답변 제출 확인). 마감 12/27, 투썸 아메리카노 50명.",
    "updated_at": "2026-12-16T03:26:21+09:00",
    "dday": 11
+  },
+  {
+   "id": "E174",
+   "title": "2026년 광주교통공사 인권중대성평가 설문조사",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "광주교통공사",
+   "status": "제출완료",
+   "deadline": "2026-12-17",
+   "announce_date": "",
+   "prize": "모바일 커피 쿠폰 (100명)",
+   "url": "https://moapick24.com/e/ev792/",
+   "summary": "2026-12-16 제이 측 대리 무로그인 누리집 설문 제출완료(설문 완료 팝업 확인). 마감 12/17, 모바일 커피 쿠폰 100명, 발표일 미공지.",
+   "updated_at": "2026-12-16T13:40:00+09:00",
+   "dday": 1
+  },
+  {
+   "id": "E175",
+   "title": "부천시 생생부천 부천페이 캐시백 퀴즈",
+   "cat": "quiz",
+   "cat_ko": "퀴즈",
+   "host": "부천시",
+   "status": "제출완료",
+   "deadline": "2026-12-20",
+   "announce_date": "2026-12-23",
+   "prize": "아메리카노 모바일 쿠폰 (100명)",
+   "url": "https://form.naver.com/response/7f6ZRebqA34",
+   "summary": "2026-12-16 제이 측 대리 무로그인 네이버폼 퀴즈 제출완료(답변 제출 확인). 마감 12/20 23시, 발표 12/23, 아메리카노 100명.",
+   "updated_at": "2026-12-16T13:40:00+09:00",
+   "dday": 4
   }
  ],
  "targets": [
@@ -6392,9 +6422,9 @@
    "prize": "모바일 커피 쿠폰 (100명)",
    "ev_score": 75,
    "auth_type": "무인증 누리집",
-   "status": "대기",
+   "status": "제출완료",
    "url": "https://moapick24.com/e/ev792/",
-   "note": "무인증 누리집 설문. 커피 쿠폰 100명, 마감 12/17.",
+   "note": "무인증 누리집 설문. 커피 쿠폰 100명, 마감 12/17. 12/16 제이 측 대리 제출완료.",
    "dup_of": null,
    "dday": 1
   },
@@ -6408,9 +6438,9 @@
    "prize": "아메리카노 모바일 쿠폰 (100명)",
    "ev_score": 76,
    "auth_type": "무인증 네이버폼",
-   "status": "대기",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/7f6ZRebqA34",
-   "note": "무인증 네이버폼 퀴즈. 아메리카노 100명, 마감 12/20 23시.",
+   "note": "무인증 네이버폼 퀴즈. 아메리카노 100명, 마감 12/20 23시, 발표 12/23. 12/16 제이 측 대리 제출완료.",
    "dup_of": null,
    "dday": 4
   }
