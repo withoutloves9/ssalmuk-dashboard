@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:12:45+09:00",
+ "generated_at": "2026-12-16T18:33:37+09:00",
  "today": "2026-12-16",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,11 +16,11 @@
   "won": 0,
   "lost": 4,
   "announce_soon": 32,
-  "total_targets": 239,
-  "open_targets": 4,
-  "dup_targets": 12,
-  "targets_due_3d": 0,
-  "submitted_targets": 96,
+  "total_targets": 242,
+  "open_targets": 7,
+  "dup_targets": 11,
+  "targets_due_3d": 2,
+  "submitted_targets": 97,
   "excluded_targets": 59
  },
  "entries": [
@@ -2853,10 +2853,10 @@
    "prize": "총 105만원 (최우수 50 · 우수 20×2 · 장려 5×3)",
    "ev_score": 66,
    "auth_type": "무인증",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeN08m4KT2LfEyfVl1Kzh1ZXO_IB5xIb0NqlRDASOB8A2W3bw/viewform",
    "note": "구글폼 4칸(성명·연락처·제안 명칭·설명)이 전부, 로그인 없이 제출. 가장 손이 적게 드는 공모전. 결과 2027-01-11 이후 개별 통지.",
-   "dup_of": "E17",
+   "dup_of": null,
    "dday": 2
   },
   {
@@ -6474,6 +6474,54 @@
    "note": "제한 없음, AI 영상(30초~3분, 4K, 16:9) 이메일 접수. 총상금 300만 원(대상 100만×2), 마감 12/18 18:00.",
    "dup_of": null,
    "dday": 2
+  },
+  {
+   "id": "R271",
+   "title": "2026년 충북인터넷방송(CBITV) 만족도 설문조사 참여 이벤트",
+   "cat": "prize",
+   "cat_ko": "",
+   "host": "충청북도인터넷방송",
+   "deadline": "2026-12-18",
+   "prize": "모바일 상품권 1만 원권 (200명 추첨)",
+   "ev_score": 79,
+   "auth_type": "무인증 누리집 설문",
+   "status": "후보",
+   "url": "https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32&pageUnit=10&pageIndex=1&searchCnd=all&searchKrwd=",
+   "note": "무로그인 누리집 설문(21문항). 모바일 상품권 1만 원권 200명, 마감 12/18.",
+   "dup_of": null,
+   "dday": 2
+  },
+  {
+   "id": "R272",
+   "title": "하나자산운용 2026 대한민국 펀드대상 올해의 혁신 ETF 수상 기념 퀴즈",
+   "cat": "prize",
+   "cat_ko": "",
+   "host": "하나자산운용 (1Q ETF)",
+   "deadline": "2026-12-18",
+   "prize": "메가MGC 아메리카노 (200명 추첨)",
+   "ev_score": 76,
+   "auth_type": "무인증 네이버폼",
+   "status": "후보",
+   "url": "https://www.hanaam.com/1qetf/cs/event",
+   "note": "무로그인 네이버폼 퀴즈. 메가커피 아메리카노 200명, 마감 12/18.",
+   "dup_of": null,
+   "dday": 2
+  },
+  {
+   "id": "R273",
+   "title": "2026년 ICT 통계포털(ITSTAT) 이용자 만족도 조사",
+   "cat": "prize",
+   "cat_ko": "",
+   "host": "정보통신정책연구원 (KISDI)",
+   "deadline": "2026-12-22",
+   "prize": "커피 기프티콘 (120명 추첨)",
+   "ev_score": 73,
+   "auth_type": "무인증 누리집 설문",
+   "status": "후보",
+   "url": "https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html",
+   "note": "무로그인 누리집 설문(3분 이내). 커피 기프티콘 120명, 마감 12/22.",
+   "dup_of": null,
+   "dday": 6
   }
  ]
 }
