@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:30:32+09:00",
+ "generated_at": "2026-12-17T15:04:47+09:00",
  "today": "2026-12-17",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -15,7 +15,7 @@
   "hold": 6,
   "won": 0,
   "lost": 4,
-  "announce_soon": 40,
+  "announce_soon": 39,
   "total_targets": 179,
   "open_targets": 4,
   "dup_targets": 9,
@@ -2522,11 +2522,11 @@
    "host": "서울공자아카데미 (중국어대회사무국)",
    "status": "제출완료",
    "deadline": "2026-12-16",
-   "announce_date": "2026-12-18",
+   "announce_date": "2026-12-30",
    "prize": "총상금 110만 원 상당 (대상 상품권 50만 원 + 주한중국대사관 상장 등)",
    "url": "https://www.kongzi.co.kr/",
    "summary": "2026-12-15 이메일 제출완료(서류 4종 첨부, 자필서명본 포함). 「천 년의 문, 2050의 창」 145초 1080p. 마감 12/16 16:00, 발표 12/18.",
-   "updated_at": "2026-12-15T23:22:33+09:00",
+   "updated_at": "2026-12-17T15:04:47+09:00",
    "dday": -1
   },
   {
