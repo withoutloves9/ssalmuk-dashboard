@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:18:15+09:00",
+ "generated_at": "2026-12-17T11:02:39+09:00",
  "today": "2026-12-17",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,7 +16,7 @@
   "won": 0,
   "lost": 4,
   "announce_soon": 40,
-  "total_targets": 176,
+  "total_targets": 179,
   "open_targets": 4,
   "dup_targets": 9,
   "targets_due_3d": 0,
@@ -5526,6 +5526,54 @@
    "note": "무로그인 누리집 설문(3분 이내). 커피 기프티콘 120명, 마감 12/22. 12/16 제이 측 대리 제출완료.",
    "dup_of": null,
    "dday": 5
+  },
+  {
+   "id": "R274",
+   "title": "[서점ON] 2026 서비스 이용자(일반회원) 만족도 조사",
+   "cat": "prize",
+   "cat_ko": "",
+   "host": "사단법인 한국서점연합회",
+   "deadline": "2026-12-20",
+   "prize": "다이소 모바일 상품권 5,000원권 (100명 추첨)",
+   "ev_score": 72,
+   "auth_type": "무인증 구글폼",
+   "status": "추천",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/viewform",
+   "note": "무로그인 구글폼 설문(미이용자 가능). 다이소 5,000원권 100명, 마감 12/20.",
+   "dup_of": null,
+   "dday": 3
+  },
+  {
+   "id": "R275",
+   "title": "[공공디자인 파일럿] 공공장소·서비스 불편 경험 캠페인",
+   "cat": "prize",
+   "cat_ko": "",
+   "host": "문화체육관광부·한국공예디자인문화진흥원",
+   "deadline": "2026-12-20",
+   "prize": "편의점 5,000원권 (150명) + 올리브영 5만원권 (우수 10명)",
+   "ev_score": 78,
+   "auth_type": "무인증 구글폼",
+   "status": "추천",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ/viewform?usp=send_form",
+   "note": "무로그인 구글폼 설문. 편의점 5천원 150명+올리브영 5만원 10명, 마감 12/20, 발표 12/24.",
+   "dup_of": null,
+   "dday": 3
+  },
+  {
+   "id": "R276",
+   "title": "2026년 시민공감 시정베스트 선정 설문조사",
+   "cat": "prize",
+   "cat_ko": "",
+   "host": "부산광역시",
+   "deadline": "2026-12-18",
+   "prize": "커피 기프티콘 (100명 추첨)",
+   "ev_score": 70,
+   "auth_type": "무인증 누리집 설문",
+   "status": "추천",
+   "url": "https://moapick24.com/e/ev769/",
+   "note": "무로그인 누리집 설문. 커피 기프티콘 100명, 마감 12/18(내일).",
+   "dup_of": null,
+   "dday": 1
   }
  ]
 }
