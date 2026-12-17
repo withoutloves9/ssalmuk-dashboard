@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:04:47+09:00",
+ "generated_at": "2026-12-17T18:34:24+09:00",
  "today": "2026-12-17",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,7 +16,7 @@
   "won": 0,
   "lost": 4,
   "announce_soon": 39,
-  "total_targets": 179,
+  "total_targets": 181,
   "open_targets": 4,
   "dup_targets": 9,
   "targets_due_3d": 0,
@@ -5574,6 +5574,38 @@
    "note": "부산시 로그인·본인인증 필수(대리 불가). 커피 100명, ~12/18 18:00.",
    "dup_of": null,
    "dday": 1
+  },
+  {
+   "id": "R277",
+   "title": "계란 공급·안전관리·가격 인식조사",
+   "cat": "prize",
+   "cat_ko": "",
+   "host": "(사)대한어머니회중앙회",
+   "deadline": "2026-12-19",
+   "prize": "3,000원 기프티콘 (선착순 800명 + 추첨 200명)",
+   "ev_score": 86,
+   "auth_type": "무인증 구글폼",
+   "status": "대기",
+   "url": "https://forms.gle/qfMacQre4qAkziS49",
+   "note": "무로그인 구글폼(32문항). 선착순 800명+추첨 200명(총 1,000명) 3,000원 기프티콘. ~12/19.",
+   "dup_of": null,
+   "dday": 2
+  },
+  {
+   "id": "R278",
+   "title": "소니코리아 에코매거진 Eco Quiz (2026년 11월~12월)",
+   "cat": "prize",
+   "cat_ko": "",
+   "host": "소니코리아 에코매거진(아트캠페인)",
+   "deadline": "2026-12-25",
+   "prize": "네이버포인트 1만원권 (10명 추첨)",
+   "ev_score": 72,
+   "auth_type": "무인증 MS Forms",
+   "status": "대기",
+   "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=il3GZliRIUWi2GZJY9tI5P_jc6Gb6zBKj5kIeE7fImdUNVFTTTBTOFlRMUxDUENBTEswMDVMU0tSWC4u&route=shorturl",
+   "note": "무로그인 MS Forms 1문항 퀴즈(정답: 1. 플라스틱 병뚜껑). 네이버포인트 1만원 10명. ~12/25.",
+   "dup_of": null,
+   "dday": 8
   }
  ]
 }
