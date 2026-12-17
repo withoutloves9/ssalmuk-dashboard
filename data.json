@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:21:09+09:00",
+ "generated_at": "2026-12-17T14:30:32+09:00",
  "today": "2026-12-17",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -5536,10 +5536,10 @@
    "deadline": "2026-12-20",
    "prize": "다이소 모바일 상품권 5,000원권 (100명 추첨)",
    "ev_score": 72,
-   "auth_type": "무인증 구글폼",
-   "status": "제이위임",
+   "auth_type": "구글 로그인 필수",
+   "status": "보류",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/viewform",
-   "note": "무로그인 구글폼 설문(미이용자 가능). 다이소 5,000원권 100명, 마감 12/20.",
+   "note": "구글 로그인 필수(대리 불가). 다이소 5천원 100명, ~12/20.",
    "dup_of": null,
    "dday": 3
   },
@@ -5553,9 +5553,9 @@
    "prize": "편의점 5,000원권 (150명) + 올리브영 5만원권 (우수 10명)",
    "ev_score": 78,
    "auth_type": "무인증 구글폼",
-   "status": "제이위임",
+   "status": "중복",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ/viewform?usp=send_form",
-   "note": "무로그인 구글폼 설문. 편의점 5천원 150명+올리브영 5만원 10명, 마감 12/20, 발표 12/24.",
+   "note": "E119(12/13 제출완료)와 동일 구글폼 중복 제외",
    "dup_of": null,
    "dday": 3
   },
@@ -5568,10 +5568,10 @@
    "deadline": "2026-12-18",
    "prize": "커피 기프티콘 (100명 추첨)",
    "ev_score": 70,
-   "auth_type": "무인증 누리집 설문",
-   "status": "제이위임",
-   "url": "https://moapick24.com/e/ev769/",
-   "note": "무로그인 누리집 설문. 커피 기프티콘 100명, 마감 12/18(내일).",
+   "auth_type": "부산시 로그인·본인인증 필수",
+   "status": "보류",
+   "url": "https://www.busan.go.kr/minwon/survey/view?qestnarNo=549",
+   "note": "부산시 로그인·본인인증 필수(대리 불가). 커피 100명, ~12/18 18:00.",
    "dup_of": null,
    "dday": 1
   }
