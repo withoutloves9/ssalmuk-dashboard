@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:10:33+09:00",
+ "generated_at": "2026-12-18T16:05:54+09:00",
  "today": "2026-12-18",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -5614,7 +5614,7 @@
    "prize": "메가커피 아메리카노 100명 + 네이버페이 5,000원 50명 + 1만원 15명",
    "ev_score": 82,
    "auth_type": "무인증 네이버폼",
-   "status": "대기",
+   "status": "중복",
    "url": "https://form.naver.com/response/GBYgnFB5Gql",
    "note": "무로그인 네이버폼. 메가커피 100명+네이버페이 5,000원 50명+1만원 15명(총 165명). 오늘(12/18) 23:30 마감.",
    "dup_of": null,
