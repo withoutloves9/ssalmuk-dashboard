@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:07:38+09:00",
+ "generated_at": "2026-12-18T14:10:33+09:00",
  "today": "2026-12-18",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -10,11 +10,11 @@
  },
  "summary": {
   "total_entries": 182,
-  "submitted": 172,
+  "submitted": 170,
   "prep": 0,
   "hold": 6,
   "won": 0,
-  "lost": 4,
+  "lost": 6,
   "announce_soon": 36,
   "total_targets": 180,
   "open_targets": 4,
@@ -135,13 +135,13 @@
    "cat": "contest",
    "cat_ko": "공모전",
    "host": "밀양시",
-   "status": "제출완료",
+   "status": "탈락",
    "deadline": "2026-12-11",
    "announce_date": "2026-12-18",
    "prize": "총 90만원 (최우수 50 · 우수 20×2)",
    "url": "https://form.naver.com/response/G89dlASCbDl",
    "summary": "영남루·달빛·뱃놀이 4:5 2000×2500, 문구 0 — 네이버 로그인만 넘으면 제출 (마감 임박)",
-   "updated_at": "2026-12-10T22:00:00+09:00",
+   "updated_at": "2026-12-18T14:10:32+09:00",
    "dday": -7
   },
   {
@@ -645,13 +645,13 @@
    "cat": "contest",
    "cat_ko": "공모전",
    "host": "(재)전남테크노파크",
-   "status": "제출완료",
+   "status": "탈락",
    "deadline": "2026-12-11",
    "announce_date": "2026-12-18",
    "prize": "대상 1점 현금 100만원",
    "url": "https://www.jntp.or.kr/base/board/read?boardManagementNo=16&boardNo=5266&menuLevel=2&menuNo=60",
    "summary": "이메일 접수 완료 (2026-12-10 06:10:59 KST). [이메일], 첨부 2부(호남루멘밸리·실리콘남도 PDF). messageId 1a25ca530b0bd489.",
-   "updated_at": "2026-12-10T06:11:00+09:00",
+   "updated_at": "2026-12-18T14:10:32+09:00",
    "dday": -7
   },
   {
