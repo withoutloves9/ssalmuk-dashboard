@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:32:13+09:00",
+ "generated_at": "2026-12-19T14:40:12+09:00",
  "today": "2026-12-19",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 196,
-  "submitted": 184,
+  "total_entries": 198,
+  "submitted": 186,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 6,
-  "announce_soon": 26,
+  "announce_soon": 27,
   "total_targets": 177,
   "open_targets": 4,
   "dup_targets": 9,
   "targets_due_3d": 0,
-  "submitted_targets": 107,
+  "submitted_targets": 109,
   "excluded_targets": 22
  },
  "entries": [
@@ -2963,6 +2963,36 @@
    "summary": "2026-12-18 제출완료(노션 허브 E194 동기화). 대한어머니회 계란 인식조사.",
    "updated_at": "2026-12-19T14:32:13+09:00",
    "dday": 0
+  },
+  {
+   "id": "E198",
+   "title": "2026 전북특별자치도문화관광재단 온라인 매체 만족도조사",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "전북특별자치도문화관광재단",
+   "status": "제출완료",
+   "deadline": "2026-12-20",
+   "announce_date": "",
+   "prize": "맥도날드 1955버거 세트(50명) + 투썸 아메리카노(100명)",
+   "url": "https://forms.gle/foNRt2gXt5qMWYHU8",
+   "summary": "2026-12-19 구글 로그인 설문 직접 제출완료. 전북특별자치도문화관광재단 만족도조사. 마감 12/20.",
+   "updated_at": "2026-12-19T14:40:12+09:00",
+   "dday": 1
+  },
+  {
+   "id": "E199",
+   "title": "2026 지진안전 누리집 12월 퀴즈 EVENT!",
+   "cat": "quiz",
+   "cat_ko": "퀴즈",
+   "host": "행정안전부(지진안전 누리집)",
+   "status": "제출완료",
+   "deadline": "2026-12-22",
+   "announce_date": "2026-12-24",
+   "prize": "모바일 상품권 5,000원 (30명)",
+   "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
+   "summary": "2026-12-19 구글 로그인 퀴즈 직접 제출완료. 행정안전부 지진안전 누리집 12월 퀴즈. 마감 12/22.",
+   "updated_at": "2026-12-19T14:40:12+09:00",
+   "dday": 3
   }
  ],
  "targets": [
@@ -5648,7 +5678,7 @@
    "prize": "모바일 상품권 5,000원권 (30명 추첨)",
    "ev_score": 76,
    "auth_type": "무인증 구글폼",
-   "status": "보류",
+   "status": "제출완료",
    "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
    "note": "무로그인 구글폼 OX 3문항(정답: O/X/O). 모바일 상품권 5,000원 30명. ~12/22.",
    "dup_of": null,
@@ -5664,7 +5694,7 @@
    "prize": "맥도날드 1955버거 세트(50명) + 투썸플레이스 아메리카노(100명)",
    "ev_score": 83,
    "auth_type": "무인증 구글폼",
-   "status": "보류",
+   "status": "제출완료",
    "url": "https://forms.gle/foNRt2gXt5qMWYHU8",
    "note": "무로그인 구글폼. 맥도날드 1955버거 세트(50명)+투썸 아메리카노(100명). ~12/20.",
    "dup_of": null,
