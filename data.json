@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:37:12+09:00",
+ "generated_at": "2026-12-19T22:36:00+09:00",
  "today": "2026-12-19",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 198,
-  "submitted": 186,
+  "total_entries": 199,
+  "submitted": 187,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 6,
   "announce_soon": 27,
   "total_targets": 182,
-  "open_targets": 8,
-  "dup_targets": 10,
-  "targets_due_3d": 2,
-  "submitted_targets": 109,
+  "open_targets": 5,
+  "dup_targets": 9,
+  "targets_due_3d": 0,
+  "submitted_targets": 110,
   "excluded_targets": 22
  },
  "entries": [
@@ -2993,6 +2993,21 @@
    "summary": "2026-12-19 구글 로그인 퀴즈 직접 제출완료. 행정안전부 지진안전 누리집 12월 퀴즈. 마감 12/22.",
    "updated_at": "2026-12-19T14:40:12+09:00",
    "dday": 3
+  },
+  {
+   "id": "E200",
+   "title": "국가해양환경 온라인 교육센터 이용만족도 설문조사",
+   "cat": "",
+   "cat_ko": "",
+   "host": "해양환경공단",
+   "status": "제출완료",
+   "deadline": "",
+   "announce_date": "2026-12-30",
+   "prize": "케이크(10명) + 커피 기프티콘(90명) 총 100명",
+   "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+   "summary": "",
+   "updated_at": "",
+   "dday": null
   }
  ],
  "targets": [
@@ -5838,7 +5853,7 @@
    "prize": "네이버페이 1,000원(300명) + 파리바게뜨 케이크(5명) 총 305명",
    "ev_score": 82,
    "auth_type": "무인증 네이버폼",
-   "status": "후보",
+   "status": "중복",
    "url": "https://form.naver.com/response/5Hz0mOuPEx2",
    "note": "무로그인 네이버폼 6쪽. 총 305명 대규모 추첨.",
    "dup_of": null,
@@ -5854,7 +5869,7 @@
    "prize": "커피 쿠폰 5,000원권 (60명 추첨)",
    "ev_score": 77,
    "auth_type": "무인증 구글폼",
-   "status": "후보",
+   "status": "중복",
    "url": "https://forms.gle/pa4QU1EJc1RRc55D7",
    "note": "무로그인 구글폼 1쪽. 12/21 정오 마감, 커피 5,000원권 60명.",
    "dup_of": null,
@@ -5870,10 +5885,10 @@
    "prize": "메가MGC커피 기프티콘 (50명 추첨)",
    "ev_score": 76,
    "auth_type": "무인증 구글폼",
-   "status": "후보",
+   "status": "중복",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
    "note": "무로그인 구글폼 3쪽. 타지역 참여 가능, 메가커피 50명.",
-   "dup_of": "E171",
+   "dup_of": null,
    "dday": 2
   },
   {
@@ -5902,7 +5917,7 @@
    "prize": "케이크(10명) + 커피 기프티콘(90명) 총 100명",
    "ev_score": 81,
    "auth_type": "무인증 네이버폼",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/AfJ4VwFUBhq",
    "note": "무로그인 네이버폼 1쪽 25문항. 케이크 10명+커피 90명.",
    "dup_of": null,
