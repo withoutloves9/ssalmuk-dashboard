@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:02:59+09:00",
+ "generated_at": "2026-12-20T18:13:14+09:00",
  "today": "2026-12-20",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -10,7 +10,7 @@
  },
  "summary": {
   "total_entries": 237,
-  "submitted": 222,
+  "submitted": 223,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -3206,17 +3206,17 @@
   },
   {
    "id": "E214",
-   "title": "제1회 제주어 AI 음악 경진대회 — 「설문대할망의 노래」(중복 접수)",
-   "cat": "",
-   "cat_ko": "",
+   "title": "제1회 제주어 AI 음악 경진대회 — 「설문대할망의 노래」",
+   "cat": "contest",
+   "cat_ko": "공모전",
    "host": "WASMA · AI Sound Lab",
-   "status": "제외",
+   "status": "제출완료",
    "deadline": "2026-12-20",
    "announce_date": "2026-12-31",
-   "prize": "총 600만원(대상 300·우수 200·장려 100) — 중복으로 유효 응모 제외",
+   "prize": "총 600만원(대상 300·우수 200·장려 100)",
    "url": "https://aimusicstudio.store/contest.html",
-   "summary": "중복 접수로 제외(E126 기존 제출). 철회 요청 메일 발송완료. 제1회 제주어 AI 음악 경진대회.",
-   "updated_at": "2026-12-20T15:04:00+09:00",
+   "summary": "제1회 제주어 AI 음악 경진대회 「설문대할망의 노래」. 1인 최대 2곡 규정 확인, 철회 취소 후 E126(JEJU2026-0725)과 2곡 동시 출품(2026-12-20 18:12).",
+   "updated_at": "2026-12-20T18:13:00+09:00",
    "dday": 0
   },
   {
