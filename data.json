@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:00:26+09:00",
+ "generated_at": "2026-12-20T23:07:12+09:00",
  "today": "2026-12-20",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,8 +9,8 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 240,
-  "submitted": 226,
+  "total_entries": 241,
+  "submitted": 227,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -20,7 +20,7 @@
   "open_targets": 6,
   "dup_targets": 7,
   "targets_due_3d": 0,
-  "submitted_targets": 131,
+  "submitted_targets": 132,
   "excluded_targets": 23
  },
  "entries": [
@@ -3623,6 +3623,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 1
+  },
+  {
+   "id": "E242",
+   "title": "한국수목원정원관리원 사보 〈녹녹, 자연을 두드리다〉 가을·겨울호 만족도 평가",
+   "cat": "",
+   "cat_ko": "",
+   "host": "한국수목원정원관리원",
+   "status": "제출완료",
+   "deadline": "2027-01-08",
+   "announce_date": "2027-01-15",
+   "prize": "투썸플레이스 아메리카노 기프티콘 20명",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+   "summary": "한국수목원정원관리원 사보 〈녹녹, 자연을 두드리다〉 2026 가을·겨울호 만족도 평가 제출 완료. 마감 1/8, 투썸 아메리카노 20명 추첨, 발표 1/15 개별 연락.",
+   "updated_at": "2026-12-20T23:08:00+09:00",
+   "dday": 19
   }
  ],
  "targets": [
@@ -6852,7 +6867,7 @@
    "prize": "투썸 아메리카노 20명",
    "ev_score": 73,
    "auth_type": "무인증 (구글폼)",
-   "status": "보류",
+   "status": "제출완료",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
    "note": "투썸 아메리카노 20명 추첨. 1/8 마감 무인증 구글폼 설문.",
    "dup_of": null,
