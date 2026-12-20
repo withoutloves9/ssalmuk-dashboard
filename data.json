@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:05:44+09:00",
+ "generated_at": "2026-12-20T15:03:21+09:00",
  "today": "2026-12-20",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -10,11 +10,11 @@
  },
  "summary": {
   "total_entries": 237,
-  "submitted": 223,
+  "submitted": 222,
   "prep": 0,
   "hold": 6,
   "won": 0,
-  "lost": 6,
+  "lost": 7,
   "announce_soon": 33,
   "total_targets": 196,
   "open_targets": 4,
@@ -1905,13 +1905,13 @@
    "cat": "survey",
    "cat_ko": "설문",
    "host": "광주교통공사",
-   "status": "제출완료",
+   "status": "탈락",
    "deadline": "2026-12-13",
    "announce_date": "2026-12-18",
    "prize": "음료교환권 5,000원 × 100명",
    "url": "https://www.grtc.co.kr/subway/poll/poll121",
    "summary": "무로그인 웹 설문 완료 (2026-12-13 19:46).",
-   "updated_at": "2026-12-13T19:53:00+09:00",
+   "updated_at": "2026-12-20T15:04:00+09:00",
    "dday": -7
   },
   {
@@ -3216,7 +3216,7 @@
    "prize": "총 600만원(대상 300·우수 200·장려 100) — 중복으로 유효 응모 제외",
    "url": "https://aimusicstudio.store/contest.html",
    "summary": "중복 접수로 제외(E126 기존 제출). 철회 요청 메일 발송완료. 제1회 제주어 AI 음악 경진대회.",
-   "updated_at": "2026-12-20T07:00:00+09:00",
+   "updated_at": "2026-12-20T15:04:00+09:00",
    "dday": 0
   },
   {
