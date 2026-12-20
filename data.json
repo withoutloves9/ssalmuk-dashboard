@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:03:21+09:00",
+ "generated_at": "2026-12-20T16:02:59+09:00",
  "today": "2026-12-20",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,11 +16,11 @@
   "won": 0,
   "lost": 7,
   "announce_soon": 33,
-  "total_targets": 196,
-  "open_targets": 4,
-  "dup_targets": 9,
+  "total_targets": 198,
+  "open_targets": 6,
+  "dup_targets": 7,
   "targets_due_3d": 0,
-  "submitted_targets": 126,
+  "submitted_targets": 128,
   "excluded_targets": 23
  },
  "entries": [
@@ -3655,10 +3655,10 @@
    "prize": "트랙별 대상 200 · 최우수 100 · 우수 50 · 장려 10×10 · 인기 30 (총 1,500만)",
    "ev_score": 75,
    "auth_type": "구글",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://www.sjcu.ac.kr/aispark/main/index.asp",
    "note": "「불씨 배달부」 10컷 기획·프롬프트 완성, 샘플 2컷만 검증됨 — 8컷 생성 후 구글폼 접수. AI 활용이 심사 대상이라 감점 없음. 1/23까지 외부 공개 금지.",
-   "dup_of": "E10",
+   "dup_of": null,
    "dday": 0
   },
   {
@@ -3671,10 +3671,10 @@
    "prize": "트랙별 대상 200 · 최우수 100 · 우수 50 · 장려 10×10 · 인기 30 (총 1,500만)",
    "ev_score": 75,
    "auth_type": "구글",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://www.sjcu.ac.kr/aispark/main/index.asp",
    "note": "「17시 30분의 퇴근」 3분 대본·샷리스트 완성 — 화면 녹화만 남음(블로그 자동화 Before→After). 트랙 간 중복 응모 허용이라 T1과 함께 내면 대상 400만까지.",
-   "dup_of": "E11",
+   "dup_of": null,
    "dday": 0
   },
   {
@@ -6716,6 +6716,38 @@
    "note": "무로그인 네이버폼. 맘스터치 반마리 20명. 12/20 마감.",
    "dup_of": null,
    "dday": 0
+  },
+  {
+   "id": "R310",
+   "title": "GenRank.com 개발·영상 공모전 2027",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "GenRank.com",
+   "deadline": "2027-01-11",
+   "prize": "총상금 1,000만 원",
+   "ev_score": 84,
+   "auth_type": "Google 로그인 + 문자 인증",
+   "status": "후보",
+   "url": "https://www.genrank.com/ko-kr/contest",
+   "note": "총 1,000만 원(각 트랙 1위 300만). 12/21 접수 시작. Google+문자 인증 1회 후 AI 코딩·영상 제작 대행 적합.",
+   "dup_of": null,
+   "dday": 22
+  },
+  {
+   "id": "R311",
+   "title": "첫선 제1회 AI 창작·메이커 등단전",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "실속플러스 운영팀(첫선)",
+   "deadline": "2027-01-31",
+   "prize": "총상금 20만 원",
+   "ev_score": 59,
+   "auth_type": "무인증 (웹 폼 / 오픈 API)",
+   "status": "후보",
+   "url": "https://www.all-con.co.kr/view/contest/546149",
+   "note": "무로그인 웹폼·오픈API 제출. 총 20만 원. 투표 60% 비중.",
+   "dup_of": null,
+   "dday": 42
   }
  ]
 }
