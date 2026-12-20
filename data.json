@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:13:14+09:00",
+ "generated_at": "2026-12-20T20:34:19+09:00",
  "today": "2026-12-20",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,10 +16,10 @@
   "won": 0,
   "lost": 7,
   "announce_soon": 33,
-  "total_targets": 198,
-  "open_targets": 6,
+  "total_targets": 202,
+  "open_targets": 10,
   "dup_targets": 7,
-  "targets_due_3d": 0,
+  "targets_due_3d": 2,
   "submitted_targets": 128,
   "excluded_targets": 23
  },
@@ -6748,6 +6748,70 @@
    "note": "무로그인 웹폼·오픈API 제출. 총 20만 원. 투표 60% 비중.",
    "dup_of": null,
    "dday": 42
+  },
+  {
+   "id": "R312",
+   "title": "국립중앙도서관 2026년도 코리안메모리 및 온나루 만족도 조사",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "국립중앙도서관",
+   "deadline": "2026-12-21",
+   "prize": "커피 상품권 100명",
+   "ev_score": 82,
+   "auth_type": "무인증 (구글폼)",
+   "status": "후보",
+   "url": "https://forms.gle/cV9t8FCJhVwjMgQj8",
+   "note": "커피 상품권 100명 추첨. 12/21 마감 무인증 구글폼 설문.",
+   "dup_of": null,
+   "dday": 1
+  },
+  {
+   "id": "R313",
+   "title": "대전교통공사 홈페이지 AI 챗봇 시범운영 만족도 조사",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "대전교통공사",
+   "deadline": "2026-12-23",
+   "prize": "커피 기프티콘 50명",
+   "ev_score": 78,
+   "auth_type": "무인증 (구글폼)",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfNX7PXxuGxV4tr2vVTzf_AlrYqmJAJNK7mKwC79K4lPcsvJQ/viewform",
+   "note": "커피 기프티콘 50명 추첨. 12/23 마감 무인증 구글폼 설문.",
+   "dup_of": null,
+   "dday": 3
+  },
+  {
+   "id": "R314",
+   "title": "2026년 충북시민사회지원센터 만족도 조사",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "충북시민사회지원센터",
+   "deadline": "2026-12-25",
+   "prize": "모바일쿠폰 5,000원 10명",
+   "ev_score": 70,
+   "auth_type": "무인증 (구글폼)",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScN_HYGXQrI8CNnQCU7zVd4nVTwCvzFCwpv9J3-1Fo9ZurPgw/viewform",
+   "note": "모바일쿠폰 5,000원 10명 추첨. 12/25 마감 무인증 구글폼 설문.",
+   "dup_of": null,
+   "dday": 5
+  },
+  {
+   "id": "R315",
+   "title": "한국수목원정원관리원 사보 〈녹녹, 자연을 두드리다〉 가을·겨울호 만족도 평가",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "한국수목원정원관리원",
+   "deadline": "2027-01-08",
+   "prize": "투썸 아메리카노 20명",
+   "ev_score": 73,
+   "auth_type": "무인증 (구글폼)",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+   "note": "투썸 아메리카노 20명 추첨. 1/8 마감 무인증 구글폼 설문.",
+   "dup_of": null,
+   "dday": 19
   }
  ]
 }
