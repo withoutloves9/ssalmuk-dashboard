@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:55:10+09:00",
+ "generated_at": "2026-12-20T13:05:44+09:00",
  "today": "2026-12-20",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,8 +9,8 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 235,
-  "submitted": 221,
+  "total_entries": 237,
+  "submitted": 223,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -3548,6 +3548,36 @@
    "summary": "2026-12-20 제출완료. 청소년 글로벌 역량강화 사업 청소년 글로벌 역량강화 사업 인지도 및 수요조사. 편의점 5천원권 100명.",
    "updated_at": "2026-12-20T03:23:00+09:00",
    "dday": 4
+  },
+  {
+   "id": "E237",
+   "title": "[2026] 한국산업인력공단 대국민 소통 만족도 조사",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-31",
+   "announce_date": "",
+   "prize": "스타벅스 아메리카노 기프티콘 (추첨)",
+   "url": "https://form.naver.com/response/93VwNrsR5CR",
+   "summary": "한국산업인력공단 대국민 소통 만족도 조사 제출 완료",
+   "updated_at": "2026-12-20T13:07:00+09:00",
+   "dday": 11
+  },
+  {
+   "id": "E238",
+   "title": "2026년 독립기념관 홈페이지 만족도 조사",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-22",
+   "announce_date": "",
+   "prize": "커피 모바일 기프티콘 300명",
+   "url": "https://form.naver.com/response/BYiOG26JTJ9",
+   "summary": "독립기념관 홈페이지 만족도 조사 제출 완료",
+   "updated_at": "2026-12-20T13:07:00+09:00",
+   "dday": 2
   }
  ],
  "targets": [
