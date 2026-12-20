@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:24:18+09:00",
+ "generated_at": "2026-12-21T04:04:12+09:00",
  "today": "2026-12-21",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,8 +9,8 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 243,
-  "submitted": 229,
+  "total_entries": 244,
+  "submitted": 230,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -20,7 +20,7 @@
   "open_targets": 6,
   "dup_targets": 6,
   "targets_due_3d": 0,
-  "submitted_targets": 132,
+  "submitted_targets": 133,
   "excluded_targets": 17
  },
  "entries": [
@@ -3668,6 +3668,21 @@
    "summary": "국민연금공단 〈내 곁에 국민연금〉 2026년 하반기호 독자 목소리 제출 완료. 마감 12/25, 발표 12/31, 베이커리 2만원 10명 추첨.",
    "updated_at": "2026-12-21T03:25:00+09:00",
    "dday": 4
+  },
+  {
+   "id": "E245",
+   "title": "[인천항만공사] 2026 SNS 만족도 조사",
+   "cat": "",
+   "cat_ko": "",
+   "host": "인천항만공사",
+   "status": "제출완료",
+   "deadline": "2026-12-27",
+   "announce_date": "2026-12-30",
+   "prize": "투썸플레이스 커피·디저트 기프티콘 100명",
+   "url": "https://form.naver.com/response/d2-3-y0r_8o",
+   "summary": "인천항만공사 2026 SNS 만족도 조사 폼 제출 완료(R316). 마감 12/27, 발표 12/30, 투썸 커피·디저트 100명 추첨.",
+   "updated_at": "2026-12-21T04:05:00+09:00",
+   "dday": 6
   }
  ],
  "targets": [
@@ -6625,7 +6640,7 @@
    "prize": "투썸 커피·디저트 100명",
    "ev_score": 76,
    "auth_type": "SNS 아이디 필수",
-   "status": "보류",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/d2-3-y0r_8o",
    "note": "투썸 커피·디저트 100명 추첨. 12/27 마감, 팔로우 SNS 아이디 필요.",
    "dup_of": null,
