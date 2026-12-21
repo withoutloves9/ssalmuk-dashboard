@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:33:44+09:00",
+ "generated_at": "2026-12-21T20:48:54+09:00",
  "today": "2026-12-21",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,10 +16,10 @@
   "won": 0,
   "lost": 7,
   "announce_soon": 37,
-  "total_targets": 191,
-  "open_targets": 7,
+  "total_targets": 190,
+  "open_targets": 6,
   "dup_targets": 6,
-  "targets_due_3d": 1,
+  "targets_due_3d": 0,
   "submitted_targets": 137,
   "excluded_targets": 19
  },
@@ -5827,22 +5827,6 @@
    "dday": -6
   },
   {
-   "id": "R253",
-   "title": "2026 LangChain Personal Agent Hackathon",
-   "cat": "공모전",
-   "cat_ko": "",
-   "host": "LangChain KR / AIFactory",
-   "deadline": "2026-12-21",
-   "prize": "TBD (대상·최우수·우수 각 1팀, 상금·크레딧 추후 안내)",
-   "ev_score": 79,
-   "auth_type": "",
-   "status": "보류",
-   "url": "https://aifactory.space/ko/competitions/9326",
-   "note": "",
-   "dup_of": null,
-   "dday": 0
-  },
-  {
    "id": "R254",
    "title": "AiM 크리스마스 캐롤 대놓고 AI 작곡 공모전",
    "cat": "공모전",
@@ -6796,9 +6780,9 @@
    "prize": "네이버페이 1만원 250명",
    "ev_score": 81,
    "auth_type": "무로그인(구글폼)",
-   "status": "후보",
+   "status": "보류",
    "url": "https://forms.gle/rxn5N5CRskAs9Ld86",
-   "note": "네이버페이 1만 원 250명 추첨. 12/22 마감, 무로그인 구글폼.",
+   "note": "순천시 SNS 구독 및 본인 아이디 입력 필수(6페이지)로 보류. 구독 후 아이디 회신 시 제출 가능.",
    "dup_of": null,
    "dday": 1
   }
