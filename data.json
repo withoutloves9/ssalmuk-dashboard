@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T04:04:12+09:00",
+ "generated_at": "2026-12-21T11:08:41+09:00",
  "today": "2026-12-21",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 244,
-  "submitted": 230,
+  "total_entries": 245,
+  "submitted": 231,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 7,
-  "announce_soon": 36,
-  "total_targets": 185,
-  "open_targets": 6,
-  "dup_targets": 6,
-  "targets_due_3d": 0,
-  "submitted_targets": 133,
+  "announce_soon": 37,
+  "total_targets": 189,
+  "open_targets": 9,
+  "dup_targets": 7,
+  "targets_due_3d": 2,
+  "submitted_targets": 134,
   "excluded_targets": 17
  },
  "entries": [
@@ -3683,6 +3683,21 @@
    "summary": "인천항만공사 2026 SNS 만족도 조사 폼 제출 완료(R316). 마감 12/27, 발표 12/30, 투썸 커피·디저트 100명 추첨.",
    "updated_at": "2026-12-21T04:05:00+09:00",
    "dday": 6
+  },
+  {
+   "id": "E246",
+   "title": "제11회 뉴스민 어워즈 2026 올해의 좋은 기사 투표",
+   "cat": "",
+   "cat_ko": "",
+   "host": "뉴스민",
+   "status": "제출완료",
+   "deadline": "2026-12-27",
+   "announce_date": "2026-12-28",
+   "prize": "커피 쿠폰 30명 (10명 도서 추가 증정)",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform",
+   "summary": "제11회 뉴스민 어워즈 2026 투표 구글폼 제출 완료. 마감 12/27, 발표 12/28, 커피 쿠폰 30명 추첨.",
+   "updated_at": "2026-12-21T11:10:00+09:00",
+   "dday": 6
   }
  ],
  "targets": [
@@ -5303,22 +5318,6 @@
    "dday": 17
   },
   {
-   "id": "R201",
-   "title": "2026 HAI(하이)! Hecto AI × Wallet Service Challenge",
-   "cat": "contest",
-   "cat_ko": "공모전",
-   "host": "헥토(Hecto) · 데이콘(DAKER)",
-   "deadline": "2026-12-21",
-   "prize": "총 2,600만원 (대상 1,000만 · 최우수 700만 · 우수 500만 · 장려 200만×2) + 헥토그룹 채용 1차 면접 패스권",
-   "ev_score": 78,
-   "auth_type": "회원가입",
-   "status": "보류",
-   "url": "https://daker.ai/public/hackathons/2026-hai-hecto-ai-challenge",
-   "note": "데이콘·헥토 해커톤. 총 2,600만원(대상 1,000만). Octet API·오하이월렛 기반 월렛 AI 웹서비스 기획서→MVP 개발. DAKER 페이지가 현재 초대 전용(비공개)이라 초대 코드 없이는 접수 불가.",
-   "dup_of": null,
-   "dday": 0
-  },
-  {
    "id": "R202",
    "title": "광주교통공사 2026년 홍보 이미지 만족도 조사",
    "cat": "survey",
@@ -6645,6 +6644,86 @@
    "note": "투썸 커피·디저트 100명 추첨. 12/27 마감, 팔로우 SNS 아이디 필요.",
    "dup_of": null,
    "dday": 6
+  },
+  {
+   "id": "R317",
+   "title": "제11회 뉴스민 어워즈 2026 올해의 좋은 기사 투표",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "뉴스민",
+   "deadline": "2026-12-27",
+   "prize": "커피 쿠폰 30명",
+   "ev_score": 74,
+   "auth_type": "무로그인",
+   "status": "제출완료",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform",
+   "note": "커피 쿠폰 30명 추첨. 12/27 마감, 12/28 발표.",
+   "dup_of": null,
+   "dday": 6
+  },
+  {
+   "id": "R318",
+   "title": "2026 자원봉사 홍보 미디어 도민 만족도 조사",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "경기도자원봉사센터",
+   "deadline": "2026-12-22",
+   "prize": "카페 기프티콘 200명",
+   "ev_score": 86,
+   "auth_type": "무로그인(모아폼 봇체크)",
+   "status": "후보",
+   "url": "https://answer.moaform.com/answers/Wo30ZY/start?st=3Vhn2h",
+   "note": "카페 기프티콘 200명 추첨. 12/22 마감, 12/23 발표. 무로그인 모아폼.",
+   "dup_of": null,
+   "dday": 1
+  },
+  {
+   "id": "R319",
+   "title": "KISA 가치체계·혁신체계 대국민 설문조사",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "한국인터넷진흥원 (KISA)",
+   "deadline": "2026-12-23",
+   "prize": "모바일 상품 300명",
+   "ev_score": 85,
+   "auth_type": "무로그인(모아폼 봇체크)",
+   "status": "후보",
+   "url": "https://answer.moaform.com/answers/EQk689/start?st=SQtMs3",
+   "note": "모바일 상품 300명 추첨. 12/23 마감, 무로그인 모아폼.",
+   "dup_of": null,
+   "dday": 2
+  },
+  {
+   "id": "R320",
+   "title": "교육부×다음 청년의 오늘이 더 빛날 수 있도록 이벤트",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "교육부·다음",
+   "deadline": "2026-12-27",
+   "prize": "이디야 커피 100명",
+   "ev_score": 78,
+   "auth_type": "무로그인",
+   "status": "후보",
+   "url": "https://campaign.daum-kg.net/shineyouth/",
+   "note": "이디야 커피 100명 추첨. 12/27 마감, 12/31 발표. 무로그인.",
+   "dup_of": "E83",
+   "dday": 6
+  },
+  {
+   "id": "R321",
+   "title": "비상교육 온리원 × 큰별쌤 최태성 기대평 이벤트",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "비상교육 온리원",
+   "deadline": "2026-12-31",
+   "prize": "GS25 5천원 100명 + 5만원 20명",
+   "ev_score": 80,
+   "auth_type": "무로그인",
+   "status": "후보",
+   "url": "https://www.only1.co.kr/promotion/lecture/2026/1201_12030/",
+   "note": "GS25 5천원 100명 + 지원금 5만원 20명. 12/31 마감, 무로그인.",
+   "dup_of": null,
+   "dday": 10
   }
  ]
 }
