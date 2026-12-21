@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:12:48+09:00",
+ "generated_at": "2026-12-21T18:33:44+09:00",
  "today": "2026-12-21",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,10 +16,10 @@
   "won": 0,
   "lost": 7,
   "announce_soon": 37,
-  "total_targets": 190,
-  "open_targets": 6,
+  "total_targets": 191,
+  "open_targets": 7,
   "dup_targets": 6,
-  "targets_due_3d": 0,
+  "targets_due_3d": 1,
   "submitted_targets": 137,
   "excluded_targets": 19
  },
@@ -6785,6 +6785,22 @@
    "note": "총 1,000만 원(챌린지 대상 300만). 12/31 18시 신청 마감·1/13 보고서 제출. AI 허용.",
    "dup_of": null,
    "dday": 10
+  },
+  {
+   "id": "R324",
+   "title": "2026년 순천시 SNS 공식채널 만족도 조사",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "순천시",
+   "deadline": "2026-12-22",
+   "prize": "네이버페이 1만원 250명",
+   "ev_score": 81,
+   "auth_type": "무로그인(구글폼)",
+   "status": "후보",
+   "url": "https://forms.gle/rxn5N5CRskAs9Ld86",
+   "note": "네이버페이 1만 원 250명 추첨. 12/22 마감, 무로그인 구글폼.",
+   "dup_of": null,
+   "dday": 1
   }
  ]
 }
