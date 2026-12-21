@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:05:52+09:00",
+ "generated_at": "2026-12-21T14:36:09+09:00",
  "today": "2026-12-21",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 246,
-  "submitted": 232,
+  "total_entries": 247,
+  "submitted": 233,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 7,
   "announce_soon": 37,
   "total_targets": 190,
-  "open_targets": 8,
+  "open_targets": 6,
   "dup_targets": 6,
   "targets_due_3d": 0,
-  "submitted_targets": 135,
+  "submitted_targets": 136,
   "excluded_targets": 19
  },
  "entries": [
@@ -3713,6 +3713,21 @@
    "summary": "비상교육 온리원 × 최태성 기대평 이벤트 제출 완료(R321). 마감 12/31, 발표 1/8, 120명 추첨.",
    "updated_at": "2026-12-21T12:32:00+09:00",
    "dday": 10
+  },
+  {
+   "id": "E248",
+   "title": "남해군 레인보우전망대 새 이름 명칭 공모전",
+   "cat": "",
+   "cat_ko": "",
+   "host": "경상남도 남해군",
+   "status": "제출완료",
+   "deadline": "2026-12-31",
+   "announce_date": "2027-02-28",
+   "prize": "총 95만 원 상당 남해사랑상품권 '화전' (최우수 1명 50만·최종심사대상 9명 각 5만)",
+   "url": "https://form.naver.com/response/GvI8lpEMbDA",
+   "summary": "남해군 레인보우전망대 명칭 공모전 「노량무지개루」 제출 완료(R322). 12/31 17시 마감, 2027년 2월 발표.",
+   "updated_at": "2026-12-21T14:36:00+09:00",
+   "dday": 10
   }
  ],
  "targets": [
@@ -6734,8 +6749,8 @@
    "prize": "총 95만원 (1등 50만원)",
    "ev_score": 70,
    "auth_type": "무로그인(네이버폼)",
-   "status": "후보",
-   "url": "https://naver.me/GT4jeZjn",
+   "status": "제출완료",
+   "url": "https://form.naver.com/response/GvI8lpEMbDA",
    "note": "총 95만 원(최우수 50만·후보 9명 각 5만). 12/31 18시 마감, 무로그인 네이버폼.",
    "dup_of": null,
    "dday": 10
@@ -6750,7 +6765,7 @@
    "prize": "총 1,000만원 (대상 300만원)",
    "ev_score": 80,
    "auth_type": "웹폼 신청",
-   "status": "후보",
+   "status": "보류",
    "url": "https://tech.curieus.net/cube2027",
    "note": "총 1,000만 원(챌린지 대상 300만). 12/31 18시 신청 마감·1/13 보고서 제출. AI 허용.",
    "dup_of": null,
