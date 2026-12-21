@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:31:24+09:00",
+ "generated_at": "2026-12-21T14:05:52+09:00",
  "today": "2026-12-21",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,8 +16,8 @@
   "won": 0,
   "lost": 7,
   "announce_soon": 37,
-  "total_targets": 188,
-  "open_targets": 6,
+  "total_targets": 190,
+  "open_targets": 8,
   "dup_targets": 6,
   "targets_due_3d": 0,
   "submitted_targets": 135,
@@ -6721,6 +6721,38 @@
    "status": "제출완료",
    "url": "https://www.only1.co.kr/promotion/lecture/2026/1201_12030/",
    "note": "GS25 5천원 100명 + 지원금 5만원 20명. 12/31 마감, 무로그인.",
+   "dup_of": null,
+   "dday": 10
+  },
+  {
+   "id": "R322",
+   "title": "남해군 레인보우전망대 새 이름 명칭 공모전",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "경남 남해군",
+   "deadline": "2026-12-31",
+   "prize": "총 95만원 (1등 50만원)",
+   "ev_score": 70,
+   "auth_type": "무로그인(네이버폼)",
+   "status": "후보",
+   "url": "https://naver.me/GT4jeZjn",
+   "note": "총 95만 원(최우수 50만·후보 9명 각 5만). 12/31 18시 마감, 무로그인 네이버폼.",
+   "dup_of": null,
+   "dday": 10
+  },
+  {
+   "id": "R323",
+   "title": "CUBE 2027 AI 신약 설계 공모전 (챌린지 리그)",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "(주)커넥츠 (Curieus)",
+   "deadline": "2026-12-31",
+   "prize": "총 1,000만원 (대상 300만원)",
+   "ev_score": 80,
+   "auth_type": "웹폼 신청",
+   "status": "후보",
+   "url": "https://tech.curieus.net/cube2027",
+   "note": "총 1,000만 원(챌린지 대상 300만). 12/31 18시 신청 마감·1/13 보고서 제출. AI 허용.",
    "dup_of": null,
    "dday": 10
   }
