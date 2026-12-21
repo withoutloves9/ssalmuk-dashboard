@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:48:54+09:00",
+ "generated_at": "2026-12-21T23:14:47+09:00",
  "today": "2026-12-21",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,8 +9,8 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 248,
-  "submitted": 234,
+  "total_entries": 249,
+  "submitted": 235,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -20,7 +20,7 @@
   "open_targets": 6,
   "dup_targets": 6,
   "targets_due_3d": 0,
-  "submitted_targets": 137,
+  "submitted_targets": 138,
   "excluded_targets": 19
  },
  "entries": [
@@ -3743,6 +3743,21 @@
    "summary": "CUBE 2027 AI 신약 설계(챌린지 리그) 참가 신청 완료(R323). 1/13 보고서 제출 마감, 1/22 발표.",
    "updated_at": "2026-12-21T18:13:00+09:00",
    "dday": 23
+  },
+  {
+   "id": "E250",
+   "title": "2026년 순천시 SNS 공식채널 만족도 조사",
+   "cat": "",
+   "cat_ko": "",
+   "host": "순천시",
+   "status": "제출완료",
+   "deadline": "2026-12-22",
+   "announce_date": "",
+   "prize": "네이버페이 포인트 1만 원권 (250명 추첨)",
+   "url": "https://forms.gle/rxn5N5CRskAs9Ld86",
+   "summary": "",
+   "updated_at": "",
+   "dday": 1
   }
  ],
  "targets": [
@@ -6780,9 +6795,9 @@
    "prize": "네이버페이 1만원 250명",
    "ev_score": 81,
    "auth_type": "무로그인(구글폼)",
-   "status": "보류",
+   "status": "제출완료",
    "url": "https://forms.gle/rxn5N5CRskAs9Ld86",
-   "note": "순천시 SNS 구독 및 본인 아이디 입력 필수(6페이지)로 보류. 구독 후 아이디 회신 시 제출 가능.",
+   "note": "제이 측 제출완료(12/21 23:10, E250).",
    "dup_of": null,
    "dday": 1
   }
