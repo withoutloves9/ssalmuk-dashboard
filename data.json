@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:32:39+09:00",
+ "generated_at": "2026-12-22T19:21:12+09:00",
  "today": "2026-12-22",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 256,
-  "submitted": 242,
+  "total_entries": 257,
+  "submitted": 243,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 7,
   "announce_soon": 36,
-  "total_targets": 198,
+  "total_targets": 199,
   "open_targets": 6,
   "dup_targets": 6,
   "targets_due_3d": 1,
-  "submitted_targets": 145,
+  "submitted_targets": 146,
   "excluded_targets": 18
  },
  "entries": [
@@ -3863,6 +3863,21 @@
    "summary": "",
    "updated_at": "2026-12-22T17:53:00+09:00",
    "dday": 20
+  },
+  {
+   "id": "E258",
+   "title": "2026년도 군포시청소년재단 온라인 소통채널(SNS) 2차 만족도 조사",
+   "cat": "",
+   "cat_ko": "",
+   "host": "군포시청소년재단",
+   "status": "제출완료",
+   "deadline": "2026-12-27",
+   "announce_date": "",
+   "prize": "모바일 온누리상품권 1만 원권 (30명 추첨)",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform",
+   "summary": "",
+   "updated_at": "2026-12-22T19:22:00+09:00",
+   "dday": 5
   }
  ],
  "targets": [
@@ -7028,9 +7043,25 @@
    "prize": "올리브영 기프트카드 5천원권 400명 (일부 안내: 이디야 커피 100명)",
    "ev_score": 76,
    "auth_type": "",
-   "status": "미제출",
+   "status": "중복",
    "url": "https://campaign.daum-kg.net/",
-   "note": "올리브영 5천원 400명(일부 이디야 100명) · 무로그인 (~12/27)",
+   "note": "중복 제외 (기존 E83 제출완료)",
+   "dup_of": null,
+   "dday": 5
+  },
+  {
+   "id": "R338",
+   "title": "2026년도 군포시청소년재단 온라인 소통채널(SNS) 2차 만족도 조사",
+   "cat": "",
+   "cat_ko": "",
+   "host": "군포시청소년재단",
+   "deadline": "2026-12-27",
+   "prize": "모바일 온누리상품권 1만 원권 (30명 추첨)",
+   "ev_score": 55,
+   "auth_type": "",
+   "status": "제출완료",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform",
+   "note": "12/22 제출완료 (E258 · 온누리 1만원 30명)",
    "dup_of": null,
    "dday": 5
   }
