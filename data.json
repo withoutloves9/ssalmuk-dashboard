@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:51:01+09:00",
+ "generated_at": "2026-12-22T13:02:24+09:00",
  "today": "2026-12-22",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -15,7 +15,7 @@
   "hold": 6,
   "won": 0,
   "lost": 7,
-  "announce_soon": 35,
+  "announce_soon": 36,
   "total_targets": 195,
   "open_targets": 6,
   "dup_targets": 6,
@@ -872,7 +872,7 @@
    "host": "한국어촌어항공단",
    "status": "제출완료",
    "deadline": "2026-12-14",
-   "announce_date": "2026-12-31",
+   "announce_date": "2026-12-24",
    "prize": "수필 대상 500만 · 최우수 300만 · 우수 200만",
    "url": "https://www.fipa.or.kr",
    "summary": "수필 한 뼘의 자 DOCX + 붙임1-4 서명 PDF 이메일([이메일]) 발송 완료 (2026-12-10 12:32).",
