@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:36:12+09:00",
+ "generated_at": "2026-12-22T14:04:58+09:00",
  "today": "2026-12-22",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,8 +16,8 @@
   "won": 0,
   "lost": 7,
   "announce_soon": 36,
-  "total_targets": 195,
-  "open_targets": 6,
+  "total_targets": 197,
+  "open_targets": 8,
   "dup_targets": 6,
   "targets_due_3d": 1,
   "submitted_targets": 144,
@@ -6970,6 +6970,38 @@
    "note": "2026-12-22 11:35 KST 제출완료 (E254 / 노션 E244·R534)",
    "dup_of": null,
    "dday": 5
+  },
+  {
+   "id": "R334",
+   "title": "제1회 에임무비 AI 영화 공모전 (1st AIMMOVIE AI Film Awards)",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "스튜디오에임(AIMMOVIE)",
+   "deadline": "2027-01-10",
+   "prize": "총 약 1,000만 원 (15팀)",
+   "ev_score": 81,
+   "auth_type": "온라인 접수(영상 링크)",
+   "status": "후보",
+   "url": "https://awards.aimmovie.com/guide",
+   "note": "현금 730만+크레딧 280만(15팀) · 5~30분 AI 영화 · 기존작 재출품 가능 · ~2027-01-10",
+   "dup_of": null,
+   "dday": 19
+  },
+  {
+   "id": "R335",
+   "title": "[왕건카레] 전국 AI 숏폼 공모전",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "왕건카레(수라메이커즈)",
+   "deadline": "2027-01-11",
+   "prize": "총 200만 원+",
+   "ev_score": 69,
+   "auth_type": "SNS 업로드 + 구글폼",
+   "status": "후보",
+   "url": "https://linkareer.com/activity/371109",
+   "note": "총 200만 원 · 누구나 가능(12/16 확대) · SNS 업로드+구글폼 · ~2027-01-11",
+   "dup_of": null,
+   "dday": 20
   }
  ]
 }
