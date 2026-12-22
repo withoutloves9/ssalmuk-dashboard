@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:02:52+09:00",
+ "generated_at": "2026-12-22T11:51:01+09:00",
  "today": "2026-12-22",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,8 +9,8 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 251,
-  "submitted": 237,
+  "total_entries": 255,
+  "submitted": 241,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -20,7 +20,7 @@
   "open_targets": 6,
   "dup_targets": 6,
   "targets_due_3d": 1,
-  "submitted_targets": 140,
+  "submitted_targets": 144,
   "excluded_targets": 17
  },
  "entries": [
@@ -3788,6 +3788,66 @@
    "summary": "",
    "updated_at": "",
    "dday": 1
+  },
+  {
+   "id": "E253",
+   "title": "2026년 마약류 오남용 예방 등을 위한 정보시스템 운영 위탁 만족도 조사",
+   "cat": "",
+   "cat_ko": "",
+   "host": "식품의약품안전처·한국의약품안전관리원(KIDS)",
+   "status": "제출완료",
+   "deadline": "2026-12-27",
+   "announce_date": "",
+   "prize": "기프티콘 3천원 40명",
+   "url": "https://form.drugsafe.or.kr/v/lPACrd9aG38LAVw86CJQ",
+   "summary": "",
+   "updated_at": "",
+   "dday": 5
+  },
+  {
+   "id": "E254",
+   "title": "2026 부산경제진흥원 BEST 지원사업 투표 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "부산경제진흥원",
+   "status": "제출완료",
+   "deadline": "2026-12-27",
+   "announce_date": "",
+   "prize": "투썸 케이크+커피2잔 20명",
+   "url": "https://form.naver.com/response/ACscBoq8Alf",
+   "summary": "",
+   "updated_at": "",
+   "dday": 5
+  },
+  {
+   "id": "E255",
+   "title": "‘한박웃음’ 2026년 12월호 — 소식지 읽고, 정답 맞히기",
+   "cat": "",
+   "cat_ko": "",
+   "host": "국립한글박물관",
+   "status": "제출완료",
+   "deadline": "2026-12-31",
+   "announce_date": "",
+   "prize": "네이버페이 5천원 20명",
+   "url": "https://forms.gle/dsXzNS5kdazQ4SbJ7",
+   "summary": "",
+   "updated_at": "",
+   "dday": 9
+  },
+  {
+   "id": "E256",
+   "title": "‘한박웃음’ 2026년 12월호 — 뒤집어라, 이달의 장면",
+   "cat": "",
+   "cat_ko": "",
+   "host": "국립한글박물관",
+   "status": "제출완료",
+   "deadline": "2026-12-31",
+   "announce_date": "",
+   "prize": "메가커피 3천원 20명",
+   "url": "https://forms.gle/oh439xrLYqgJxYjX8",
+   "summary": "",
+   "updated_at": "",
+   "dday": 9
   }
  ],
  "targets": [
@@ -6809,9 +6869,9 @@
    "prize": "유기농 쌀·찰보리 230명",
    "ev_score": 86,
    "auth_type": "무로그인(구글폼)",
-   "status": "미제출",
+   "status": "보류",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA/viewform",
-   "note": "오늘(12/22) 마감 · 무로그인 구글폼 · 배송 주소 필요",
+   "note": "1페이지 Q3 배송 주소 입력 필수(*) — 오늘(12/22) 마감 전 주소 전달 시 제출 가능 (노션 R580)",
    "dup_of": null,
    "dday": 0
   },
@@ -6825,9 +6885,9 @@
    "prize": "메가커피 전원(소진시)",
    "ev_score": 90,
    "auth_type": "무로그인(구글폼)",
-   "status": "미제출",
+   "status": "중복",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdzwkwUrIJh2NfisZKHkHhlDrXH4zSYcRmJUzfjItnSk8-xfQ/viewform",
-   "note": "참여자 전원 증정(소진 시까지) · 무로그인 구글폼",
+   "note": "12/19 이미 제출 완료된 노션 E210(R454)과 동일 구글폼 ID — 재제출 불필요",
    "dup_of": null,
    "dday": 4
   },
@@ -6841,9 +6901,9 @@
    "prize": "기프티콘 3천원 40명",
    "ev_score": 72,
    "auth_type": "무로그인(왈라폼)",
-   "status": "미제출",
+   "status": "제출완료",
    "url": "https://form.drugsafe.or.kr/v/lPACrd9aG38LAVw86CJQ",
-   "note": "무로그인 왈라폼 · 약 5분",
+   "note": "2026-12-22 11:34 KST 제출완료 (E253 / 노션 E243·R581)",
    "dup_of": null,
    "dday": 5
   },
@@ -6857,9 +6917,9 @@
    "prize": "모바일 쿠폰 3천원 90명",
    "ev_score": 74,
    "auth_type": "무로그인(누리집·reCAPTCHA)",
-   "status": "미제출",
+   "status": "보류",
    "url": "https://www.grtc.co.kr/subway/poll/poll142",
-   "note": "오늘(12/22) 23:59 마감 · reCAPTCHA 필요",
+   "note": "Q3 '없다' 선택 후에도 Q4 친절역 선택 필수 + reCAPTCHA 필수 — 오늘 23:59 마감 (노션 R463)",
    "dup_of": null,
    "dday": 0
   },
@@ -6873,9 +6933,9 @@
    "prize": "네이버페이 5천원 20명",
    "ev_score": 70,
    "auth_type": "무로그인(구글폼)",
-   "status": "미제출",
+   "status": "제출완료",
    "url": "https://forms.gle/dsXzNS5kdazQ4SbJ7",
-   "note": "무로그인 구글폼 · 약 2분",
+   "note": "2026-12-22 11:41 KST 제출완료 (E255 / 노션 E245·R582)",
    "dup_of": null,
    "dday": 9
   },
@@ -6889,9 +6949,9 @@
    "prize": "메가커피 3천원 20명",
    "ev_score": 66,
    "auth_type": "무로그인(구글폼)",
-   "status": "미제출",
+   "status": "제출완료",
    "url": "https://forms.gle/oh439xrLYqgJxYjX8",
-   "note": "무로그인 구글폼 · 미니게임 후 제출",
+   "note": "2026-12-22 11:44 KST 제출완료 (E256 / 노션 E246·R388)",
    "dup_of": null,
    "dday": 9
   },
@@ -6905,9 +6965,9 @@
    "prize": "투썸 케이크+커피2잔 20명",
    "ev_score": 76,
    "auth_type": "무로그인(네이버폼)",
-   "status": "미제출",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/ACscBoq8Alf",
-   "note": "네이버폼 · 약 3분",
+   "note": "2026-12-22 11:35 KST 제출완료 (E254 / 노션 E244·R534)",
    "dup_of": null,
    "dday": 5
   }
