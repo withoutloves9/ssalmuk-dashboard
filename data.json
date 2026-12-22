@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:04:58+09:00",
+ "generated_at": "2026-12-22T15:36:15+09:00",
  "today": "2026-12-22",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -17,7 +17,7 @@
   "lost": 7,
   "announce_soon": 36,
   "total_targets": 197,
-  "open_targets": 8,
+  "open_targets": 6,
   "dup_targets": 6,
   "targets_due_3d": 1,
   "submitted_targets": 144,
@@ -6981,9 +6981,9 @@
    "prize": "총 약 1,000만 원 (15팀)",
    "ev_score": 81,
    "auth_type": "온라인 접수(영상 링크)",
-   "status": "후보",
+   "status": "보류",
    "url": "https://awards.aimmovie.com/guide",
-   "note": "현금 730만+크레딧 280만(15팀) · 5~30분 AI 영화 · 기존작 재출품 가능 · ~2027-01-10",
+   "note": "현금 730만+크레딧 280만 · 5분+ 기존작 없음(보류·신규 제작 여부 결정 필요) · ~2027-01-10",
    "dup_of": null,
    "dday": 19
   },
@@ -6997,9 +6997,9 @@
    "prize": "총 200만 원+",
    "ev_score": 69,
    "auth_type": "SNS 업로드 + 구글폼",
-   "status": "후보",
+   "status": "보류",
    "url": "https://linkareer.com/activity/371109",
-   "note": "총 200만 원 · 누구나 가능(12/16 확대) · SNS 업로드+구글폼 · ~2027-01-11",
+   "note": "총 200만 원 · 개인 SNS 공개 업로드 필수(보류·직접 업로드 여부 결정 필요) · ~2027-01-11",
    "dup_of": null,
    "dday": 20
   }
