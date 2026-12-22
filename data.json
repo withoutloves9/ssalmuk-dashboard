@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:02:24+09:00",
+ "generated_at": "2026-12-22T13:36:12+09:00",
  "today": "2026-12-22",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -21,7 +21,7 @@
   "dup_targets": 6,
   "targets_due_3d": 1,
   "submitted_targets": 144,
-  "excluded_targets": 17
+  "excluded_targets": 18
  },
  "entries": [
   {
@@ -6869,9 +6869,9 @@
    "prize": "유기농 쌀·찰보리 230명",
    "ev_score": 86,
    "auth_type": "무로그인(구글폼)",
-   "status": "보류",
+   "status": "제외",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA/viewform",
-   "note": "1페이지 Q3 배송 주소 입력 필수(*) — 오늘(12/22) 마감 전 주소 전달 시 제출 가능 (노션 R580)",
+   "note": "4페이지 필수 문항(체험·지원 사업 경험) 해당 없음 → 미제출 제외",
    "dup_of": null,
    "dday": 0
   },
