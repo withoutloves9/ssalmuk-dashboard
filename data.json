@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:52:49+09:00",
+ "generated_at": "2026-12-22T18:32:39+09:00",
  "today": "2026-12-22",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,7 +16,7 @@
   "won": 0,
   "lost": 7,
   "announce_soon": 36,
-  "total_targets": 197,
+  "total_targets": 198,
   "open_targets": 6,
   "dup_targets": 6,
   "targets_due_3d": 1,
@@ -7017,6 +7017,22 @@
    "note": "총 200만 원 · 제출완료(E257 · 본선 1/15 · 최종 1/22)",
    "dup_of": null,
    "dday": 20
+  },
+  {
+   "id": "R337",
+   "title": "교육부·다음 '청년의 오늘이 더 빛날 수 있도록' 청년정책 캠페인 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "교육부·다음(Daum)",
+   "deadline": "2026-12-27",
+   "prize": "올리브영 기프트카드 5천원권 400명 (일부 안내: 이디야 커피 100명)",
+   "ev_score": 76,
+   "auth_type": "",
+   "status": "미제출",
+   "url": "https://campaign.daum-kg.net/",
+   "note": "올리브영 5천원 400명(일부 이디야 100명) · 무로그인 (~12/27)",
+   "dup_of": null,
+   "dday": 5
   }
  ]
 }
