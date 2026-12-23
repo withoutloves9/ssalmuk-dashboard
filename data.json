@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:05:46+09:00",
+ "generated_at": "2026-12-23T14:09:37+09:00",
  "today": "2026-12-23",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,9 +16,9 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 38,
-  "total_targets": 200,
-  "open_targets": 6,
-  "dup_targets": 6,
+  "total_targets": 203,
+  "open_targets": 8,
+  "dup_targets": 7,
   "targets_due_3d": 1,
   "submitted_targets": 150,
   "excluded_targets": 15
@@ -7140,6 +7140,54 @@
    "note": "제출완료 (12/23 11:41 · 고가 경품 106명)",
    "dup_of": null,
    "dday": 8
+  },
+  {
+   "id": "R346",
+   "title": "제1회 대성 AI 영상 광고 공모전",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "대성쎌틱에너시스 × 대성히트에너시스",
+   "deadline": "2027-01-17",
+   "prize": "총 2,000만원 (9편)",
+   "ev_score": 84,
+   "auth_type": "무로그인(SNS공개+구글폼)",
+   "status": "후보",
+   "url": "https://aimk.ai/contest/4",
+   "note": "총상금 2,000만 원 · AI 80%+ 필수 · SNS+구글폼 접수",
+   "dup_of": "E168",
+   "dday": 25
+  },
+  {
+   "id": "R347",
+   "title": "비비드(VIVID) RE:PLAY 2.5 AI 영상 창작 공모전",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "(주)아캐인 · 비비드(VIVID)",
+   "deadline": "2027-01-11",
+   "prize": "총 800만원 (20편)",
+   "ev_score": 78,
+   "auth_type": "로그인필요(VIVID 가입)",
+   "status": "후보",
+   "url": "https://vivid.ing/contest",
+   "note": "총상금 800만 원 · 20편 시상 · VIVID 가입 필요",
+   "dup_of": null,
+   "dday": 19
+  },
+  {
+   "id": "R348",
+   "title": "2027 제주들불축제 전국 아이디어 공모",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "제주시 관광진흥과 (제주들불축제사무국)",
+   "deadline": "2026-12-28",
+   "prize": "총 200만원 (4명)",
+   "ev_score": 69,
+   "auth_type": "무로그인(이메일+전화확인)",
+   "status": "후보",
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113771",
+   "note": "총상금 200만 원 · AI 연출안 가능 · 이메일+전화확인",
+   "dup_of": null,
+   "dday": 5
   }
  ]
 }
