@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:07:22+09:00",
+ "generated_at": "2026-12-23T11:45:43+09:00",
  "today": "2026-12-23",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 259,
-  "submitted": 245,
+  "total_entries": 261,
+  "submitted": 247,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 7,
   "announce_soon": 38,
   "total_targets": 200,
-  "open_targets": 9,
+  "open_targets": 6,
   "dup_targets": 6,
   "targets_due_3d": 1,
-  "submitted_targets": 148,
+  "submitted_targets": 150,
   "excluded_targets": 15
  },
  "entries": [
@@ -3908,6 +3908,36 @@
    "summary": "",
    "updated_at": "2026-12-23T03:15:00+09:00",
    "dday": 16
+  },
+  {
+   "id": "E261",
+   "title": "2026년 알기 쉬운 입법예고 설문 조사",
+   "cat": "",
+   "cat_ko": "",
+   "host": "법제처",
+   "status": "제출완료",
+   "deadline": "2026-12-29",
+   "announce_date": "2027-01-06",
+   "prize": "커피 기프티콘 10명 추첨",
+   "url": "https://forms.gle/pa7EFZL894hpsiGj8",
+   "summary": "",
+   "updated_at": "",
+   "dday": 6
+  },
+  {
+   "id": "E262",
+   "title": "B world 리뉴얼 기념 경품 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "SK브로드밴드",
+   "status": "제출완료",
+   "deadline": "2026-12-31",
+   "announce_date": "2027-01-08",
+   "prize": "맥북 에어 M5(1명)·다이슨 에어랩(2명)·네페 5만원(30명)·배민 3만원(73명)",
+   "url": "https://www.bworld.co.kr/benefit/event/bworld-renewal-entry",
+   "summary": "",
+   "updated_at": "",
+   "dday": 8
   }
  ],
  "targets": [
@@ -7072,10 +7102,10 @@
    "deadline": "2026-12-28",
    "prize": "커피 쿠폰 50명",
    "ev_score": 78,
-   "auth_type": "무로그인(구글폼)",
-   "status": "후보",
+   "auth_type": "구글로그인필수",
+   "status": "보류",
    "url": "https://forms.gle/XSigYBiSt4qH7t6a8",
-   "note": "무로그인 구글폼 · 커피 쿠폰 50명 추첨",
+   "note": "보류 · 구글 로그인 필수 (직접 응답 필요)",
    "dup_of": null,
    "dday": 5
   },
@@ -7089,9 +7119,9 @@
    "prize": "커피 기프티콘 10명",
    "ev_score": 66,
    "auth_type": "무로그인(구글폼)",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://forms.gle/pa7EFZL894hpsiGj8",
-   "note": "무로그인 구글폼 · 커피 기프티콘 10명 추첨",
+   "note": "제출완료 (12/23 11:40)",
    "dup_of": null,
    "dday": 6
   },
@@ -7105,9 +7135,9 @@
    "prize": "맥북/다이슨/네페5만 등 106명",
    "ev_score": 82,
    "auth_type": "확인필요(웹응모·문자안내)",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://www.bworld.co.kr/benefit/event/bworld-renewal-entry",
-   "note": "고가 경품 106명 · 상담 문자 안내·본인인증 여부 확인 필요",
+   "note": "제출완료 (12/23 11:41 · 고가 경품 106명)",
    "dup_of": null,
    "dday": 8
   }
