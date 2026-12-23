@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:22:01+09:00",
+ "generated_at": "2026-12-24T06:45:26+09:00",
  "today": "2026-12-24",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,8 +9,8 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 267,
-  "submitted": 252,
+  "total_entries": 268,
+  "submitted": 253,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -20,7 +20,7 @@
   "open_targets": 0,
   "dup_targets": 0,
   "targets_due_3d": 0,
-  "submitted_targets": 156,
+  "submitted_targets": 157,
   "excluded_targets": 44
  },
  "entries": [
@@ -4028,6 +4028,21 @@
    "summary": "제출완료 (12/24 03:14 · 제이 님 비서 비전 대리 · 투썸 5,000원권 96명)",
    "updated_at": "2026-12-24T03:22:00+09:00",
    "dday": 0
+  },
+  {
+   "id": "E269",
+   "title": "광산구보 2026년 12월호 새해 소망 / 2027 다이어리 이벤트",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "광산구청",
+   "status": "제출완료",
+   "deadline": "2026-12-26",
+   "announce_date": "",
+   "prize": "2027 광산구보 다이어리 개인 200명·단체 20팀 (우편 발송)",
+   "url": "https://form.naver.com/response/84wCDecTLX6",
+   "summary": "",
+   "updated_at": "",
+   "dday": 2
   }
  ],
  "targets": [
@@ -7688,10 +7703,10 @@
    "deadline": "2026-12-26",
    "prize": "2027 광산구보 다이어리 개인 200명·단체 20팀(팀당 최대 50부)",
    "ev_score": 50,
-   "auth_type": "확인 필요(네이버폼 — 로그인 게이트 여부 미확인)",
-   "status": "보류",
+   "auth_type": "무로그인 (네이버폼)",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/84wCDecTLX6",
-   "note": "보류(우편 배송 주소 필수 — 사용자 승인 대기)",
+   "note": "제출완료(2026-12-24 06:42 KST · E269 / 노션 E258 · 비전 대리 제출)",
    "dup_of": null,
    "dday": 2
   },
