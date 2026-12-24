@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:08:54+09:00",
+ "generated_at": "2026-12-24T15:40:09+09:00",
  "today": "2026-12-24",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,8 +16,8 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 43,
-  "total_targets": 275,
-  "open_targets": 0,
+  "total_targets": 276,
+  "open_targets": 1,
   "dup_targets": 0,
   "targets_due_3d": 0,
   "submitted_targets": 160,
@@ -8490,6 +8490,22 @@
    "note": "",
    "dup_of": null,
    "dday": 38
+  },
+  {
+   "id": "R758",
+   "title": "2027년 하반기 개관 예정 소사도서관 명칭 공모",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-30",
+   "prize": "최종 후보 제안자 4명 소정 기념품",
+   "ev_score": 35,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://form.naver.com/response/4OQfBKxNLq5",
+   "note": "",
+   "dup_of": null,
+   "dday": 6
   }
  ]
 }
