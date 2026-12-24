@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:40:09+09:00",
+ "generated_at": "2026-12-24T16:49:32+09:00",
  "today": "2026-12-24",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -17,7 +17,7 @@
   "lost": 8,
   "announce_soon": 43,
   "total_targets": 276,
-  "open_targets": 1,
+  "open_targets": 0,
   "dup_targets": 0,
   "targets_due_3d": 0,
   "submitted_targets": 160,
@@ -8501,7 +8501,7 @@
    "prize": "최종 후보 제안자 4명 소정 기념품",
    "ev_score": 35,
    "auth_type": "",
-   "status": "후보",
+   "status": "보류",
    "url": "https://form.naver.com/response/4OQfBKxNLq5",
    "note": "",
    "dup_of": null,
