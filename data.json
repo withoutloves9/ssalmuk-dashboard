@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:40:21+09:00",
+ "generated_at": "2026-12-24T19:37:04+09:00",
  "today": "2026-12-24",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 271,
-  "submitted": 256,
+  "total_entries": 272,
+  "submitted": 257,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 8,
-  "announce_soon": 43,
+  "announce_soon": 44,
   "total_targets": 275,
-  "open_targets": 1,
+  "open_targets": 0,
   "dup_targets": 0,
   "targets_due_3d": 0,
-  "submitted_targets": 160,
+  "submitted_targets": 161,
   "excluded_targets": 43
  },
  "entries": [
@@ -4085,6 +4085,21 @@
    "announce_date": "",
    "prize": "투썸플레이스 아메리카노 R 모바일쿠폰 20명 (발표 377호 공지·개별통보)",
    "url": "https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_09.html",
+   "summary": "",
+   "updated_at": "",
+   "dday": 6
+  },
+  {
+   "id": "E273",
+   "title": "건설근로자공제회와 함께하는 겨울철 낱말 퀴즈 이벤트 (R759 / 노션 E262)",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-30",
+   "announce_date": "2026-12-30",
+   "prize": "메가커피 상품권 추첨",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtogpS8OlCVRXD0tSkSKhraArBs2tgusnXUhfwzDNZXR9e_Q/viewform",
    "summary": "",
    "updated_at": "",
    "dday": 6
@@ -8485,7 +8500,7 @@
    "prize": "메가커피 상품권 추첨",
    "ev_score": 50,
    "auth_type": "",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtogpS8OlCVRXD0tSkSKhraArBs2tgusnXUhfwzDNZXR9e_Q/viewform",
    "note": "",
    "dup_of": null,
