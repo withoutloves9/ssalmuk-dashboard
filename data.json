@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:15:30+09:00",
+ "generated_at": "2026-12-24T14:08:54+09:00",
  "today": "2026-12-24",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,7 +16,7 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 43,
-  "total_targets": 273,
+  "total_targets": 275,
   "open_targets": 0,
   "dup_targets": 0,
   "targets_due_3d": 0,
@@ -8458,6 +8458,38 @@
    "note": "비전 대리 제출 완료 (2026-12-24 11:30, 로컬 E271 / 노션 E260)",
    "dup_of": null,
    "dday": 12
+  },
+  {
+   "id": "R756",
+   "title": "Dobogó AI Series Awards 2027 (도보고 AI 웹드라마 어워즈)",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-31",
+   "prize": "총 $30,000 (약 4,035만 원 · 대상 $15,000 / 최우수 $6,000 / 우수 $3,000 / 특별상 3팀 각 $2,000)",
+   "ev_score": 87,
+   "auth_type": "",
+   "status": "보류",
+   "url": "https://studio.dobogo.app/awards/en/",
+   "note": "",
+   "dup_of": null,
+   "dday": 7
+  },
+  {
+   "id": "R757",
+   "title": "남이섬 AI 영상광고 숏폼 겨울 공모전",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2027-01-31",
+   "prize": "현물 총 9팀 (대상: 호텔정관루 2인 숙박·조식 + 여권 2매 + 짚와이어·모터보트 + 식당이용권 10만 원)",
+   "ev_score": 65,
+   "auth_type": "",
+   "status": "보류",
+   "url": "https://www.namisum.com/36/?bmode=view&idx=177082937",
+   "note": "",
+   "dup_of": null,
+   "dday": 38
   }
  ]
 }
