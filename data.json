@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:05:14+09:00",
+ "generated_at": "2026-12-24T11:38:23+09:00",
  "today": "2026-12-24",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 268,
-  "submitted": 253,
+  "total_entries": 270,
+  "submitted": 255,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 8,
   "announce_soon": 43,
   "total_targets": 275,
-  "open_targets": 5,
+  "open_targets": 0,
   "dup_targets": 0,
-  "targets_due_3d": 2,
-  "submitted_targets": 157,
+  "targets_due_3d": 0,
+  "submitted_targets": 159,
   "excluded_targets": 44
  },
  "entries": [
@@ -4043,6 +4043,36 @@
    "summary": "",
    "updated_at": "",
    "dday": 2
+  },
+  {
+   "id": "E270",
+   "title": "레스틸렌 × 차주영 이벤트 EVENT 2 '차주영 레스틸렌을 검색하세요'",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "갈더마코리아(레스틸렌)",
+   "status": "제출완료",
+   "deadline": "2026-12-27",
+   "announce_date": "2027-01-04",
+   "prize": "그랜드하얏트 서울 숙박권 1명 · 할리스 아메리카노 100명",
+   "url": "https://dorestylane.com/gainyourconfidence/?naver=y",
+   "summary": "",
+   "updated_at": "",
+   "dday": 3
+  },
+  {
+   "id": "E271",
+   "title": "웹진 「무돌씨의 마르지 않는 샘」 2026년 만족도 조사 이벤트",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "광주인재평생교육진흥원",
+   "status": "제출완료",
+   "deadline": "2027-01-05",
+   "announce_date": "2027-01-11",
+   "prize": "배달의민족 5만원권 10명 · 올리브영 1만원권 10명 · 커피 쿠폰 200명 (총 220명)",
+   "url": "https://form.naver.com/response/KPHI7f3KADj",
+   "summary": "",
+   "updated_at": "",
+   "dday": 12
   }
  ],
  "targets": [
@@ -8376,9 +8406,9 @@
    "prize": "커피 기프티콘 50명 (발표 2026-12-28)",
    "ev_score": 50,
    "auth_type": "무로그인 (구글폼)",
-   "status": "후보",
+   "status": "보류",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSf_1IQpJeoEozmMnNROgWDXXaX945lmnAmxYUHkmHWF1oBY4Q/viewform",
-   "note": "신규 후보(무로그인 구글폼 · [키링] 발굴 · ~12/27 23:59)",
+   "note": "국립국악원 국악사전(gugak.go.kr/ency) 접속 불가(페이지 없음 에러)로 표제어 검증 보류 (~12/27)",
    "dup_of": null,
    "dday": 3
   },
@@ -8392,9 +8422,9 @@
    "prize": "그랜드하얏트 서울 숙박권 1명 · 할리스 아메리카노 100명 (발표 2027-01-04)",
    "ev_score": 75,
    "auth_type": "무로그인 (공식 페이지 자체 폼)",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://dorestylane.com/gainyourconfidence/?naver=y",
-   "note": "신규 후보(무로그인 공식폼 · 그랜드하얏트 숙박권 · [키링] 발굴 · ~12/27)",
+   "note": "비전 대리 제출 완료 (2026-12-24 11:24, 로컬 E270 / 노션 E259)",
    "dup_of": null,
    "dday": 3
   },
@@ -8408,9 +8438,9 @@
    "prize": "투썸플레이스 아메리카노 모바일쿠폰 20명 (발표 377호)",
    "ev_score": 40,
    "auth_type": "무로그인 (구독신청 폼)",
-   "status": "후보",
+   "status": "보류",
    "url": "https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_09.html",
-   "note": "신규 후보(무로그인 · E229 퀴즈와 별개 · [키링] 발굴 · ~12/30)",
+   "note": "강남라이프 구독신청 폼 우편 주소 필수 — 주소·책자 구독 승인 대기 (~12/30)",
    "dup_of": null,
    "dday": 6
   },
@@ -8424,9 +8454,9 @@
    "prize": "모바일 기프티콘 5,000원권 100명 (개별 안내)",
    "ev_score": 62,
    "auth_type": "무로그인 (공식 퀴즈 페이지)",
-   "status": "후보",
+   "status": "보류",
    "url": "https://coast.mof.go.kr/coastScene/event/quiz.do",
-   "note": "신규 후보(무로그인 4지선다 1문항 · 5,000원권 100명 · ~12/28)",
+   "note": "coast.mof.go.kr HTTP 403 해외 IP 차단 — 한국 네트워크 직접 응모 필요 (정답 ④, ~12/28)",
    "dup_of": null,
    "dday": 4
   },
@@ -8440,9 +8470,9 @@
    "prize": "배달의민족 5만원권 10명 · 올리브영 1만원권 10명 · 커피 쿠폰 200명 (총 220명, 발표 2027-01-11)",
    "ev_score": 72,
    "auth_type": "무로그인 (네이버폼)",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/KPHI7f3KADj",
-   "note": "신규 후보(무로그인 네이버폼 · 배민 5만/올영 1만/커피 총 220명 · ~2027-01-05)",
+   "note": "비전 대리 제출 완료 (2026-12-24 11:30, 로컬 E271 / 노션 E260)",
    "dup_of": null,
    "dday": 12
   }
