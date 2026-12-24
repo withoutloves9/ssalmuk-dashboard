@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:39:53+09:00",
+ "generated_at": "2026-12-24T11:05:14+09:00",
  "today": "2026-12-24",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,8 +16,8 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 43,
-  "total_targets": 273,
-  "open_targets": 3,
+  "total_targets": 275,
+  "open_targets": 5,
   "dup_targets": 0,
   "targets_due_3d": 2,
   "submitted_targets": 157,
@@ -8413,6 +8413,38 @@
    "note": "신규 후보(무로그인 · E229 퀴즈와 별개 · [키링] 발굴 · ~12/30)",
    "dup_of": null,
    "dday": 6
+  },
+  {
+   "id": "R754",
+   "title": "해양수산부 연안포털 연안상식 퀴즈 이벤트",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "해양수산부(해양공간정책과)",
+   "deadline": "2026-12-28",
+   "prize": "모바일 기프티콘 5,000원권 100명 (개별 안내)",
+   "ev_score": 62,
+   "auth_type": "무로그인 (공식 퀴즈 페이지)",
+   "status": "후보",
+   "url": "https://coast.mof.go.kr/coastScene/event/quiz.do",
+   "note": "신규 후보(무로그인 4지선다 1문항 · 5,000원권 100명 · ~12/28)",
+   "dup_of": null,
+   "dday": 4
+  },
+  {
+   "id": "R755",
+   "title": "웹진 「무돌씨의 마르지 않는 샘」 2026년 만족도 조사 이벤트",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "광주인재평생교육진흥원",
+   "deadline": "2027-01-05",
+   "prize": "배달의민족 5만원권 10명 · 올리브영 1만원권 10명 · 커피 쿠폰 200명 (총 220명, 발표 2027-01-11)",
+   "ev_score": 72,
+   "auth_type": "무로그인 (네이버폼)",
+   "status": "후보",
+   "url": "https://form.naver.com/response/KPHI7f3KADj",
+   "note": "신규 후보(무로그인 네이버폼 · 배민 5만/올영 1만/커피 총 220명 · ~2027-01-05)",
+   "dup_of": null,
+   "dday": 12
   }
  ]
 }
