@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:38:23+09:00",
+ "generated_at": "2026-12-24T12:15:30+09:00",
  "today": "2026-12-24",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,19 +9,19 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 270,
-  "submitted": 255,
+  "total_entries": 271,
+  "submitted": 256,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 8,
   "announce_soon": 43,
-  "total_targets": 275,
+  "total_targets": 273,
   "open_targets": 0,
   "dup_targets": 0,
   "targets_due_3d": 0,
-  "submitted_targets": 159,
-  "excluded_targets": 44
+  "submitted_targets": 160,
+  "excluded_targets": 43
  },
  "entries": [
   {
@@ -4073,6 +4073,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 12
+  },
+  {
+   "id": "E272",
+   "title": "강남라이프 소식지 구독 이벤트 (vol.376)",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "서울특별시 강남구",
+   "status": "제출완료",
+   "deadline": "2026-12-30",
+   "announce_date": "",
+   "prize": "투썸플레이스 아메리카노 R 모바일쿠폰 20명 (발표 377호 공지·개별통보)",
+   "url": "https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_09.html",
+   "summary": "",
+   "updated_at": "",
+   "dday": 6
   }
  ],
  "targets": [
@@ -4219,22 +4234,6 @@
    "note": "구글폼 4칸(성명·연락처·제안 명칭·설명)이 전부, 로그인 없이 제출. 가장 손이 적게 드는 공모전. 결과 2027-01-11 이후 개별 통지.",
    "dup_of": null,
    "dday": -6
-  },
-  {
-   "id": "R14",
-   "title": "2026 지역 중소기업 숏폼 영상 공모전 (AI 영상 부문)",
-   "cat": "contest",
-   "cat_ko": "공모전",
-   "host": "중소벤처기업부 · 기정원 · RAPA",
-   "deadline": "2026-12-24",
-   "prize": "AI 영상 부문 총 6,000만원/24점 중 대상 400 · 최우수 300 · 우수 200 · 장려 100",
-   "ev_score": 78,
-   "auth_type": "구글",
-   "status": "제외",
-   "url": "https://forms.gle/GpRaZ4nxpKMbaZ5q9",
-   "note": "상금은 가장 크지만 소재 기업의 동의 확인서(또는 재직증명서)가 필수 — 회사를 소재로 쓰는 건 사용자 판단. 선착순 100명 커피 쿠폰. 1~2분 세로 영상.",
-   "dup_of": null,
-   "dday": 0
   },
   {
    "id": "R15",
@@ -7325,22 +7324,6 @@
    "dday": 3
   },
   {
-   "id": "R663",
-   "title": "2026 창의실행 온라인 사전투표",
-   "cat": "vote",
-   "cat_ko": "투표",
-   "host": "서울특별시",
-   "deadline": "2026-12-24",
-   "prize": "모바일 상품권 100명",
-   "ev_score": 50,
-   "auth_type": "서울시 로그인 필요",
-   "status": "보류",
-   "url": "http://mvoting.seoul.go.kr/100318",
-   "note": "보류(엠보팅 로그인 필요 — 2026-12-23)",
-   "dup_of": null,
-   "dday": 0
-  },
-  {
    "id": "R664",
    "title": "2026년 서울안전누리 사용자 만족도 조사",
    "cat": "survey",
@@ -8438,9 +8421,9 @@
    "prize": "투썸플레이스 아메리카노 모바일쿠폰 20명 (발표 377호)",
    "ev_score": 40,
    "auth_type": "무로그인 (구독신청 폼)",
-   "status": "보류",
+   "status": "제출완료",
    "url": "https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_09.html",
-   "note": "강남라이프 구독신청 폼 우편 주소 필수 — 주소·책자 구독 승인 대기 (~12/30)",
+   "note": "비전 대리 제출 완료 (2026-12-24 12:10, 로컬 E272 / 노션 E261)",
    "dup_of": null,
    "dday": 6
   },
