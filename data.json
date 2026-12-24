@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:49:32+09:00",
+ "generated_at": "2026-12-24T18:40:21+09:00",
  "today": "2026-12-24",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,8 +16,8 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 43,
-  "total_targets": 276,
-  "open_targets": 0,
+  "total_targets": 275,
+  "open_targets": 1,
   "dup_targets": 0,
   "targets_due_3d": 0,
   "submitted_targets": 160,
@@ -7276,22 +7276,6 @@
    "dday": 6
   },
   {
-   "id": "R660",
-   "title": "우주항공청 누리집 만족도 조사 이벤트",
-   "cat": "survey",
-   "cat_ko": "설문",
-   "host": "우주항공청",
-   "deadline": "2026-12-24",
-   "prize": "추첨 경품(공지 참고)",
-   "ev_score": 40,
-   "auth_type": "정부 통합인증·비회원 본인확인 필요",
-   "status": "보류",
-   "url": "http://kasa.go.kr",
-   "note": "보류(로그인 필요 — 2026-12-23)",
-   "dup_of": null,
-   "dday": 0
-  },
-  {
    "id": "R661",
    "title": "대국민 감사만족도 조사",
    "cat": "survey",
@@ -8140,22 +8124,6 @@
    "dday": 12
   },
   {
-   "id": "R716",
-   "title": "민심마켓 AlmAmigos 하몽80g 초성퀴즈",
-   "cat": "quiz",
-   "cat_ko": "퀴즈",
-   "host": "민심마켓",
-   "deadline": "2026-12-24",
-   "prize": "알마미고스 하몽 세보 데 캄포 80g 10명",
-   "ev_score": 40,
-   "auth_type": "민심마켓 회원 로그인 필요",
-   "status": "보류",
-   "url": "https://minsim.io/sponsored-quizzes/cmwa4ubp1000f5f01zdwd5qj5",
-   "note": "보류(민심마켓 회원 로그인·만 14세 이상, 계정당 1회 — 2026-12-23 확인)",
-   "dup_of": null,
-   "dday": 0
-  },
-  {
    "id": "R717",
    "title": "MBC 복면가왕 황금마스크 테스트 결과 이벤트",
    "cat": "event",
@@ -8506,6 +8474,22 @@
    "note": "",
    "dup_of": null,
    "dday": 6
+  },
+  {
+   "id": "R759",
+   "title": "건설근로자공제회와 함께하는 겨울철 낱말 퀴즈 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-29",
+   "prize": "메가커피 상품권 추첨",
+   "ev_score": 50,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtogpS8OlCVRXD0tSkSKhraArBs2tgusnXUhfwzDNZXR9e_Q/viewform",
+   "note": "",
+   "dup_of": null,
+   "dday": 5
   }
  ]
 }
