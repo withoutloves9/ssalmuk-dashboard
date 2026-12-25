@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:04:44+09:00",
+ "generated_at": "2026-12-25T14:32:59+09:00",
  "today": "2026-12-25",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 275,
-  "submitted": 260,
+  "total_entries": 276,
+  "submitted": 261,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 8,
   "announce_soon": 31,
   "total_targets": 286,
-  "open_targets": 2,
+  "open_targets": 0,
   "dup_targets": 0,
   "targets_due_3d": 0,
-  "submitted_targets": 164,
+  "submitted_targets": 165,
   "excluded_targets": 43
  },
  "entries": [
@@ -4148,6 +4148,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 2
+  },
+  {
+   "id": "E277",
+   "title": "2026년 국립농업박물관 문화상품 공모전 선정작 선호도 조사",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-31",
+   "announce_date": "",
+   "prize": "펜슬 파우치 50명 추첨",
+   "url": "https://form.naver.com/response/HGXHQpO0R8Z",
+   "summary": "",
+   "updated_at": "",
+   "dday": 6
   }
  ],
  "targets": [
@@ -8641,9 +8656,9 @@
    "prize": "펜슬 파우치 50명 추첨",
    "ev_score": 35,
    "auth_type": "",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://naver.me/GRDrHmKB",
-   "note": "[미표기] 무로그인 네이버 설문 즉시 응모 후보 (현물 경품: 펜슬 파우치).",
+   "note": "[미표기] 무로그인 네이버 설문 즉시 응모 후보 (현물 경품: 펜슬 파우치). | 제출완료(로컬 E277 / 노션 E266, 2026-12-25 14:25)",
    "dup_of": null,
    "dday": 6
   },
@@ -8689,9 +8704,9 @@
    "prize": "커피쿠폰 40명 추첨",
    "ev_score": 45,
    "auth_type": "",
-   "status": "후보",
+   "status": "보류",
    "url": "https://form.naver.com/response/D25PZOD6WD3",
-   "note": "[키링] 공식 공지(naver.me/F2LlSgdS) 재학생·교직원·지역주민·방문객 대상, 무로그인 네이버폼.",
+   "note": "[키링] 공식 공지(naver.me/F2LlSgdS) 재학생·교직원·지역주민·방문객 대상, 무로그인 네이버폼. | 보류(2026-12-25): Q4 \"이용한 적 없음\" 선택 후에도 Q5~Q14 5점 척도 10문항 필수, \"해당 없음\" 없음.",
    "dup_of": null,
    "dday": 6
   },
