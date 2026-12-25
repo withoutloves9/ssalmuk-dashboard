@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:52:32+09:00",
+ "generated_at": "2026-12-25T21:15:22+09:00",
  "today": "2026-12-25",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,8 +9,8 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 277,
-  "submitted": 262,
+  "total_entries": 278,
+  "submitted": 263,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -20,7 +20,7 @@
   "open_targets": 0,
   "dup_targets": 0,
   "targets_due_3d": 0,
-  "submitted_targets": 166,
+  "submitted_targets": 167,
   "excluded_targets": 43
  },
  "entries": [
@@ -4175,6 +4175,21 @@
    "announce_date": "2027-01-15",
    "prize": "스타벅스 5만원×3 · 3만원×5 · 멀티 스프레이×100 (총 108명)",
    "url": "https://form.naver.com/response/APdqZKtiNhC",
+   "summary": "",
+   "updated_at": "",
+   "dday": null
+  },
+  {
+   "id": "E279",
+   "title": "강동경희대학교병원 〈FOR YOU+〉 겨울호 독자 후기 이벤트",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "",
+   "announce_date": "",
+   "prize": "교보문고 기프트카드 2만원권 3명 추첨",
+   "url": "https://form.naver.com/response/9UKdjnOpvcP",
    "summary": "",
    "updated_at": "",
    "dday": null
@@ -8799,9 +8814,9 @@
    "prize": "교보문고 기프트카드 2만원권 3명 추첨",
    "ev_score": 40,
    "auth_type": "",
-   "status": "보류",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/9UKdjnOpvcP",
-   "note": "2026-12-25 비전 보류: 퀴즈(E223/R462)와 별도 폼 확인. 2페이지 17번 우편 주소(기본+상세) 및 개인정보 수집·이용·제3자 제공 동의 2건 필수. 사용자 승인 대기.",
+   "note": "2026-12-25 21:09 사용자 주소 승인 후 비전 대리 응모 제출완료 (로컬 E279 / 노션 E268·R887).",
    "dup_of": null,
    "dday": 37
   }
