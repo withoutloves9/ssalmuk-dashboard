@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:32:59+09:00",
+ "generated_at": "2026-12-25T18:32:59+09:00",
  "today": "2026-12-25",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,9 +16,9 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 31,
-  "total_targets": 286,
-  "open_targets": 0,
-  "dup_targets": 0,
+  "total_targets": 289,
+  "open_targets": 2,
+  "dup_targets": 1,
   "targets_due_3d": 0,
   "submitted_targets": 165,
   "excluded_targets": 43
@@ -8741,6 +8741,54 @@
    "note": "누구나, 무료, 이메일 접수([이메일]). 작품개요 1p·인물 2p·시놉시스 10p·샘플원고 5p 제작 필요.",
    "dup_of": null,
    "dday": 27
+  },
+  {
+   "id": "R848",
+   "title": "수달코리아 신제품 '멀티 스프레이' 출시 기념 퀴즈 이벤트",
+   "cat": "quiz",
+   "cat_ko": "퀴즈",
+   "host": "",
+   "deadline": "2027-01-08",
+   "prize": "스타벅스 5만원×3 · 3만원×5 · 멀티 스프레이×100 (총 108명)",
+   "ev_score": 55,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://form.naver.com/response/APdqZKtiNhC",
+   "note": "무로그인 네이버폼 6문항. 정답: 멀티 스프레이. 사용할 곳(자동차 경첩 등) 구체 기재 권장.",
+   "dup_of": null,
+   "dday": 14
+  },
+  {
+   "id": "R849",
+   "title": "2026년 군산시 공식 홍보채널 이용 만족도 조사",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "",
+   "deadline": "2026-12-31",
+   "prize": "CJ상품권 1만원권 100명 추첨",
+   "ev_score": 55,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://form.naver.com/response/K2yehtXILkv",
+   "note": "무로그인 네이버폼 31문항(미이용 채널 경험없음 선택 가능, 주관식 30번 필수). 대상: 군산시민 및 홍보채널 이용자.",
+   "dup_of": null,
+   "dday": 6
+  },
+  {
+   "id": "R850",
+   "title": "강동경희대학교병원 〈FOR YOU+〉 겨울호 독자 후기 이벤트",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "",
+   "deadline": "2027-01-31",
+   "prize": "교보문고 기프트카드 2만원권 3명 추첨",
+   "ev_score": 40,
+   "auth_type": "",
+   "status": "후보",
+   "url": "https://form.naver.com/response/9UKdjnOpvcP",
+   "note": "무로그인 네이버폼 14문항. 웹진 겨울호(vol.165) 독자 후기 별도 폼.",
+   "dup_of": "E231",
+   "dday": 37
   }
  ]
 }
