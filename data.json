@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:40:10+09:00",
+ "generated_at": "2026-12-26T20:12:37+09:00",
  "today": "2026-12-26",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 282,
-  "submitted": 267,
+  "total_entries": 285,
+  "submitted": 270,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 8,
-  "announce_soon": 32,
+  "announce_soon": 33,
   "total_targets": 300,
-  "open_targets": 4,
+  "open_targets": 0,
   "dup_targets": 1,
-  "targets_due_3d": 1,
-  "submitted_targets": 171,
+  "targets_due_3d": 0,
+  "submitted_targets": 174,
   "excluded_targets": 42
  },
  "entries": [
@@ -4253,6 +4253,51 @@
    "summary": "",
    "updated_at": "",
    "dday": 2
+  },
+  {
+   "id": "E284",
+   "title": "「1조 원을 찾아라!」 BJFEZ 숨은 보물 팝업 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-27",
+   "announce_date": "2026-12-28",
+   "prize": "BBQ 황금올리브치킨+콜라 1.25L 40명",
+   "url": "https://form.naver.com/response/DN257uGfFgF",
+   "summary": "",
+   "updated_at": "",
+   "dday": 1
+  },
+  {
+   "id": "E285",
+   "title": "한국지역정보개발원(KLID) 초성퀴즈 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2027-01-03",
+   "announce_date": "",
+   "prize": "도미노피자 기프티콘 6명 추첨",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform",
+   "summary": "",
+   "updated_at": "",
+   "dday": 8
+  },
+  {
+   "id": "E286",
+   "title": "[AI 캠퍼스 이벤트] 프로그래머스와 역량(羊) 키우기",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2027-01-10",
+   "announce_date": "",
+   "prize": "배달의민족 5만원 3명 · 투썸 아메리카노 10명 · 포트폴리오 가이드 전원",
+   "url": "https://forms.gle/V5ioHKCP2ZjtudUG6",
+   "summary": "",
+   "updated_at": "",
+   "dday": 15
   }
  ],
  "targets": [
@@ -8938,9 +8983,9 @@
    "prize": "BBQ 치킨 40명 추첨",
    "ev_score": 45,
    "auth_type": "",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://form.naver.com/response/DN257uGfFgF",
-   "note": "12/26 18:30 체크에서 네이버폼 직통 URL 확보(무로그인 여부 응모 시 확인 필요)",
+   "note": "제출완료(2026-12-26 19:56) · 노션 E273/R938 · 발표 12/28",
    "dup_of": null,
    "dday": 1
   },
@@ -9018,9 +9063,9 @@
    "prize": "",
    "ev_score": 68,
    "auth_type": "무로그인(구글폼)",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform",
-   "note": "무로그인 구글폼 열람 검증(12/26 18:30) · 정답 '에이전틱 워크플로'",
+   "note": "제출완료(2026-12-26 19:58) · 노션 E274/R1020",
    "dup_of": null,
    "dday": 8
   },
@@ -9034,9 +9079,9 @@
    "prize": "",
    "ev_score": 72,
    "auth_type": "무로그인(구글폼)",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://forms.gle/V5ioHKCP2ZjtudUG6",
-   "note": "무로그인 1분 구글폼(공식 글 community.programmers.co.kr/post/14356 확인 · 자격증 100매는 조기마감)",
+   "note": "제출완료(2026-12-26 19:59) · 노션 E275/R1021",
    "dup_of": null,
    "dday": 15
   },
@@ -9050,9 +9095,9 @@
    "prize": "",
    "ev_score": 74,
    "auth_type": "무로그인(네이버폼 안내·응모 시 확인)",
-   "status": "후보",
+   "status": "보류",
    "url": "https://form.naver.com/response/FJ79E5yC8NY",
-   "note": "구독 채널 없어도 참여 가능 · 무로그인 네이버폼(crawler 500 응답, 응모 시 확인)",
+   "note": "보류(비이용자 사실응답 불가) · Q4 없음·Q6 거의 접하지 않음 선택해도 Q8 전반 만족도 필수(해당없음 없음) · 노션 R813",
    "dup_of": null,
    "dday": 12
   }
