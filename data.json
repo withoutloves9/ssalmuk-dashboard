@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:22:36+09:00",
+ "generated_at": "2026-12-26T09:40:22+09:00",
  "today": "2026-12-26",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,7 +16,7 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 31,
-  "total_targets": 294,
+  "total_targets": 296,
   "open_targets": 1,
   "dup_targets": 1,
   "targets_due_3d": 1,
@@ -8944,6 +8944,38 @@
    "note": "12/26 새벽 3시 회차 미검증(공식 링크 미확보). 기존 E205 사진 속 공간 맞추기와 별개.",
    "dup_of": "E182",
    "dday": 5
+  },
+  {
+   "id": "R940",
+   "title": "2027 카운트다운부산 시민 사연 이벤트",
+   "cat": "event",
+   "cat_ko": "이벤트",
+   "host": "",
+   "deadline": "2026-12-27",
+   "prize": "대상(2명) 오사카 오션뷰 왕복권 2매+무대 사연 발표 · 감동상(2명) 쓰시마링크호 왕복권 2매 · 공감상(2명) 아쿠아펠리스 찜질방 4매",
+   "ev_score": 65,
+   "auth_type": "",
+   "status": "보류",
+   "url": "https://www.countdownbusan.co.kr",
+   "note": "[발굴: 키링] 12/26 09:30 동기화 추가. 무로그인 자체 폼이나 보안문자 및 대상 무대 사연 발표 조건으로 보류.",
+   "dup_of": null,
+   "dday": 1
+  },
+  {
+   "id": "R954",
+   "title": "2027년 제1차 레드버튼 보드게임 공모전",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "",
+   "deadline": "2027-02-28",
+   "prize": "1위 200만원 + 출시 계약",
+   "ev_score": 50,
+   "auth_type": "",
+   "status": "보류",
+   "url": "https://redbutton.co.kr/connect/event/4",
+   "note": "[발굴: 키링] 12/26 09:30 동기화 추가. 접수 2027-01-01~02-28, 참가비 무료·누구나. 게임 기획안·참가신청서 제작 필요로 보류.",
+   "dup_of": null,
+   "dday": 64
   }
  ]
 }
