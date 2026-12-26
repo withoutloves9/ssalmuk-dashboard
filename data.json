@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T03:13:19+09:00",
+ "generated_at": "2026-12-27T03:39:41+09:00",
  "today": "2026-12-27",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 287,
-  "submitted": 272,
+  "total_entries": 288,
+  "submitted": 273,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 8,
-  "announce_soon": 34,
-  "total_targets": 297,
-  "open_targets": 0,
+  "announce_soon": 35,
+  "total_targets": 303,
+  "open_targets": 1,
   "dup_targets": 1,
   "targets_due_3d": 0,
-  "submitted_targets": 176,
+  "submitted_targets": 177,
   "excluded_targets": 40
  },
  "entries": [
@@ -4328,6 +4328,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 4
+  },
+  {
+   "id": "E289",
+   "title": "행복을 잇는 장애인식개선 낱말퀴즈 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-27",
+   "announce_date": "2026-12-29",
+   "prize": "다이소 모바일 상품권 5,000원권 (정답자 선착순 200명 · 12/29 발송)",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdnoqc7TwcwXpf78XLDqXPotdSK96dKq-gMUcMcea4jn-yl4w/viewform",
+   "summary": "",
+   "updated_at": "",
+   "dday": 0
   }
  ],
  "targets": [
@@ -9082,6 +9097,102 @@
    "note": "제출완료(2026-12-27 03:05, E288 / 노션 E277)",
    "dup_of": null,
    "dday": 4
+  },
+  {
+   "id": "R1181",
+   "title": "행복을 잇는 장애인식개선 낱말퀴즈 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-27",
+   "prize": "",
+   "ev_score": 70,
+   "auth_type": "무로그인(구글폼)",
+   "status": "제출완료",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdnoqc7TwcwXpf78XLDqXPotdSK96dKq-gMUcMcea4jn-yl4w/viewform",
+   "note": "제출완료(2026-12-27 03:26, E289 / 노션 E278)",
+   "dup_of": null,
+   "dday": 0
+  },
+  {
+   "id": "R1182",
+   "title": "한국생명공학연구원(KRIBB) 2026 과학문화 강연 [DNA in BIO] 유튜브 생중계 사전참석자 모집",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-28",
+   "prize": "",
+   "ev_score": 40,
+   "auth_type": "유튜브닉네임·생중계",
+   "status": "보류",
+   "url": "https://form.naver.com/response/Kj0zCsQAc2g",
+   "note": "보류(유튜브 닉네임 필수 · 생중계 참석 전제)",
+   "dup_of": null,
+   "dday": 1
+  },
+  {
+   "id": "R1183",
+   "title": "강남언니 자기주도노화 그림 그리기 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2027-01-06",
+   "prize": "",
+   "ev_score": 60,
+   "auth_type": "무로그인(그림그리기)",
+   "status": "후보",
+   "url": "https://unni.app/2027campaign/",
+   "note": "무로그인 · 그림 그리기 참여 필요",
+   "dup_of": null,
+   "dday": 10
+  },
+  {
+   "id": "R1184",
+   "title": "농림식품기술기획평가원 이.기.팔 영상 속 정답을 찾아라!",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2027-01-04",
+   "prize": "",
+   "ev_score": 35,
+   "auth_type": "네이버 로그인",
+   "status": "보류",
+   "url": "",
+   "note": "보류(네이버 로그인 리다이렉트)",
+   "dup_of": null,
+   "dday": 8
+  },
+  {
+   "id": "R1185",
+   "title": "2026 오산시 유튜브 베스트 콘텐츠 어워드",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-27",
+   "prize": "",
+   "ev_score": 35,
+   "auth_type": "네이버 로그인",
+   "status": "보류",
+   "url": "",
+   "note": "보류(네이버 로그인 리다이렉트 · 오늘 12/27 마감)",
+   "dup_of": null,
+   "dday": 0
+  },
+  {
+   "id": "R1187",
+   "title": "당진시 충남형 탄소중립 포인트제 앱 탄소업슈 다운로드 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2027-01-07",
+   "prize": "",
+   "ev_score": 45,
+   "auth_type": "네이버 로그인·앱인증",
+   "status": "보류",
+   "url": "",
+   "note": "보류(네이버 로그인 리다이렉트 + 앱 다운로드 인증)",
+   "dup_of": null,
+   "dday": 11
   }
  ]
 }
