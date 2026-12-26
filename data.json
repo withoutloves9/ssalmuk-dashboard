@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:22:55+09:00",
+ "generated_at": "2026-12-26T21:39:53+09:00",
  "today": "2026-12-26",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,10 +16,10 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 33,
-  "total_targets": 300,
-  "open_targets": 0,
+  "total_targets": 302,
+  "open_targets": 2,
   "dup_targets": 1,
-  "targets_due_3d": 0,
+  "targets_due_3d": 1,
   "submitted_targets": 174,
   "excluded_targets": 43
  },
@@ -9100,6 +9100,38 @@
    "note": "제외(2026-12-26) · 비이용자 사실응답 불가(Q8 전반 만족도 필수, 해당없음 없음) · 노션 R813",
    "dup_of": null,
    "dday": 12
+  },
+  {
+   "id": "R1019",
+   "title": "킨도 꿈꾸는 소원트리 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-27",
+   "prize": "",
+   "ev_score": 70,
+   "auth_type": "확인필요(웹 소원 등록)",
+   "status": "후보",
+   "url": "https://www.kindohwish.co.kr/",
+   "note": "[부이] 발굴 · D-1(12/27 마감) · 웹 소원 작성 등록(인스타 공유 선택)",
+   "dup_of": null,
+   "dday": 1
+  },
+  {
+   "id": "R1022",
+   "title": "2026년 영화의전당 고객만족도조사(영화)",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-31",
+   "prize": "",
+   "ev_score": 55,
+   "auth_type": "무로그인(구글폼)",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMjzmL66Z3vO3APTSeDnKCiEl3rDqbVsMhW_eD1CnYf5o5SQ/viewform",
+   "note": "[키링] 발굴 · 무로그인 구글폼(3~5분), 부산 거주지 문항은 응답자 특성 문항",
+   "dup_of": null,
+   "dday": 5
   }
  ]
 }
