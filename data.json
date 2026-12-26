@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:09:46+09:00",
+ "generated_at": "2026-12-26T14:10:22+09:00",
  "today": "2026-12-26",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,7 +16,7 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 32,
-  "total_targets": 296,
+  "total_targets": 297,
   "open_targets": 1,
   "dup_targets": 1,
   "targets_due_3d": 1,
@@ -8991,6 +8991,22 @@
    "note": "[발굴: 키링] 12/26 09:30 동기화 추가. 접수 2027-01-01~02-28, 참가비 무료·누구나. 게임 기획안·참가신청서 제작 필요로 보류.",
    "dup_of": null,
    "dday": 64
+  },
+  {
+   "id": "R978",
+   "title": "Kstory.ai AI 동화책 만들기 공모전",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-31",
+   "prize": "베스트스토리상 10편 · HP 노트북 각 1대(제세공과금·배송비 주최사 전액 부담) + 실물 책 제작",
+   "ev_score": 75,
+   "auth_type": "",
+   "status": "보류",
+   "url": "https://kstory.ai/event/challenge",
+   "note": "1인 1작품, 종이책 제작 「예」·그림 비율 「1:1」 필수, SMS 수신 동의 필수. 계정 로그인·동화책 제작 필요로 보류 등록(배송정보 회신 ~2027-01-17).",
+   "dup_of": null,
+   "dday": 5
   }
  ]
 }
