@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:10:30+09:00",
+ "generated_at": "2026-12-26T12:39:43+09:00",
  "today": "2026-12-26",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 281,
-  "submitted": 266,
+  "total_entries": 282,
+  "submitted": 267,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 8,
-  "announce_soon": 31,
+  "announce_soon": 32,
   "total_targets": 296,
-  "open_targets": 2,
+  "open_targets": 1,
   "dup_targets": 1,
-  "targets_due_3d": 2,
-  "submitted_targets": 170,
+  "targets_due_3d": 1,
+  "submitted_targets": 171,
   "excluded_targets": 42
  },
  "entries": [
@@ -4238,6 +4238,21 @@
    "summary": "",
    "updated_at": "",
    "dday": null
+  },
+  {
+   "id": "E283",
+   "title": "2026 경기문화재단 고객소통채널 이용자 만족도 조사",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-28",
+   "announce_date": "2026-12-31",
+   "prize": "GS25 모바일 상품권 2,000원권 300명",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZEkNvsSC-AUp7UPAo_0B0KoZo0xmlur5A40WGzwvPJ0XlSg/viewform",
+   "summary": "",
+   "updated_at": "",
+   "dday": 2
   }
  ],
  "targets": [
@@ -8075,9 +8090,9 @@
    "prize": "GS25 모바일 상품권 2,000원권 300명",
    "ev_score": 55,
    "auth_type": "무인증(구글폼, 채널 이용 경험 문항 확인 필요)",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZEkNvsSC-AUp7UPAo_0B0KoZo0xmlur5A40WGzwvPJ0XlSg/viewform",
-   "note": "무로그인 구글폼 직통 URL 확보(2026-12-26) — 발표 2026-12-31",
+   "note": "제출완료(E283 / 노션 E272) · 발표 2026-12-31",
    "dup_of": null,
    "dday": 2
   },
