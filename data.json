@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:52:43+09:00",
+ "generated_at": "2026-12-27T21:29:03+09:00",
  "today": "2026-12-27",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,8 +9,8 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 290,
-  "submitted": 275,
+  "total_entries": 291,
+  "submitted": 276,
   "prep": 0,
   "hold": 6,
   "won": 0,
@@ -20,7 +20,7 @@
   "open_targets": 1,
   "dup_targets": 1,
   "targets_due_3d": 0,
-  "submitted_targets": 179,
+  "submitted_targets": 180,
   "excluded_targets": 43
  },
  "entries": [
@@ -4373,6 +4373,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 3
+  },
+  {
+   "id": "E292",
+   "title": "한중일3국협력사무국(TCS) 한중일 사진 공모전 (AI 생성 이미지 부문)",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2027-01-04",
+   "announce_date": "2027-01-22",
+   "prize": "AI-Generated Prize USD 80 × 3명 · Lucky Draw USD 15 상당 온라인 기프트카드 × 20명",
+   "url": "http://www.tcs-asia.org/ko/board/upcoming_view.php?idx=165&pNo=1&language=1",
+   "summary": "",
+   "updated_at": "",
+   "dday": 8
   }
  ],
  "targets": [
@@ -9346,9 +9361,9 @@
    "prize": "",
    "ev_score": 74,
    "auth_type": "이메일+MS Forms",
-   "status": "보류",
+   "status": "제출완료",
    "url": "http://www.tcs-asia.org/ko/board/upcoming_view.php?idx=165&pNo=1&language=1",
-   "note": "보류(발송 승인 대기 · 노션 R1275) · AI 이미지 3점·DOCX 드래프트(r85[연락처]118021) 준비 완료 · 마감 2027-01-04 23:59",
+   "note": "제출완료(2026-12-27 21:27) · 노션 R1275 / E292 · 이메일 발송(21:23)+MS Forms 제출 · AI 생성 이미지 3점 「세 나라의 아침상 — 일상 속 한중일」 · 발표 2027-01-22",
    "dup_of": null,
    "dday": 8
   }
