@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:28:07+09:00",
+ "generated_at": "2026-12-27T20:52:43+09:00",
  "today": "2026-12-27",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -17,7 +17,7 @@
   "lost": 8,
   "announce_soon": 36,
   "total_targets": 311,
-  "open_targets": 2,
+  "open_targets": 1,
   "dup_targets": 1,
   "targets_due_3d": 0,
   "submitted_targets": 179,
@@ -9346,9 +9346,9 @@
    "prize": "",
    "ev_score": 74,
    "auth_type": "이메일+MS Forms",
-   "status": "후보",
+   "status": "보류",
    "url": "http://www.tcs-asia.org/ko/board/upcoming_view.php?idx=165&pNo=1&language=1",
-   "note": "AI 생성 이미지 부문 공식 운영. 3국 통합 1장 또는 국가별 3장 이상, 이메일([이메일]) 발송 후 MS Forms 등록. 프롬프트·제작 기록 및 [AI-Generated] 표기 필요.",
+   "note": "보류(발송 승인 대기 · 노션 R1275) · AI 이미지 3점·DOCX 드래프트(r85[연락처]118021) 준비 완료 · 마감 2027-01-04 23:59",
    "dup_of": null,
    "dday": 8
   }
