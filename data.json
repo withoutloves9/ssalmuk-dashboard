@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T03:39:41+09:00",
+ "generated_at": "2026-12-27T09:34:04+09:00",
  "today": "2026-12-27",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,9 +16,9 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 35,
-  "total_targets": 303,
+  "total_targets": 304,
   "open_targets": 1,
-  "dup_targets": 1,
+  "dup_targets": 2,
   "targets_due_3d": 0,
   "submitted_targets": 177,
   "excluded_targets": 40
@@ -9193,6 +9193,22 @@
    "note": "보류(네이버 로그인 리다이렉트 + 앱 다운로드 인증)",
    "dup_of": null,
    "dday": 11
+  },
+  {
+   "id": "R1190",
+   "title": "2026년 영화의전당 고객만족도조사(공연)",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "",
+   "deadline": "2026-12-31",
+   "prize": "",
+   "ev_score": 50,
+   "auth_type": "무로그인(구글폼)",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgcLGkQFIB6QqM_PeHbMbJ-g0GcEgwdug7zZ8LlI04kPlBEg/viewform",
+   "note": "[키링] 무로그인 구글폼 열림 확인 · 발표 2027년 1~2월 중 개별 연락 (영화편 R1022와 별도 폼)",
+   "dup_of": "E288",
+   "dday": 4
   }
  ]
 }
