@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:05:16+09:00",
+ "generated_at": "2026-12-27T18:34:07+09:00",
  "today": "2026-12-27",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,10 +16,10 @@
   "won": 0,
   "lost": 8,
   "announce_soon": 35,
-  "total_targets": 309,
-  "open_targets": 1,
+  "total_targets": 311,
+  "open_targets": 3,
   "dup_targets": 1,
-  "targets_due_3d": 0,
+  "targets_due_3d": 1,
   "submitted_targets": 178,
   "excluded_targets": 43
  },
@@ -9304,6 +9304,38 @@
    "note": "AI 도구 사용 가능하나 SNS 전체공개 업로드(필수 해시태그 6개)+이메일 접수 및 수상 시 편집 가능 원본(AI/PSD) 제출 필수.",
    "dup_of": null,
    "dday": 26
+  },
+  {
+   "id": "R1254",
+   "title": "국민통합위원회 웹진 《마음을 잇다》 12월호 발행 기념 퀴즈 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-30",
+   "prize": "",
+   "ev_score": 82,
+   "auth_type": "무로그인(구글폼)",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
+   "note": "구글폼 직접 확인 완료(로그인·SNS 인증 항목 없음). 퀴즈 정답: ④ 대한민국 국민통합 런. 당첨 발표 12/31 위원회 SNS 공지.",
+   "dup_of": null,
+   "dday": 3
+  },
+  {
+   "id": "R1255",
+   "title": "한중일3국협력사무국(TCS) 한중일 사진 공모전 (AI 생성 이미지 부문)",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2027-01-04",
+   "prize": "",
+   "ev_score": 74,
+   "auth_type": "이메일+MS Forms",
+   "status": "후보",
+   "url": "http://www.tcs-asia.org/ko/board/upcoming_view.php?idx=165&pNo=1&language=1",
+   "note": "AI 생성 이미지 부문 공식 운영. 3국 통합 1장 또는 국가별 3장 이상, 이메일([이메일]) 발송 후 MS Forms 등록. 프롬프트·제작 기록 및 [AI-Generated] 표기 필요.",
+   "dup_of": null,
+   "dday": 8
   }
  ]
 }
