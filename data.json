@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:34:07+09:00",
+ "generated_at": "2026-12-27T20:28:07+09:00",
  "today": "2026-12-27",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 289,
-  "submitted": 274,
+  "total_entries": 290,
+  "submitted": 275,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 8,
-  "announce_soon": 35,
+  "announce_soon": 36,
   "total_targets": 311,
-  "open_targets": 3,
+  "open_targets": 2,
   "dup_targets": 1,
-  "targets_due_3d": 1,
-  "submitted_targets": 178,
+  "targets_due_3d": 0,
+  "submitted_targets": 179,
   "excluded_targets": 43
  },
  "entries": [
@@ -4358,6 +4358,21 @@
    "summary": "",
    "updated_at": "",
    "dday": 4
+  },
+  {
+   "id": "E291",
+   "title": "국민통합위원회 웹진 《마음을 잇다》 12월호 발행 기념 퀴즈 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-30",
+   "announce_date": "2026-12-31",
+   "prize": "네이버 포인트 1만 원 교환권 (50명) · 편의점 모바일 5,000원권 (100명)",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
+   "summary": "",
+   "updated_at": "",
+   "dday": 3
   }
  ],
  "targets": [
@@ -9315,9 +9330,9 @@
    "prize": "",
    "ev_score": 82,
    "auth_type": "무로그인(구글폼)",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
-   "note": "구글폼 직접 확인 완료(로그인·SNS 인증 항목 없음). 퀴즈 정답: ④ 대한민국 국민통합 런. 당첨 발표 12/31 위원회 SNS 공지.",
+   "note": "제출완료(2026-12-27 19:47) · 노션 E280/R942 · 정답 ④ 대한민국 국민통합 런 · 12/31 발표",
    "dup_of": null,
    "dday": 3
   },
