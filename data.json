@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:42:37+09:00",
+ "generated_at": "2026-12-28T13:13:19+09:00",
  "today": "2026-12-28",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -10,11 +10,11 @@
  },
  "summary": {
   "total_entries": 294,
-  "submitted": 279,
+  "submitted": 278,
   "prep": 0,
   "hold": 6,
   "won": 0,
-  "lost": 8,
+  "lost": 9,
   "announce_soon": 37,
   "total_targets": 302,
   "open_targets": 3,
@@ -2925,13 +2925,13 @@
    "cat": "quiz",
    "cat_ko": "퀴즈",
    "host": "제주관광공사",
-   "status": "제출완료",
+   "status": "탈락",
    "deadline": "2026-12-27",
    "announce_date": "2026-12-28",
    "prize": "네이버페이 포인트 1만원 (50명)",
    "url": "https://form.naver.com/response/6HNYBNx9kx1",
    "summary": "2026-12-19 제이 측 대리 무로그인 퀴즈 제출완료. 제주 관광 데이터 한 판! 퀴즈. 마감 12/27.",
-   "updated_at": "2026-12-19T14:32:13+09:00",
+   "updated_at": "2026-12-28T13:14:00+09:00",
    "dday": -1
   },
   {
