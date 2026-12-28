@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:57:34+09:00",
+ "generated_at": "2026-12-28T21:42:21+09:00",
  "today": "2026-12-28",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,8 +16,8 @@
   "won": 0,
   "lost": 9,
   "announce_soon": 37,
-  "total_targets": 306,
-  "open_targets": 3,
+  "total_targets": 309,
+  "open_targets": 6,
   "dup_targets": 1,
   "targets_due_3d": 0,
   "submitted_targets": 184,
@@ -9346,6 +9346,54 @@
    "note": "보류: 비이용자 사실 응답 불가 (1-1 접한 경로 필수·접한 적 없음 없음, 12개 기사x2문항 무분기 1-10점 척도)",
    "dup_of": null,
    "dday": 3
+  },
+  {
+   "id": "R1516",
+   "title": "국세청 성실납세 홍보 슬로건·카피라이팅·포스터 공모전",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "",
+   "deadline": "2027-01-12",
+   "prize": "",
+   "ev_score": 0,
+   "auth_type": "확인필요",
+   "status": "후보",
+   "url": "https://fruitsbasket.kr/contest/contest/nts-tax-slogan-naming-contest",
+   "note": "[발굴: 부이] 네이밍·문학(슬로건 25자 이내) · 개인(1인 2점 이내) · 국세청 누리집 접수 게시판(로그인·AI 허용 여부 원문 확인 필요)",
+   "dup_of": null,
+   "dday": 15
+  },
+  {
+   "id": "R1517",
+   "title": "국민건강보험공단 건강생활 캐릭터·브랜드 이모티콘 공모전",
+   "cat": "contest",
+   "cat_ko": "공모전",
+   "host": "",
+   "deadline": "2027-01-14",
+   "prize": "",
+   "ev_score": 0,
+   "auth_type": "확인필요",
+   "status": "후보",
+   "url": "https://fruitsbasket.kr/contest/contest/nhis-health-character-emoticon",
+   "note": "[발굴: 부이] 디자인·웹툰(카카오톡 이모티콘 시안) · 개인 또는 2인 팀 · 이메일 및 온라인 폼 제출(로그인·AI 허용 여부 원문 확인 필요)",
+   "dup_of": null,
+   "dday": 17
+  },
+  {
+   "id": "R1565",
+   "title": "[망고랩] 연말정산 설문 네이버페이 이벤트 — 당신의 연말정산, 안녕하신가요?",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2027-01-01",
+   "prize": "",
+   "ev_score": 25,
+   "auth_type": "무로그인",
+   "status": "후보",
+   "url": "https://eventmoa.net/event/25355",
+   "note": "[발굴: 키링] 구글폼 설문(약 5분) · 무로그인 열림 확인 · 전국 누구나",
+   "dup_of": null,
+   "dday": 4
   }
  ]
 }
