@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:27:19+09:00",
+ "generated_at": "2026-12-28T18:57:34+09:00",
  "today": "2026-12-28",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 294,
-  "submitted": 278,
+  "total_entries": 295,
+  "submitted": 279,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 9,
   "announce_soon": 37,
-  "total_targets": 304,
+  "total_targets": 306,
   "open_targets": 3,
   "dup_targets": 1,
   "targets_due_3d": 0,
-  "submitted_targets": 183,
+  "submitted_targets": 184,
   "excluded_targets": 35
  },
  "entries": [
@@ -4433,6 +4433,21 @@
    "summary": "",
    "updated_at": "2026-12-28T03:31:00+09:00",
    "dday": 8
+  },
+  {
+   "id": "E296",
+   "title": "정식품 웹진 《건강한 사람들의 건강한 이야기》 2026 4분기 낱말 퀴즈 (EVENT 2)",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-31",
+   "announce_date": "",
+   "prize": "1등 신세계 모바일 상품권 5만원(1명) · 2등 넬보스코 쿠키 3종(2명) · 3등 GS25 5천원(5명)",
+   "url": "https://www.vegemil.co.kr/webzine/Q4_2026/event/2",
+   "summary": "",
+   "updated_at": "",
+   "dday": 3
   }
  ],
  "targets": [
@@ -9299,6 +9314,38 @@
    "note": "보류: 부천시민·부천시 생활권자 한정 (필수 문항 A5에 해당 없음 선택지 없어 타지역 참여 불가)",
    "dup_of": null,
    "dday": 25
+  },
+  {
+   "id": "R1518",
+   "title": "정식품 웹진 《건강한 사람들의 건강한 이야기》 2026 4분기 낱말 퀴즈 (EVENT 2)",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-31",
+   "prize": "",
+   "ev_score": 60,
+   "auth_type": "무로그인",
+   "status": "제출완료",
+   "url": "https://www.vegemil.co.kr/webzine/Q4_2026/event/2",
+   "note": "제출완료 (로컬 E296 / 노션 E285, 2026-12-28 18:48 KST 비전 대리 응모)",
+   "dup_of": null,
+   "dday": 3
+  },
+  {
+   "id": "R1519",
+   "title": "한국콘텐츠진흥원(KOCCA) 「글로벌 게임산업 트렌드 Vol.79 만족도 조사」",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "deadline": "2026-12-31",
+   "prize": "",
+   "ev_score": 30,
+   "auth_type": "무로그인",
+   "status": "보류",
+   "url": "https://www.kocca.kr/global/2026_9+10/survey.html",
+   "note": "보류: 비이용자 사실 응답 불가 (1-1 접한 경로 필수·접한 적 없음 없음, 12개 기사x2문항 무분기 1-10점 척도)",
+   "dup_of": null,
+   "dday": 3
   }
  ]
 }
