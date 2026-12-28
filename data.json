@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:42:21+09:00",
+ "generated_at": "2026-12-28T22:19:42+09:00",
  "today": "2026-12-28",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -17,11 +17,11 @@
   "lost": 9,
   "announce_soon": 37,
   "total_targets": 309,
-  "open_targets": 6,
+  "open_targets": 3,
   "dup_targets": 1,
   "targets_due_3d": 0,
   "submitted_targets": 184,
-  "excluded_targets": 35
+  "excluded_targets": 37
  },
  "entries": [
   {
@@ -9357,9 +9357,9 @@
    "prize": "",
    "ev_score": 0,
    "auth_type": "확인필요",
-   "status": "후보",
+   "status": "제외",
    "url": "https://fruitsbasket.kr/contest/contest/nts-tax-slogan-naming-contest",
-   "note": "[발굴: 부이] 네이밍·문학(슬로건 25자 이내) · 개인(1인 2점 이내) · 국세청 누리집 접수 게시판(로그인·AI 허용 여부 원문 확인 필요)",
+   "note": "제외(2026-12-28): 공식 공고 미확인 (fruitsbasket.kr 단독 게시, nts.go.kr 통합검색 0건·2026 공지 없음)",
    "dup_of": null,
    "dday": 15
   },
@@ -9373,9 +9373,9 @@
    "prize": "",
    "ev_score": 0,
    "auth_type": "확인필요",
-   "status": "후보",
+   "status": "제외",
    "url": "https://fruitsbasket.kr/contest/contest/nhis-health-character-emoticon",
-   "note": "[발굴: 부이] 디자인·웹툰(카카오톡 이모티콘 시안) · 개인 또는 2인 팀 · 이메일 및 온라인 폼 제출(로그인·AI 허용 여부 원문 확인 필요)",
+   "note": "제외(2026-12-28): 공식 공고 미확인 (fruitsbasket.kr 단독 게시, nhis.or.kr 공지사항 이모티콘 0건)",
    "dup_of": null,
    "dday": 17
   },
@@ -9389,9 +9389,9 @@
    "prize": "",
    "ev_score": 25,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "보류",
    "url": "https://eventmoa.net/event/25355",
-   "note": "[발굴: 키링] 구글폼 설문(약 5분) · 무로그인 열림 확인 · 전국 누구나",
+   "note": "보류(2026-12-28): 본인 연말정산 사실 응답(Q1·Q9·Q10·D4) 및 인스타 ID([계정]) 필수 · 발표일 불일치(블로그 1/8 vs 폼 1/7)",
    "dup_of": null,
    "dday": 4
   }
