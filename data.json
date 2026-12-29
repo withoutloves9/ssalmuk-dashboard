@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:38:35+09:00",
+ "generated_at": "2026-12-29T20:40:38+09:00",
  "today": "2026-12-29",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 301,
-  "submitted": 283,
+  "total_entries": 302,
+  "submitted": 284,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 11,
   "announce_soon": 32,
   "total_targets": 305,
-  "open_targets": 8,
+  "open_targets": 5,
   "dup_targets": 0,
   "targets_due_3d": 1,
-  "submitted_targets": 186,
+  "submitted_targets": 187,
   "excluded_targets": 31
  },
  "entries": [
@@ -4538,6 +4538,21 @@
    "summary": "무로그인 구글폼 제출완료 (SQ1 연구조사 자료 열람 경험 '② 없다' → 16/16 제출 페이지로 분기, 성명·연락처 입력·개인정보 동의, browser/jeju-survey-submitted-2026-12-29-2026-12-29-203653.png)",
    "updated_at": "",
    "dday": 2
+  },
+  {
+   "id": "E303",
+   "title": "2026 한국벤처투자(KVIC) 만족도 조사 참여 이벤트 (네이버페이 3천원)",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2027-01-10",
+   "announce_date": "2027-01-12",
+   "prize": "네이버페이 포인트 3천원 기프티콘 (30명 추첨)",
+   "url": "https://eventmoa.net/event/26040",
+   "summary": "무로그인 구글폼 10문항 제출완료 (30대·일반기업 직장인 응답, SNS 아이디 기입·개인정보 동의, '응답이 기록되었습니다' 확인, browser/r1935-submitted-2026-12-29.png)",
+   "updated_at": "",
+   "dday": 12
   }
  ],
  "targets": [
@@ -9111,9 +9126,9 @@
    "prize": "",
    "ev_score": 50,
    "auth_type": "없음",
-   "status": "후보",
+   "status": "보류",
    "url": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112370",
-   "note": "온라인 접수 폼 (이메일·우편 병행 가능) — AI 규정·세부 요강 확인 필요",
+   "note": "보류: AI는 교정·번역·자료조사 등 보조만 허용(창작 주도 엄금·'인공지능 활용도 확인서' 필수) + 본인 창작 원고 필수(동화 장편 300매/단편 80~100매 3편, 청소년소설 500매/단편 100~120매 5편) + 출력 원고 우편 필수 — 본인 창작 원고 없음",
    "dup_of": null,
    "dday": 33
   },
@@ -9127,9 +9142,9 @@
    "prize": "",
    "ev_score": 30,
    "auth_type": "무로그인 신청 폼",
-   "status": "후보",
+   "status": "보류",
    "url": "https://iapqb.org/challenge/?src=contestkorea",
-   "note": "[발굴: 키링] 온라인 신청 폼 후 객관식 15문항 20분(AI 도구 허용) · 상금 대신 상장·응시료 면제",
+   "note": "보류(참가 신청 완료 2026-12-29): 응시 개시 2027-01-04 10:00, 객관식 15문항 20분 — 규정상 '답은 참가자가 직접 골라 제출', AI 에이전트 대신 응시 시 순위 제외라 본인 응시 필요",
    "dup_of": null,
    "dday": 33
   },
@@ -9335,9 +9350,9 @@
    "prize": "네이버페이포인트 3천원 기프티콘",
    "ev_score": 0,
    "auth_type": "",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://eventmoa.net/event/26040",
-   "note": "[키링] 구글폼 설문 10문항 응답 제출 | [키링] 후보(2026-12-29 — 이벤트모아, 공식 블로그([blog.naver.com/k-vic/224534910287)에서](http://blog.naver.com/k-vic/224534910287)에서) 구글폼([forms.gle/G9fYEqmTUW6Uc2sf8](http://forms.gle/G9fYEqmTUW6Uc2sf8)) 확인 — 무로그인 응답 가능(로그인 요구 없음), 설문 10문항 약 3~5분,…",
+   "note": "제출완료 (2026-12-29 20:40 KST, 로컬 E303 — 무로그인 구글폼 10문항, 네이버페이 3천원 30명)",
    "dup_of": null,
    "dday": 12
   },
