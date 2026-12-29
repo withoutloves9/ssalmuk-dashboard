@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:45:30+09:00",
+ "generated_at": "2026-12-29T20:46:53+09:00",
  "today": "2026-12-29",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 302,
-  "submitted": 284,
+  "total_entries": 303,
+  "submitted": 285,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 11,
   "announce_soon": 32,
   "total_targets": 237,
-  "open_targets": 5,
+  "open_targets": 2,
   "dup_targets": 0,
   "targets_due_3d": 1,
-  "submitted_targets": 187,
+  "submitted_targets": 188,
   "excluded_targets": 31
  },
  "entries": [
@@ -4553,6 +4553,21 @@
    "summary": "무로그인 구글폼 10문항 제출완료 (30대·일반기업 직장인 응답, SNS 아이디 기입·개인정보 동의, '응답이 기록되었습니다' 확인, browser/r1935-submitted-2026-12-29.png)",
    "updated_at": "",
    "dday": 12
+  },
+  {
+   "id": "E304",
+   "title": "강남언니 자기주도노화 그림 그리기 이벤트",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2027-01-06",
+   "announce_date": "2027-01-08",
+   "prize": "303명(에어팟 맥스2 등)",
+   "url": "https://unni.app/2027campaign/",
+   "summary": "제이 님 비서(비전) 대리 응모 완료 (무로그인 5문항 그림 생성 → 통일 명의 응모, 공유 선택, 노션 E288, work/archive/proofs/2026-12-29/1-03-R1183-응모완료.png)",
+   "updated_at": "",
+   "dday": 8
   }
  ],
  "targets": [
@@ -7926,9 +7941,9 @@
    "prize": "",
    "ev_score": 60,
    "auth_type": "무로그인(그림그리기)",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://unni.app/2027campaign/",
-   "note": "무로그인 · 그림 그리기 참여 필요",
+   "note": "제출완료(2026-12-29 20:37, 비전 대리 응모 · 로컬 E304 / 노션 E288 · 발표 2027-01-08)",
    "dup_of": null,
    "dday": 8
   },
@@ -8310,9 +8325,9 @@
    "prize": "총 상금 $1,000",
    "ev_score": 0,
    "auth_type": "",
-   "status": "후보",
+   "status": "보류",
    "url": "https://luma.com/coin-h9qs",
-   "note": "[부이] 온라인 해커톤, Web3 앱 개발(주제 Mandate on Moi), 제출 마감 2027-01-27 | 등록 마감 2027-01-12, 제출 마감 2027-01-27 (EST 기준). 참가비 [확인 불가]. 참가 신청: loops.house/moi-devx-hackathon.",
+   "note": "보류(2026-12-29 비전 확인: loops.house 로그인/가입 게이트 + MAL SDK Web3 앱 개발 산출물 필요)",
    "dup_of": null,
    "dday": 14
   },
@@ -8322,15 +8337,15 @@
    "cat": "",
    "cat_ko": "",
    "host": "",
-   "deadline": "2027-01-16",
+   "deadline": "2027-01-17",
    "prize": "상금 3,000달러 이상",
    "ev_score": 0,
    "auth_type": "",
-   "status": "후보",
+   "status": "신청완료",
    "url": "https://hackon.kr/hackathons/frontier-security-hackathon-2027",
-   "note": "[부이] 온라인 주말 해커톤(1/16 02:00~1/17 20:00 KST), 1~4인, 만 18세 이상 | 마감 시각 2027-01-16 02:00 (KST). 참가비 공고에 안 적힘([확인 불가]). 발굴 출처: 해커온 공고(2026-12-28 확인).",
+   "note": "신청완료(2026-12-29 20:41, 비전 Luma 등록·이메일 인증 · 킥오프 1/16 02:00 / 제출 마감 1/17 20:00 KST · 본행사 참여 여부 본인 결정)",
    "dup_of": null,
-   "dday": 18
+   "dday": 19
   },
   {
    "id": "R1849",
