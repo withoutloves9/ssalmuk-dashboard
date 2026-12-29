@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:07:52+09:00",
+ "generated_at": "2026-12-29T20:38:35+09:00",
  "today": "2026-12-29",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,17 +9,17 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 299,
-  "submitted": 281,
+  "total_entries": 301,
+  "submitted": 283,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 11,
-  "announce_soon": 30,
+  "announce_soon": 32,
   "total_targets": 305,
-  "open_targets": 9,
+  "open_targets": 8,
   "dup_targets": 0,
-  "targets_due_3d": 2,
+  "targets_due_3d": 1,
   "submitted_targets": 186,
   "excluded_targets": 31
  },
@@ -4508,6 +4508,36 @@
    "summary": "무로그인 웹 이벤트 폼 제출완료 (정답: 겨울방학 2 · 스웨터 5 · 새해 2, 알림창 완료 확인, browser/kyowon-submitted-2026-12-29-111102.png)",
    "updated_at": "",
    "dday": 12
+  },
+  {
+   "id": "E301",
+   "title": "씨울프 '1분이면 끝!, 씨울프에게 바란다!'",
+   "cat": "",
+   "cat_ko": "",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-29",
+   "announce_date": "2026-12-30",
+   "prize": "편의점 상품권 3,000원권 30명 + 베스트 의견 2명 팽창식 구명조끼(HS-CP03)",
+   "url": "https://form.naver.com/response/4uyajkjGD3r",
+   "summary": "무로그인 네이버폼 제출완료 (3문항 의견+연락처+개인정보 동의, '답변이 제출되었습니다' 확인, browser/seawolf-submitted-2026-12-29-2026-12-29-203434.png)",
+   "updated_at": "",
+   "dday": 0
+  },
+  {
+   "id": "E302",
+   "title": "제주관광공사 연구조사 보고서에 대한 만족도 조사",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "",
+   "status": "제출완료",
+   "deadline": "2026-12-31",
+   "announce_date": "2027-01-05",
+   "prize": "네이버페이 포인트 1만 원 × 300명",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHKSbxKjcdCf2s5UIxBi5b5FTiA30epXVzxa7X8l-MZTXGSg/viewform",
+   "summary": "무로그인 구글폼 제출완료 (SQ1 연구조사 자료 열람 경험 '② 없다' → 16/16 제출 페이지로 분기, 성명·연락처 입력·개인정보 동의, browser/jeju-survey-submitted-2026-12-29-2026-12-29-203653.png)",
+   "updated_at": "",
+   "dday": 2
   }
  ],
  "targets": [
@@ -9321,9 +9351,9 @@
    "prize": "커피 기프티콘 90명 (1만원권)",
    "ev_score": 0,
    "auth_type": "",
-   "status": "후보",
+   "status": "보류",
    "url": "https://forms.gle/tWuzgqSK6dkF9bLo8",
-   "note": "[큐] 온라인 설문 응답(Google Form) | 홈페이지 이용자 대상·전국 제한 문구 없음. 추첨 90명 커피 기프티콘. 당첨자 발표 2026-12-31. 공식 안내: [instagram.com/p/Dg_3SVlNKlt/](http://instagram.com/p/Dg_3SVlNKlt/)",
+   "note": "보류: 보육교직원 한정(직군 선택지에 보호자·해당없음 없음) · 13문항 이용만족도 필수(분기 없음) · 불성실 응답 제외",
    "dup_of": null,
    "dday": 1
   },
