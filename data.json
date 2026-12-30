@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:45:02+09:00",
+ "generated_at": "2026-12-30T21:32:29+09:00",
  "today": "2026-12-30",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,8 +16,8 @@
   "won": 0,
   "lost": 11,
   "announce_soon": 27,
-  "total_targets": 263,
-  "open_targets": 17,
+  "total_targets": 266,
+  "open_targets": 20,
   "dup_targets": 1,
   "targets_due_3d": 3,
   "submitted_targets": 195,
@@ -8883,6 +8883,54 @@
    "note": "[큐] KEIT 테크 포커스 독자 퀴즈(직장인 선택지 없음 주의) · ~2026-12-31.",
    "dup_of": null,
    "dday": 1
+  },
+  {
+   "id": "R2369",
+   "title": "시민의회 활성화 프로젝트 공모전 — 총상금 210만원 (1위 100만원)",
+   "cat": "기획/아이디어",
+   "cat_ko": "",
+   "host": "시민의회전국포럼",
+   "deadline": "2027-01-31",
+   "prize": "총 210만원 (1위 100만·2위 50만·3위 30만·4위 20만·5위 10만, 예선 도서 2권·결선 교통비)",
+   "ev_score": 74,
+   "auth_type": "무로그인",
+   "status": "후보",
+   "url": "https://caforum.kr/boards/notice",
+   "note": "[큐] 시민의회 활성화 프로젝트(총 210만원, 1위 100만원, 이메일 접수) · ~2027-01-31.",
+   "dup_of": null,
+   "dday": 32
+  },
+  {
+   "id": "R2371",
+   "title": "[토마토들] 자소서 꾸미기 공모전 — 총상금 20만원 + 입사키트",
+   "cat": "공모전(디자인)",
+   "cat_ko": "",
+   "host": "토마토들",
+   "deadline": "2027-01-24",
+   "prize": "총 20만원 + 토마토들 입사키트 (대체불가상 1명 10만·개성특채상 2명 각 3만·인기상 1명·확산상 2명)",
+   "ev_score": 66,
+   "auth_type": "무로그인",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBfX4kcd0CIxPXmD8X9Nkrj2O2aTToY3_J6gHEfLR8Md75Dw/viewform",
+   "note": "[큐] 토마토들 자소서 꾸미기(총 20만원+입사키트, AI 허용, 결과안내용 사이트 가입 필요) · ~2027-01-24.",
+   "dup_of": null,
+   "dday": 25
+  },
+  {
+   "id": "R2370",
+   "title": "문학광장 제123기 신인문학상 공모 — 시·수필·아동문학·단편소설 (등단)",
+   "cat": "공모전(문학)",
+   "cat_ko": "",
+   "host": "문학광장",
+   "deadline": "2027-01-25",
+   "prize": "상금 없음 — 당선 시 등단(상패·등단인증서·등단책자 지급, 본지 게재)",
+   "ev_score": 25,
+   "auth_type": "무로그인",
+   "status": "후보",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612300004",
+   "note": "[큐] 문학광장 제123기 신인문학상(상금 없음·등단 특전, 이메일 접수) · ~2027-01-25.",
+   "dup_of": null,
+   "dday": 26
   }
  ]
 }
