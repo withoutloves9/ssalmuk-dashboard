@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:16:32+09:00",
+ "generated_at": "2026-12-30T09:32:49+09:00",
  "today": "2026-12-30",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,10 +16,10 @@
   "won": 0,
   "lost": 11,
   "announce_soon": 27,
-  "total_targets": 247,
-  "open_targets": 7,
+  "total_targets": 250,
+  "open_targets": 10,
   "dup_targets": 1,
-  "targets_due_3d": 2,
+  "targets_due_3d": 3,
   "submitted_targets": 189,
   "excluded_targets": 29
  },
@@ -8537,6 +8537,54 @@
    "note": "[비전] 보류 — 해외 IP 차단(국내 접속 필요, 12/31 마감).",
    "dup_of": null,
    "dday": 1
+  },
+  {
+   "id": "R2071",
+   "title": "TS 매거진 2026년 겨울호 독자 후기 이벤트",
+   "cat": "설문·만족도",
+   "cat_ko": "",
+   "host": "한국교통안전공단",
+   "deadline": "2026-12-31",
+   "prize": "커피 교환권 추첨(인원 미표기)",
+   "ev_score": 65,
+   "auth_type": "무로그인(구글폼)",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeuo12tvBzaOSwT7iZybQRBtnSe7Kehxuimef7Qv4YSysRxRQ/viewform",
+   "note": "[큐] 무로그인 구글폼(gmail 불가) · 겨울호 독자 후기 · ~12/31.",
+   "dup_of": null,
+   "dday": 1
+  },
+  {
+   "id": "R2069",
+   "title": "2027년 미술관 기념품 아이디어 공모 (수원시립미술관)",
+   "cat": "설문·만족도",
+   "cat_ko": "",
+   "host": "수원시립미술관",
+   "deadline": "2027-01-31",
+   "prize": "모바일 커피 교환권 50명 추첨",
+   "ev_score": 60,
+   "auth_type": "로그인 불필요",
+   "status": "후보",
+   "url": "https://www.newsis.com/view/NISX20261229_0003927983",
+   "note": "[부이] 무로그인 온라인 설문(공식 홈페이지·SNS QR코드) · ~2027-01-31.",
+   "dup_of": null,
+   "dday": 32
+  },
+  {
+   "id": "R2187",
+   "title": "2027 DOAM OPEN CALL 도암갤러리 기획 공모",
+   "cat": "기획·아이디어",
+   "cat_ko": "",
+   "host": "도암갤러리",
+   "deadline": "2027-01-29",
+   "prize": "원문 확인 필요",
+   "ev_score": 45,
+   "auth_type": "원문 확인 필요",
+   "status": "후보",
+   "url": "https://doam.me/Exhibition_Information/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176892995&t=board",
+   "note": "[부이] 기획 공모(상금·참가비·로그인 원문 확인 필요) · ~2027-01-29.",
+   "dup_of": null,
+   "dday": 30
   }
  ]
 }
