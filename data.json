@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:35:04+09:00",
+ "generated_at": "2026-12-31T10:51:21+09:00",
  "today": "2026-12-31",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -17,7 +17,7 @@
   "lost": 11,
   "announce_soon": 19,
   "total_targets": 292,
-  "open_targets": 29,
+  "open_targets": 28,
   "dup_targets": 0,
   "targets_due_3d": 4,
   "submitted_targets": 198,
@@ -9228,9 +9228,9 @@
    "prize": "기프티콘 10명 추첨",
    "ev_score": 55,
    "auth_type": "무로그인(캡차)",
-   "status": "후보",
+   "status": "보류",
    "url": "https://eventmoa.net/event/u1798635733007-8caf7938",
-   "note": "[키링] 무로그인(캡차) · 기프티콘 10명 추첨 · 2027-01-12 마감.",
+   "note": "보류 · 보안문자(캡차) 이미지 미출력 — 주최측 secureimage.php 0바이트 응답 오류(마감 2027-01-12 전 정상화 여부 재확인)",
    "dup_of": null,
    "dday": 12
   },
