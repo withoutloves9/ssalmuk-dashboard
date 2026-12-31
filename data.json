@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T15:35:39+09:00",
+ "generated_at": "2026-12-31T15:52:33+09:00",
  "today": "2026-12-31",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -9,18 +9,18 @@
   "site": "https://withoutloves9.github.io/ssalmuk-dashboard/"
  },
  "summary": {
-  "total_entries": 315,
-  "submitted": 297,
+  "total_entries": 316,
+  "submitted": 298,
   "prep": 0,
   "hold": 6,
   "won": 0,
   "lost": 11,
   "announce_soon": 19,
   "total_targets": 304,
-  "open_targets": 36,
+  "open_targets": 35,
   "dup_targets": 0,
   "targets_due_3d": 5,
-  "submitted_targets": 201,
+  "submitted_targets": 202,
   "excluded_targets": 38
  },
  "entries": [
@@ -4748,6 +4748,21 @@
    "summary": "2026-12-31 11:11 KST 자비스(11시 무인증 회차) 무로그인 네이버폼 제출완료 — 성별 남성·연령 30대·참여경로 SNS, 개인정보 수집 동의(휴대전화번호), 예산 적정성 리커트 18문항 '3(보통)', 경품 추첨 응모, '답변이 제출되었습니다.' 확인. 증빙: work/archive/proofs/2026-12-31/8-08",
    "updated_at": "",
    "dday": 8
+  },
+  {
+   "id": "E317",
+   "title": "2026 i-Tube 2차 홍보 콘텐츠 만족도 조사 이벤트 (한국산업기술진흥원) — 이삭토스트 60명",
+   "cat": "survey",
+   "cat_ko": "설문",
+   "host": "한국산업기술진흥원(KIAT)",
+   "status": "제출완료",
+   "deadline": "2027-01-06",
+   "announce_date": "2027-01-08",
+   "prize": "이삭토스트 기프티콘 60명 추첨",
+   "url": "https://forms.gle/gRteSJbaCrRS441fA",
+   "summary": "2026-12-31 15:52 KST 자비스 무로그인 구글폼 제출완료 — 30대·일반 국민, 사전 접촉 콘텐츠 '접해본 적 없음'·접한 경로 '이번 설문을 통해 처음 접함'(소개 자료·i-Tube 블로그 읽고 응답), 인상 콘텐츠 '연구장비 소개 숏폼 영상', 항목별 평가 4·3·4·3점, 전반 만족도 3점, 변화 'i-Tube 서비스를 새롭게 알게 되었다', 희망 콘텐츠 'AI·로봇·반도…",
+   "updated_at": "2026-12-31T15:52:00+09:00",
+   "dday": 6
   }
  ],
  "targets": [
@@ -9529,9 +9544,9 @@
    "prize": "이삭토스트 기프티콘 60명 추첨",
    "ev_score": 60,
    "auth_type": "무로그인",
-   "status": "후보",
+   "status": "제출완료",
    "url": "https://forms.gle/gRteSJbaCrRS441fA",
-   "note": "[큐] 무로그인 구글폼 설문 (~2027-01-06, 이삭토스트 60명)",
+   "note": "[자비스] 제출완료(E317), 이삭토스트 기프티콘 60명 추첨 · 2027-01-06 마감. 발표 2027-01-08.",
    "dup_of": null,
    "dday": 6
   },
