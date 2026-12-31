@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:30:37+09:00",
+ "generated_at": "2026-12-31T21:36:21+09:00",
  "today": "2026-12-31",
  "source": {
   "notion_hub": "https://www.notion.so/4324922da6008111a1e2ee7500dc06be",
@@ -16,8 +16,8 @@
   "won": 0,
   "lost": 11,
   "announce_soon": 19,
-  "total_targets": 305,
-  "open_targets": 36,
+  "total_targets": 309,
+  "open_targets": 40,
   "dup_targets": 0,
   "targets_due_3d": 5,
   "submitted_targets": 203,
@@ -9660,6 +9660,70 @@
    "note": "[자비스] AI 세로 영상 20~40초 · 1등 100만 · 추첨 10명 5만원 (~2027-03-10 14:00)",
    "dup_of": null,
    "dday": 69
+  },
+  {
+   "id": "R2847",
+   "title": "행복나눔 2027년 1월호 부키의 돋보기 퀴즈",
+   "cat": "퀴즈",
+   "cat_ko": "",
+   "host": "대구광역시 북구",
+   "deadline": "2027-01-11",
+   "prize": "문화상품권 10,000원권 (10명)",
+   "ev_score": 60,
+   "auth_type": "로그인확인필요",
+   "status": "후보",
+   "url": "https://eventmoa.net/event/u1798700692818-dffbdc7e",
+   "note": "[키링] 대구 북구 소식지 퀴즈 3문항+만족도 설문 · 문상 1만원권 10명 (~2027-01-11)",
+   "dup_of": null,
+   "dday": 11
+  },
+  {
+   "id": "R2826",
+   "title": "네덜란드인 박연 조선 도착 400주년 기념 로고 디자인 공모전 — 대상 인천–암스테르담 왕복 항공권",
+   "cat": "공모전(디자인)",
+   "cat_ko": "",
+   "host": "주한네덜란드대사관·주네덜란드한국대사관",
+   "deadline": "2027-01-15",
+   "prize": "대상 인천–암스테르담 왕복 항공권 · 우수상 30만원 상당 상품권 (인원 미표기)",
+   "ev_score": 58,
+   "auth_type": "구글로그인",
+   "status": "후보",
+   "url": "https://docs.google.com/forms/d/1ajrE1vFuqhUsPi7S-4zYoC9cykia-YYrp7TIPxzsU3k/viewform",
+   "note": "[큐] 대상 인천–암스테르담 왕복 항공권 · 우수상 30만원권 · 로고 디자인 (~2027-01-15)",
+   "dup_of": null,
+   "dday": 15
+  },
+  {
+   "id": "R2825",
+   "title": "제3회 컴투스 글로벌 게임개발 공모전 \"컴:온\" (일반 게임·AI 게임 부문)",
+   "cat": "공모전(IT)",
+   "cat_ko": "",
+   "host": "컴투스",
+   "deadline": "2027-02-25",
+   "prize": "대상 2,000만원(1팀), 최우수 800만원(1팀), 우수 300만원(2팀, 부문별)",
+   "ev_score": 52,
+   "auth_type": "로그인확인필요",
+   "status": "후보",
+   "url": "https://contest.com2us.com/gamecontest/guide",
+   "note": "[부이] 대상 2,000만·총 3,400만원 · 일반/AI 게임 부문 (~2027-02-25)",
+   "dup_of": null,
+   "dday": 56
+  },
+  {
+   "id": "R2824",
+   "title": "DeveloperWeek 2027 Hackathon",
+   "cat": "해커톤",
+   "cat_ko": "",
+   "host": "DevNetwork (Devpost 주관)",
+   "deadline": "2027-02-11",
+   "prize": "총상금 $15,000",
+   "ev_score": 50,
+   "auth_type": "로그인확인필요",
+   "status": "후보",
+   "url": "https://developerweek-2027-hackathon.devpost.com/",
+   "note": "[부이] 총상금 $15,000 · Enterprise/IoT 온라인 해커톤 (~2027-02-11 PST)",
+   "dup_of": null,
+   "dday": 42
   }
  ]
 }
